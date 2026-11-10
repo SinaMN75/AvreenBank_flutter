@@ -1,4 +1,4 @@
-import "package:avreen_bank/view/widgets/app_sheet.dart";
+import "package:HekmatNow/view/widgets/app_sheet.dart";
 import "package:u/utilities.dart";
 
 class TooManyRequestsDialog extends StatefulWidget {

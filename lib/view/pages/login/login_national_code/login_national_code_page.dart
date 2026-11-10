@@ -1,5 +1,5 @@
-import "package:avreen_bank/view/pages/login/login_national_code/login_national_code_controller.dart";
-import "package:avreen_bank/view/widgets/auth_layout.dart";
+import "package:HekmatNow/view/pages/login/login_national_code/login_national_code_controller.dart";
+import "package:HekmatNow/view/widgets/auth_layout.dart";
 import "package:u/utilities.dart";
 
 class LoginNationalCodePage extends StatefulWidget {

@@ -1,6 +1,6 @@
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/fara_balance/fara_balance_controller.dart";
-import "package:avreen_bank/view/widgets/gradient_header.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/fara_balance/fara_balance_controller.dart";
+import "package:HekmatNow/view/widgets/gradient_header.dart";
 import "package:u/utilities.dart";
 
 class FaraBalancePage extends StatefulWidget {

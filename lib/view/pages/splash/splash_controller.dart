@@ -1,7 +1,7 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/login/login_national_code/login_national_code_page.dart";
-import "package:avreen_bank/view/pages/main/main_page.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/login/login_national_code/login_national_code_page.dart";
+import "package:HekmatNow/view/pages/main/main_page.dart";
 import "package:u/utilities.dart";
 
 class SplashController extends UBaseController {

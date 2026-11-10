@@ -1,6 +1,6 @@
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/splash/splash_page.dart";
-import "package:avreen_bank/view/widgets/request_error_dialog.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/splash/splash_page.dart";
+import "package:HekmatNow/view/widgets/request_error_dialog.dart";
 import "package:u/utilities.dart";
 
 part "params/account_statement_params.dart";

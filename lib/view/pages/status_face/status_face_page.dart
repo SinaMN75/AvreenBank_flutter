@@ -1,8 +1,8 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/status_face/status_face_controller.dart";
-import "package:avreen_bank/view/widgets/app_sheet.dart";
-import "package:avreen_bank/view/widgets/gradient_header.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/status_face/status_face_controller.dart";
+import "package:HekmatNow/view/widgets/app_sheet.dart";
+import "package:HekmatNow/view/widgets/gradient_header.dart";
 import "package:u/utilities.dart";
 
 class StatusFacePage extends StatefulWidget {

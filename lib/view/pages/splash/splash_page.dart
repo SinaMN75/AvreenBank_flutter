@@ -1,5 +1,5 @@
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/splash/splash_controller.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/splash/splash_controller.dart";
 import "package:u/utilities.dart";
 
 class SplashPage extends StatefulWidget {

@@ -1,10 +1,10 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/fara_balance/fara_balance_page.dart";
-import "package:avreen_bank/view/pages/home/home_controller.dart";
-import "package:avreen_bank/view/pages/karamat/karamat_page.dart";
-import "package:avreen_bank/view/widgets/account_card.dart";
-import "package:avreen_bank/view/widgets/profile_selector_header.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/fara_balance/fara_balance_page.dart";
+import "package:HekmatNow/view/pages/home/home_controller.dart";
+import "package:HekmatNow/view/pages/karamat/karamat_page.dart";
+import "package:HekmatNow/view/widgets/account_card.dart";
+import "package:HekmatNow/view/widgets/profile_selector_header.dart";
 import "package:u/utilities.dart";
 
 class HomePage extends StatefulWidget {

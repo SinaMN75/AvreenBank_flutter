@@ -1,7 +1,7 @@
-import "package:avreen_bank/view/pages/cards/cards_page.dart";
-import "package:avreen_bank/view/pages/home/home_page.dart";
-import "package:avreen_bank/view/pages/loans/loans_page.dart";
-import "package:avreen_bank/view/pages/profile/profile_page.dart";
+import "package:HekmatNow/view/pages/cards/cards_page.dart";
+import "package:HekmatNow/view/pages/home/home_page.dart";
+import "package:HekmatNow/view/pages/loans/loans_page.dart";
+import "package:HekmatNow/view/pages/profile/profile_page.dart";
 import "package:u/utilities.dart";
 
 class MainPage extends StatefulWidget {

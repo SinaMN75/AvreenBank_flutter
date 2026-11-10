@@ -1,7 +1,7 @@
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/profile/profile_controller.dart";
-import "package:avreen_bank/view/pages/splash/splash_page.dart";
-import "package:avreen_bank/view/widgets/gradient_header.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/profile/profile_controller.dart";
+import "package:HekmatNow/view/pages/splash/splash_page.dart";
+import "package:HekmatNow/view/widgets/gradient_header.dart";
 import "package:u/utilities.dart";
 
 class ProfilePage extends StatefulWidget {

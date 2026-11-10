@@ -1,4 +1,4 @@
-import "package:avreen_bank/main.dart";
+import "package:HekmatNow/main.dart";
 import "package:u/utilities.dart";
 
 class AuthLayout extends StatelessWidget {

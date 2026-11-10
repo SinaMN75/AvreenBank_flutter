@@ -1,5 +1,5 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/view/pages/receipt/receipt_page.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/view/pages/receipt/receipt_page.dart";
 import "package:u/utilities.dart";
 
 class TransactionItem extends StatelessWidget {

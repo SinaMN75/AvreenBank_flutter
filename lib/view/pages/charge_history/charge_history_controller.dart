@@ -1,6 +1,6 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/charge_history/charge_history_page.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/charge_history/charge_history_page.dart";
 import "package:u/utilities.dart";
 
 class ChargeHistoryController extends UBaseController {

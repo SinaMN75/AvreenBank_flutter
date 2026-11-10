@@ -1,7 +1,7 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/login/login_otp/login_otp_controller.dart";
-import "package:avreen_bank/view/widgets/auth_layout.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/login/login_otp/login_otp_controller.dart";
+import "package:HekmatNow/view/widgets/auth_layout.dart";
 import "package:u/utilities.dart";
 
 class LoginOtpPage extends StatefulWidget {

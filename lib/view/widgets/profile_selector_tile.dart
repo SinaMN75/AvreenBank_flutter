@@ -1,6 +1,6 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/widgets/app_sheet.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/widgets/app_sheet.dart";
 import "package:u/utilities.dart";
 
 class ProfileSelectorTile extends StatelessWidget {

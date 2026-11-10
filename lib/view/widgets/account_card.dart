@@ -1,7 +1,7 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/view/pages/charge_history/charge_history_page.dart";
-import "package:avreen_bank/view/pages/statements/statement_page.dart";
-import "package:avreen_bank/view/pages/status_face/status_face_page.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/view/pages/charge_history/charge_history_page.dart";
+import "package:HekmatNow/view/pages/statements/statement_page.dart";
+import "package:HekmatNow/view/pages/status_face/status_face_page.dart";
 import "package:u/utilities.dart";
 
 class AccountCard extends StatelessWidget {

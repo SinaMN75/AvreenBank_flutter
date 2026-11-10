@@ -1,5 +1,5 @@
-import "package:avreen_bank/view/widgets/gradient_header.dart";
-import "package:avreen_bank/view/widgets/profile_selector_tile.dart";
+import "package:HekmatNow/view/widgets/gradient_header.dart";
+import "package:HekmatNow/view/widgets/profile_selector_tile.dart";
 import "package:u/utilities.dart";
 
 class ProfileSelectorHeader extends StatelessWidget {

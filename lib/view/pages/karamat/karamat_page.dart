@@ -1,9 +1,9 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/karamat/karamat_controller.dart";
-import "package:avreen_bank/view/pages/karamat/karamat_transactions/karamat_transactions_page.dart";
-import "package:avreen_bank/view/widgets/good_group_icon.dart";
-import "package:avreen_bank/view/widgets/gradient_header.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/karamat/karamat_controller.dart";
+import "package:HekmatNow/view/pages/karamat/karamat_transactions/karamat_transactions_page.dart";
+import "package:HekmatNow/view/widgets/good_group_icon.dart";
+import "package:HekmatNow/view/widgets/gradient_header.dart";
 import "package:u/utilities.dart";
 
 class KaramatPage extends StatefulWidget {

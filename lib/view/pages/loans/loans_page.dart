@@ -1,8 +1,8 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/loans/loans_controller.dart";
-import "package:avreen_bank/view/widgets/profile_selector_header.dart";
-import "package:avreen_bank/view/widgets/statement.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/loans/loans_controller.dart";
+import "package:HekmatNow/view/widgets/profile_selector_header.dart";
+import "package:HekmatNow/view/widgets/statement.dart";
 import "package:u/utilities.dart";
 
 class LoansPage extends StatefulWidget {

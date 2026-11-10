@@ -1,7 +1,7 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/view/pages/transactions/transactions_controller.dart";
-import "package:avreen_bank/view/widgets/gradient_header.dart";
-import "package:avreen_bank/view/widgets/transaction_item.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/view/pages/transactions/transactions_controller.dart";
+import "package:HekmatNow/view/widgets/gradient_header.dart";
+import "package:HekmatNow/view/widgets/transaction_item.dart";
 import "package:u/utilities.dart";
 
 class TransactionsPage extends StatefulWidget {

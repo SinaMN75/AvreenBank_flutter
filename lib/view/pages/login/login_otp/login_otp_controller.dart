@@ -1,7 +1,7 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/login/login_otp/login_otp_page.dart";
-import "package:avreen_bank/view/pages/splash/splash_page.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/login/login_otp/login_otp_page.dart";
+import "package:HekmatNow/view/pages/splash/splash_page.dart";
 import "package:u/utilities.dart";
 
 class LoginOtpController extends UBaseController {

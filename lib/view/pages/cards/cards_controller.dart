@@ -1,5 +1,5 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
 import "package:u/utilities.dart";
 
 class CardsController extends UBaseController {

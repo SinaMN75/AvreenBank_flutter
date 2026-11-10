@@ -1,5 +1,6 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/view/pages/splash/splash_page.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/view/pages/splash/splash_page.dart";
 import "package:u/utilities.dart";
 
 class MyHttpOverrides extends HttpOverrides {

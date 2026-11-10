@@ -1,11 +1,11 @@
-import "package:avreen_bank/data/data.dart";
-import "package:avreen_bank/main.dart";
-import "package:avreen_bank/view/pages/cards/cards_controller.dart";
-import "package:avreen_bank/view/pages/nfc/nfc_page.dart";
-import "package:avreen_bank/view/pages/transactions/transactions_page.dart";
-import "package:avreen_bank/view/widgets/app_sheet.dart";
-import "package:avreen_bank/view/widgets/bank_card_view.dart";
-import "package:avreen_bank/view/widgets/profile_selector_header.dart";
+import "package:HekmatNow/data/data.dart";
+import "package:HekmatNow/main.dart";
+import "package:HekmatNow/view/pages/cards/cards_controller.dart";
+import "package:HekmatNow/view/pages/nfc/nfc_page.dart";
+import "package:HekmatNow/view/pages/transactions/transactions_page.dart";
+import "package:HekmatNow/view/widgets/app_sheet.dart";
+import "package:HekmatNow/view/widgets/bank_card_view.dart";
+import "package:HekmatNow/view/widgets/profile_selector_header.dart";
 import "package:u/utilities.dart";
 
 class CardsPage extends StatefulWidget {

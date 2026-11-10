@@ -1,4 +1,4 @@
-import "package:avreen_bank/view/widgets/gradient_header.dart";
+import "package:HekmatNow/view/widgets/gradient_header.dart";
 import "package:u/utilities.dart";
 
 // Phone acts as a contactless card (UNfcCard / Android HCE): while this page is open, the POS can read [valueToSend].
