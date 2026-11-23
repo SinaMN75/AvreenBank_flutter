@@ -21,13 +21,11 @@ class StatementCreditDetailsResponse {
 }
 
 class StatementCreditDetail {
-  final String? docId;
   final String? date;
   final int? amount;
   final String? description;
 
   StatementCreditDetail({
-    this.docId,
     this.date,
     this.amount,
     this.description,
@@ -38,14 +36,12 @@ class StatementCreditDetail {
   String toJson() => json.encode(toMap());
 
   factory StatementCreditDetail.fromMap(Map<String, dynamic> json) => StatementCreditDetail(
-    docId: json["docId"],
     date: json["date"],
     amount: json["amount"],
     description: json["description"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    "docId": docId,
     "date": date,
     "amount": amount,
     "description": description,

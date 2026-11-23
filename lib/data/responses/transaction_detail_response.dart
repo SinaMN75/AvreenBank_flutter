@@ -1,21 +1,24 @@
 part of "../data.dart";
 
 extension TransactionDetailResponseExtension on TransactionDetailResponse {
-  String receiptText(TransactionInfo info) => <String>[
+  String transactionTypeName() {
+    switch (transactionType) {
+      case "000000":
+        return U.s.purchase;
+      default:
+        return transactionType ?? "";
+    }
+  }
+
+  String receiptText() => <String>[
     U.s.transactionReceipt,
-    "${U.s.amount}: ${info.transactionAmount.rial()}",
-    if (info.logDate.isNotNullOrEmpty()) "${U.s.date}: ${info.logDate.formatJalaliDateTime()}",
     if (merchantName.isNotNullOrEmpty()) "${U.s.merchant}: $merchantName",
-    "${U.s.terminalType}: ${info.terminalTypeName()}",
-    if (transactionType.isNotNullOrEmpty()) "${U.s.transactionType}: $transactionType",
-    if (info.rrn.isNotNullOrEmpty()) "${U.s.itemNumber(U.s.reference)}: ${info.rrn}",
+    if (transactionType.isNotNullOrEmpty()) "${U.s.transactionType}: ${transactionTypeName()}",
     if (stan.isNotNullOrEmpty()) "${U.s.traceNumber}: $stan",
-    if (docId.isNotNullOrEmpty()) "${U.s.documentNumber}: $docId",
     if ((discountAmount ?? 0) > 0) "${U.s.discount}: ${discountAmount.rial()}",
     if (loanId.isNotNullOrEmpty()) "${U.s.loanId}: $loanId",
     ...accountTypes.map((TransactionAccount e) => "${e.accountTypeName ?? e.accountType ?? ""}: ${e.amount.rial()}"),
     if (logMessage.isNotNullOrEmpty()) "${U.s.description}: $logMessage",
-    "${U.s.status}: ${info.statusName()}",
   ].join("\n");
 }
 
@@ -23,7 +26,6 @@ class TransactionDetailResponse {
   TransactionDetailResponse({
     this.logId,
     this.fileId,
-    this.docId,
     this.logMessage,
     this.transactionType,
     this.merchantName,
@@ -38,7 +40,6 @@ class TransactionDetailResponse {
   factory TransactionDetailResponse.fromMap(Map<String, dynamic> json) => TransactionDetailResponse(
     logId: json["logId"],
     fileId: json["fileId"],
-    docId: json["docId"],
     logMessage: json["logMessage"],
     transactionType: json["transactionType"],
     merchantName: json["merchantName"],
@@ -50,7 +51,6 @@ class TransactionDetailResponse {
 
   final String? logId;
   final String? fileId;
-  final String? docId;
   final String? logMessage;
   final String? transactionType;
   final String? merchantName;
@@ -64,7 +64,6 @@ class TransactionDetailResponse {
   Map<String, dynamic> toMap() => <String, dynamic>{
     "logId": logId,
     "fileId": fileId,
-    "docId": docId,
     "logMessage": logMessage,
     "transactionType": transactionType,
     "merchantName": merchantName,

@@ -14,7 +14,11 @@ class TransactionItem extends StatelessWidget {
       color: scheme.surface,
       onTap: () {},
       child: ListTile(
-        onTap: () => UNavigator.push(ReceiptPage(i)),
+        onTap: () {
+          final String? id = i.logId;
+          if (id == null || id.isEmpty) return;
+          UNavigator.push(ReceiptPage(logId: id));
+        },
         leading: _icon(scheme, i),
         title: UTextBodyLarge(i.transactionAmount.rial(), color: i.color()),
         subtitle: UTextBodySmall(i.debitTypeName(), color: i.color()),

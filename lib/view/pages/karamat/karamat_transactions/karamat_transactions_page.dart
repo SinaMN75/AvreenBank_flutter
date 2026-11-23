@@ -1,6 +1,6 @@
 import "package:HekmatNow/data/data.dart";
 import "package:HekmatNow/main.dart";
-import "package:HekmatNow/view/pages/karamat/karamat_receipt/karamat_receipt_page.dart";
+import "package:HekmatNow/view/pages/receipt/receipt_page.dart";
 import "package:HekmatNow/view/pages/karamat/karamat_transactions/karamat_transactions_controller.dart";
 import "package:HekmatNow/view/widgets/good_group_icon.dart";
 import "package:HekmatNow/view/widgets/gradient_header.dart";
@@ -79,7 +79,11 @@ class _KaramatTransactionsPageState extends UState<KaramatTransactionsPage> {
     color: scheme.surface,
     onTap: () {},
     child: ListTile(
-      onTap: () => UNavigator.push(KaramatReceiptPage(transaction: t)),
+      onTap: () {
+        final String? id = t.transactionId;
+        if (id == null || id.isEmpty) return;
+        UNavigator.push(ReceiptPage(logId: id));
+      },
       title: UTextBodyLarge(t.useWeight.gram(), color: AppColors.success),
       subtitle: UTextBodySmall("${t.oldWeight.gram()} ← ${t.newWeight.gram()}", color: scheme.onSurfaceVariant),
       trailing: UIconTextVertical(
