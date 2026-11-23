@@ -81,7 +81,6 @@ class _ReceiptPageState extends UState<ReceiptPage> {
     final TransactionDetailResponse? d = c.detail;
     return <Widget>[
       if (d?.merchantName.isNotNullOrEmpty() ?? false) _row(scheme, U.s.merchant, d!.merchantName!),
-      if (d?.merchantAddress.isNotNullOrEmpty() ?? false) _row(scheme, U.s.address, d!.merchantAddress!),
       _row(scheme, U.s.terminalType, info.terminalTypeName()),
       if (d?.transactionType.isNotNullOrEmpty() ?? false) _row(scheme, U.s.transactionType, info.debitTypeName()),
       if (info.rrn.isNotNullOrEmpty()) _row(scheme, U.s.itemNumber(U.s.reference), info.rrn!),

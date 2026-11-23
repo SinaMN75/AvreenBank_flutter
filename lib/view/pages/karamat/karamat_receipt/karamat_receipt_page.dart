@@ -84,7 +84,6 @@ class _KaramatReceiptPageState extends UState<KaramatReceiptPage> {
     final TransactionDetailResponse? d = c.detail;
     return <Widget>[
       if (d?.merchantName.isNotNullOrEmpty() ?? false) _row(U.s.merchant, d!.merchantName!),
-      if (d?.merchantAddress.isNotNullOrEmpty() ?? false) _row(U.s.address, d!.merchantAddress!),
       if (d?.stan.isNotNullOrEmpty() ?? false) _row(U.s.traceNumber, d!.stan!),
       if ((d?.discountAmount ?? 0) > 0) _row(U.s.discount, d!.discountAmount.rial()),
       if (d?.loanId.isNotNullOrEmpty() ?? false) _row(U.s.loanId, d!.loanId!),
@@ -156,7 +155,6 @@ class _KaramatReceiptPageState extends UState<KaramatReceiptPage> {
       "${U.s.cashback}: ${t.cacheBack.rial()}",
       if (t.transactionId.isNotNullOrEmpty()) "${U.s.transactionId}: ${t.transactionId}",
       if (d?.merchantName.isNotNullOrEmpty() ?? false) "${U.s.merchant}: ${d!.merchantName}",
-      if (d?.merchantAddress.isNotNullOrEmpty() ?? false) "${U.s.address}: ${d!.merchantAddress}",
       if (d?.transactionType.isNotNullOrEmpty() ?? false) "${U.s.transactionType}: ${d!.transactionType}",
       if (d?.stan.isNotNullOrEmpty() ?? false) "${U.s.traceNumber}: ${d!.stan}",
       if (d?.docId.isNotNullOrEmpty() ?? false) "${U.s.documentNumber}: ${d!.docId}",

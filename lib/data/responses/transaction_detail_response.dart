@@ -6,7 +6,6 @@ extension TransactionDetailResponseExtension on TransactionDetailResponse {
     "${U.s.amount}: ${info.transactionAmount.rial()}",
     if (info.logDate.isNotNullOrEmpty()) "${U.s.date}: ${info.logDate.formatJalaliDateTime()}",
     if (merchantName.isNotNullOrEmpty()) "${U.s.merchant}: $merchantName",
-    if (merchantAddress.isNotNullOrEmpty()) "${U.s.address}: $merchantAddress",
     "${U.s.terminalType}: ${info.terminalTypeName()}",
     if (transactionType.isNotNullOrEmpty()) "${U.s.transactionType}: $transactionType",
     if (info.rrn.isNotNullOrEmpty()) "${U.s.itemNumber(U.s.reference)}: ${info.rrn}",
@@ -28,7 +27,6 @@ class TransactionDetailResponse {
     this.logMessage,
     this.transactionType,
     this.merchantName,
-    this.merchantAddress,
     this.stan,
     this.discountAmount,
     this.loanId,
@@ -44,7 +42,6 @@ class TransactionDetailResponse {
     logMessage: json["logMessage"],
     transactionType: json["transactionType"],
     merchantName: json["merchantName"],
-    merchantAddress: json["merchantAddress"],
     stan: json["stan"],
     discountAmount: (json["discountAmount"] as num?)?.toInt(),
     loanId: json["loanId"],
@@ -57,7 +54,6 @@ class TransactionDetailResponse {
   final String? logMessage;
   final String? transactionType;
   final String? merchantName;
-  final String? merchantAddress;
   final String? stan;
   final int? discountAmount;
   final String? loanId;
@@ -72,7 +68,6 @@ class TransactionDetailResponse {
     "logMessage": logMessage,
     "transactionType": transactionType,
     "merchantName": merchantName,
-    "merchantAddress": merchantAddress,
     "stan": stan,
     "discountAmount": discountAmount,
     "loanId": loanId,
