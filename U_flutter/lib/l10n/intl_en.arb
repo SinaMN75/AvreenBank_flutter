@@ -1,0 +1,4551 @@
+{
+  "@@locale": "en",
+  "@@x-section-general": "General: used by u_flutter itself or by more than one app",
+  "abRepeat": "AB repeat",
+  "acceptedResidents": "Accepted residents",
+  "accommodation": "Accommodation",
+  "account": "Account",
+  "accountOwnerName": "Account Owner Name",
+  "active": "Active",
+  "actualSize": "Actual size",
+  "add": "Add",
+  "addHighlight": "Add highlight",
+  "addItem": "Add {item}",
+  "@addItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "addNearbyPlace": "Add nearby place",
+  "addPhotos": "Add photos",
+  "addPoint": "Add point",
+  "address": "Address",
+  "addTimestampNote": "Add note at current time",
+  "adminMessage": "Admin message",
+  "advanced": "Advanced",
+  "advancedLevelDescription": "Tactics, specialty shots, matches",
+  "agreement": "Agreement",
+  "alignCenter": "Align Center",
+  "alignLeft": "Align Left",
+  "alignRight": "Align Right",
+  "all": "All",
+  "allowLocationToSeeDistances": "Allow location to see distances",
+  "allPlayersWillBeNotified": "All players will be notified",
+  "allTabs": "All tabs",
+  "altText": "Alt text",
+  "amenities": "Amenities",
+  "amount": "Amount",
+  "amountInGram": "Amount in gram",
+  "aNewVersionIsAvailableReloadToGetIt": "A new version is available. Reload to get it.",
+  "annotations": "Annotations",
+  "answer": "Answer",
+  "apply": "Apply",
+  "applyRedactions": "Apply redactions",
+  "approve": "Approve",
+  "approved": "Approved",
+  "appStorage": "App storage (hidden)",
+  "archives": "Archives",
+  "area": "Area",
+  "areaHighlight": "Area highlight",
+  "areYouSure": "Are you sure?",
+  "areYouSureYouWantToDelete": "Are You Sure You Want To Delete",
+  "areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone": "Are you sure you want to delete all stored data? This action cannot be undone.",
+  "areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone": "Are you sure you want to delete this entry? This action cannot be undone.",
+  "areYouSureYouWantToDeleteThisItem": "Are you sure you want to delete this {item}?",
+  "@areYouSureYouWantToDeleteThisItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "areYouSureYouWantToLogOut": "Are you sure you want to log out?",
+  "arIsNotSupportedOnThisDevice": "AR is not supported on this device",
+  "arrivals": "Arrivals",
+  "arrow": "Arrow",
+  "ascending": "Ascending",
+  "aspectRatio": "Aspect ratio",
+  "atLeast": "At least",
+  "atMost": "At most",
+  "audio": "Audio",
+  "audioTrack": "Audio track",
+  "author": "Author",
+  "auto": "Auto",
+  "awaitingApproval": "Awaiting approval",
+  "back": "Back",
+  "badgeChampionDescription": "Won a tournament",
+  "badgeFiftyMatches": "50 matches",
+  "badgeFiftyMatchesDescription": "Played 50 recorded matches",
+  "badgeFirstMatch": "First match",
+  "badgeFirstMatchDescription": "Played a first recorded match",
+  "badgeFirstWin": "First win",
+  "badgeFirstWinDescription": "Won a first match",
+  "badgeOrganizerDescription": "Organized a tournament",
+  "badgePodium": "Podium",
+  "badgePodiumDescription": "Finished in the top three of a tournament",
+  "badgeRecruiter": "Recruiter",
+  "badgeRecruiterDescription": "Invited three friends who joined",
+  "badgeRegular": "Regular",
+  "badgeRegularDescription": "Played four weeks in a row",
+  "badgeTenMatches": "10 matches",
+  "badgeTenMatchesDescription": "Played 10 recorded matches",
+  "badgeWinStreak5": "5 wins in a row",
+  "badgeWinStreak5Description": "Won five matches in a row",
+  "balance": "Balance",
+  "barcode": "Barcode",
+  "bassBoost": "Bass boost",
+  "bed": "Bed",
+  "bedAmenities": "Bed amenities",
+  "bedLevel": "Bed level",
+  "beginner": "Beginner",
+  "beginnerLevelDescription": "Short rallies, basic shots",
+  "bill": "Bill",
+  "billiards": "Billiards",
+  "billPayment": "Bill payment",
+  "bio": "Bio",
+  "bitrate": "Bitrate",
+  "block": "Block",
+  "bluetoothIsNotSupportedOnThisDevice": "Bluetooth is not supported on this device",
+  "bluetoothIsOff": "Bluetooth is off",
+  "bluetoothPermissionWasDenied": "Bluetooth permission was denied",
+  "bold": "Bold",
+  "book": "Book",
+  "bookmarkPage": "Bookmark this page",
+  "bookmarkPosition": "Bookmark this position",
+  "bookmarks": "Bookmarks",
+  "border": "Border",
+  "branch": "Place",
+  "brand": "Brand",
+  "brightness": "Brightness",
+  "broker": "Broker",
+  "bufferHealth": "Buffer health",
+  "bulletedList": "Bulleted List",
+  "business": "Business",
+  "buy": "Buy",
+  "buyGold": "Buy gold",
+  "bySigningInYouAcceptTheAppTerms": "By signing in you accept the {app} terms",
+  "@bySigningInYouAcceptTheAppTerms": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "calibrateYourCompassByMovingYourPhoneInAFigureEight": "Calibrate your compass by moving your phone in a figure eight",
+  "call": "Call",
+  "cameraPermissionDenied": "Camera permission denied",
+  "cameraPermissionIsRequired": "Camera permission is required",
+  "cancel": "Cancel",
+  "cancellationFee": "Cancellation fee",
+  "cancelled": "Cancelled",
+  "cancelReservation": "Cancel reservation",
+  "cancelTheGame": "Cancel the game",
+  "capacity": "Capacity",
+  "cardHolder": "Card holder",
+  "cardNumber": "Card number",
+  "cardReaderNotFoundNearby": "Card reader not found nearby",
+  "cardTotal": "Card total",
+  "cashDifference": "Cash difference",
+  "cashTotal": "Cash total",
+  "categories": "Categories",
+  "champion": "Champion",
+  "change": "Change",
+  "changeItem": "Change {item}",
+  "@changeItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "changesSaved": "Changes saved",
+  "chapter": "Chapter",
+  "characters": "characters",
+  "charge": "Charge",
+  "chargePin": "Charge pin",
+  "chargeWallet": "Charge Wallet",
+  "checkedIn": "Checked In",
+  "checkedOut": "Checked Out",
+  "checkIn": "Check In",
+  "checkInDate": "Check-in Date",
+  "checkInTime": "Check-in Time",
+  "checklist": "Checklist",
+  "checkOut": "Check Out",
+  "checkOutDate": "Check-out Date",
+  "checkOutTime": "Check-out Time",
+  "cities": "Cities",
+  "city": "City",
+  "clear": "Clear",
+  "clearAll": "Clear all",
+  "clearAnnotations": "Clear all annotations",
+  "clearCache": "Clear Cache",
+  "clearDrawings": "Clear drawings",
+  "clearDrawingsConfirm": "Remove every drawing on this page?",
+  "clearFilters": "Clear Filters",
+  "clearFinished": "Clear finished",
+  "clearFormatting": "Clear Formatting",
+  "clockIn": "Clock In",
+  "clockOut": "Clock Out",
+  "close": "Close",
+  "closeAll": "Close all",
+  "closed": "Closed",
+  "closeDay": "Close Day",
+  "closedNow": "Closed Now",
+  "closeOthers": "Close others",
+  "closesAt": "Closes At",
+  "closeTabsToTheRight": "Close tabs to the right",
+  "code": "Code",
+  "codeBlock": "Code Block",
+  "codec": "Codec",
+  "codeLanguage": "Code Language",
+  "collapse": "Collapse",
+  "color": "Color",
+  "columns": "Columns",
+  "comingSoon": "Coming soon",
+  "compassResetToNorth": "Compass, reset to north",
+  "completed": "Completed",
+  "completeThePaymentInTheBrowserThenComeBackHere": "Complete the payment in the browser, then come back here.",
+  "confirm": "Confirm",
+  "confirmAndContinue": "Confirm and continue",
+  "confirmAndSignIn": "Confirm and sign in",
+  "confirmed": "Confirmed",
+  "connecting": "Connecting",
+  "connectionsPerDownload": "Connections per download",
+  "connectionToNetworkWasNotPossible": "Connection to Network was Not possible",
+  "contactInformation": "Contact Information",
+  "contactUs": "Contact us",
+  "contents": "Contents",
+  "continue_": "Continue",
+  "continuous": "Continuous",
+  "contract": "Contract",
+  "contrast": "Contrast",
+  "copied": "Copied",
+  "copiedToClipboard": "Copied to clipboard",
+  "copy": "Copy",
+  "copyItem": "Copy {item}",
+  "@copyItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "copyLink": "Copy link",
+  "copyToClipboard": "Copy to clipboard",
+  "couldNotConnectToTheServer": "Could not connect to the server",
+  "couldNotOpenTheDocument": "Could not open the document",
+  "countedCash": "Counted cash",
+  "countEntries": "{count} entries",
+  "@countEntries": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countExits": "{count} exits",
+  "@countExits": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countItems": "{count} items",
+  "@countItems": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMeters": "{count} m",
+  "@countMeters": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countOfTotal": "{count} of {total}",
+  "@countOfTotal": {
+    "placeholders": {
+      "count": {},
+      "total": {}
+    }
+  },
+  "countries": "Countries",
+  "country": "Country",
+  "court": "Court",
+  "courts": "Courts",
+  "cover": "Cover",
+  "coverPage": "Cover + two pages",
+  "create": "Create",
+  "created": "Created",
+  "createdAt": "Created At",
+  "cropImage": "Crop Image",
+  "curfewTime": "Curfew time",
+  "currency": "Currency",
+  "custom": "Custom",
+  "customer": "Customer",
+  "customers": "Customers",
+  "daily": "Daily",
+  "dailyCap": "Daily cap",
+  "dark": "Dark",
+  "darkMode": "Dark mode",
+  "dashboard": "Dashboard",
+  "dashed": "Dashed",
+  "date": "Date",
+  "dateOutOfRange": "Date out of range",
+  "day": "Day",
+  "dayRate": "Day rate",
+  "daysDays": "{days} days",
+  "@daysDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "daysLeft": "days left",
+  "decreaseIndent": "Decrease Indent",
+  "defaultFont": "Default",
+  "delete": "Delete",
+  "deleteItem": "Delete {item}",
+  "@deleteItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "deleteRow": "Delete row",
+  "deliveryFee": "Delivery fee",
+  "departures": "Departures",
+  "deposit": "Deposit",
+  "descending": "Descending",
+  "description": "Description",
+  "desktopSite": "Desktop site",
+  "details": "Details",
+  "difference": "Diff",
+  "directions": "Directions",
+  "directTopUp": "Direct top up",
+  "disabled": "Disabled",
+  "discard": "Discard",
+  "distanceMeters": "Distance (m)",
+  "divider": "Divider",
+  "documentInfo": "Document Info",
+  "documentPassword": "Document password",
+  "documents": "Documents",
+  "done": "Done",
+  "dorm": "Dorm",
+  "dormOccupancy": "Dorm Occupancy",
+  "dorms": "Dorms",
+  "doubleArrow": "Double arrow",
+  "download": "Download",
+  "downloadErrorCertificate": "Secure connection failed",
+  "downloadErrorChecksum": "The file is corrupted (checksum mismatch)",
+  "downloadErrorFileChanged": "The file changed on the server",
+  "downloadErrorForbidden": "Access denied",
+  "downloadErrorHttp": "Request failed",
+  "downloadErrorNetwork": "Network error",
+  "downloadErrorNotFound": "File not found on the server",
+  "downloadErrorSpace": "Not enough storage space",
+  "downloadErrorStorage": "Could not save the file",
+  "downloadErrorTimeout": "Connection timed out",
+  "downloadErrorUnauthorized": "Sign-in required",
+  "downloadErrorUnknown": "Download failed",
+  "downloadErrorUnsupported": "Not supported on this device",
+  "downloading": "Downloading",
+  "downloadLinks": "Download links",
+  "downloadQueued": "Queued",
+  "downloads": "Downloads",
+  "downloadScheduled": "Scheduled",
+  "doYouWantToSaveYourChanges": "Do you want to save your changes?",
+  "dragToMovePinchToScaleTwistToRotate": "Drag to move, pinch to scale, twist to rotate",
+  "draw": "Draw",
+  "drawings": "Drawings",
+  "drawOnVideo": "Draw on video",
+  "drivingLicenseNumber": "Driving license number",
+  "dueDate": "Due Date",
+  "duplicateBlock": "Duplicate Block",
+  "duration": "Duration",
+  "economicCode": "Economic Code",
+  "edit": "Edit",
+  "editItem": "Edit {item}",
+  "@editItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "ellipse": "Ellipse",
+  "email": "Email",
+  "emergencyNumbers": "Emergency numbers",
+  "encryptedStorage": "Encrypted storage",
+  "endDate": "End Date",
+  "english": "English",
+  "enterDate": "Enter date",
+  "enterTheCodeSentToYourEmail": "Enter the code sent to your email",
+  "enterThePasswordToOpenThisDocument": "Enter the password to open this document",
+  "enterTheVerificationCode": "Enter the verification code",
+  "enterUrl": "Enter URL",
+  "enterYourMobileNumber": "Enter your mobile number",
+  "entrancePrice": "Entrance Price",
+  "entrants": "Entrants",
+  "entries": "Entries",
+  "entryKit": "Entry kit",
+  "equalizer": "Equalizer",
+  "equalizerUnavailable": "Equalizer unavailable",
+  "erase": "Erase",
+  "error": "Error",
+  "errorLoadingData": "Error loading data",
+  "errorLoadingVideo": "Error loading video",
+  "errorReadingData": "Error reading Data",
+  "errorSubmittingForm": "Error Submitting Form",
+  "exitApp": "Exit app",
+  "exitFullscreen": "Exit fullscreen",
+  "expirationDate": "Expiration date",
+  "expired": "Expired",
+  "expires": "Expires",
+  "export": "Copy data",
+  "exportAnnotations": "Share notes",
+  "exportAsItem": "Export as {item}",
+  "@exportAsItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "exportImages": "Export images",
+  "extendStay": "Extend Stay",
+  "extract": "Extract",
+  "extraGuestCapacity": "Extra guest capacity",
+  "extraGuestPrice": "Extra guest price",
+  "failed": "Failed",
+  "failedToLoadImage": "Failed to load image",
+  "failedToLoadPage": "Failed to load page",
+  "failedToLoadTheModel": "Failed to load the model",
+  "faqs": "FAQs",
+  "favorites": "Favorites",
+  "featured": "Featured",
+  "fee": "Fee",
+  "field": "Field",
+  "fileName": "File name",
+  "files": "Files",
+  "fill": "Fill",
+  "filter": "Filter",
+  "find": "Find",
+  "findAndReplace": "Find and Replace",
+  "fineSpeed": "Fine speed",
+  "finish": "Finish",
+  "firstMinutesMinutesFree": "First {minutes} minutes free",
+  "@firstMinutesMinutesFree": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "firstName": "First Name",
+  "fit": "Fit",
+  "fitHeight": "Fit height",
+  "fitPage": "Fit page",
+  "fitWidth": "Fit width",
+  "flashlight": "Flashlight",
+  "flatten": "Flatten",
+  "flipHorizontal": "Flip horizontal",
+  "flipVertical": "Flip vertical",
+  "floor": "Floor",
+  "follow": "Follow",
+  "followUs": "Follow us",
+  "font": "Font",
+  "fontFamily": "Font",
+  "fontSize": "Font Size",
+  "football": "Football",
+  "footnote": "Footnote",
+  "forgotPassword": "Forgot password",
+  "format": "Format",
+  "forms": "Forms",
+  "forward": "Forward",
+  "frameRate": "Frame rate",
+  "free": "Free",
+  "freeCancellationUpToAFewHoursBeforeCheckIn": "Free cancellation up to a few hours before check-in",
+  "freeOfCharge": "Free of charge",
+  "freeRooms": "Free rooms",
+  "freeTrial": "Free trial",
+  "friday": "Friday",
+  "from": "From",
+  "fromItem": "From {item}",
+  "@fromItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "fromToTo": "{from} to {to}",
+  "@fromToTo": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "fullAccess": "Full access",
+  "fullName": "Full name",
+  "fullscreen": "Fullscreen",
+  "gatewayTotal": "Gateway total",
+  "gender": "Gender",
+  "generate": "Generate",
+  "generateSchedule": "Generate the schedule",
+  "getSupportPassword": "Get Support Password",
+  "getVerificationCode": "Get verification code",
+  "goldWeight": "Gold weight",
+  "goods": "Goods",
+  "googlePlayServicesForArIsRequired": "Google Play Services for AR is required",
+  "gotIt": "Got it",
+  "goToPage": "Go to page",
+  "gram": "gram",
+  "grayscale": "Grayscale",
+  "groupNumber": "Group {number}",
+  "@groupNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "groups": "Groups",
+  "guardian": "Guardian",
+  "guest": "Guest",
+  "guests": "Guests",
+  "headerRow": "Header Row",
+  "heading1": "Heading 1",
+  "heading2": "Heading 2",
+  "heading3": "Heading 3",
+  "heading4": "Heading 4",
+  "heading5": "Heading 5",
+  "heading6": "Heading 6",
+  "helpMode": "Help mode",
+  "hidden": "Hidden",
+  "hide": "Hide",
+  "hideMenu": "Hide menu",
+  "highContrast": "High contrast",
+  "highlight": "Highlight",
+  "highlighterPen": "Highlighter pen",
+  "highlights": "Highlights",
+  "holdSteadyWhileTheSessionIsRestored": "Hold steady while the session is restored",
+  "home": "Home",
+  "horizontal": "Horizontal",
+  "hotel": "Hotel",
+  "hotelOccupancy": "Hotel Occupancy",
+  "hotels": "Hotels",
+  "hour": "Hour",
+  "housekeeping": "Housekeeping",
+  "howToGetThere": "How to get there",
+  "html": "HTML",
+  "htmlSource": "HTML Source",
+  "hue": "Hue",
+  "iBan": "IBan",
+  "iban": "IBAN",
+  "image": "Image",
+  "imageDescription": "Image description",
+  "images": "Images",
+  "imageWidth": "Image Width",
+  "importAnnotations": "Import annotations",
+  "includedInRent": "Included in rent",
+  "increaseIndent": "Increase Indent",
+  "inlineCode": "Inline Code",
+  "insert": "Insert",
+  "insertItem": "Insert {item}",
+  "@insertItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "instagram": "Instagram",
+  "install": "Install",
+  "installments": "Number of installments",
+  "insufficientBalance": "Insufficient balance",
+  "intermediate": "Intermediate",
+  "intermediateLevelDescription": "Consistent play, directional control",
+  "internetPackage": "Internet package",
+  "introductionCode": "Introduction Code",
+  "invalidAmount": "Invalid amount.",
+  "invalidDate": "Invalid date",
+  "invalidPhoneNumber": "Invalid phone number",
+  "invoice": "Invoice",
+  "iran": "Iran",
+  "italic": "Italic",
+  "itemAmount": "{item} amount",
+  "@itemAmount": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemBalance": "{item} balance",
+  "@itemBalance": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemCode": "{item} code",
+  "@itemCode": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemColor": "{item} color",
+  "@itemColor": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemDetails": "{item} details",
+  "@itemDetails": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemId": "{item} ID",
+  "@itemId": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemInformation": "{item} information",
+  "@itemInformation": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemManagement": "{item} management",
+  "@itemManagement": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemName": "{item} name",
+  "@itemName": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemNumber": "{item} number",
+  "@itemNumber": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemPrice": "{item} price",
+  "@itemPrice": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemStatus": "{item} status",
+  "@itemStatus": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemType": "{item} type",
+  "@itemType": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itsTooDarkTurnOnMoreLights": "It's too dark, turn on more lights",
+  "justify": "Justify",
+  "karate": "Karate",
+  "keepProportions": "Keep proportions (square / circle)",
+  "keyValue": "Key-Value",
+  "kilometersAway": "{km} km",
+  "@kilometersAway": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "landline": "Landline",
+  "language": "Language",
+  "lastName": "Last Name",
+  "later": "Later",
+  "ledgerBalance": "Ledger Balance",
+  "leftToRight": "Left to right",
+  "legalEntityType": "Legal Entity Type",
+  "letter": "Letter",
+  "letterSpacing": "Letter spacing",
+  "level": "Level",
+  "licencePlate": "Licence Plate",
+  "light": "Light",
+  "lightFill": "Light fill",
+  "lightMode": "Light mode",
+  "line": "Line",
+  "lineBox": "Whole line",
+  "lineSpacing": "Line spacing",
+  "link": "Link",
+  "links": "Links",
+  "live": "Live",
+  "loading": "Loading...",
+  "loadingModel": "Loading model",
+  "loadMore": "Load more",
+  "loadSubtitleFile": "Load subtitle file",
+  "locationPermissionIsRequired": "Location permission is required",
+  "lockControls": "Lock controls",
+  "login": "Login",
+  "logo": "Logo",
+  "logout": "Logout",
+  "logOutOfAccount": "Log out of account",
+  "lookAroundToFindASurface": "Look around to find a surface",
+  "lookAtTheCamera": "Look at the camera",
+  "loudnessNormalization": "Loudness normalization",
+  "lyrics": "Lyrics",
+  "map": "Map",
+  "margins": "Margins",
+  "markdown": "Markdown",
+  "matchCase": "Match Case",
+  "matches": "Matches",
+  "maximumDiscountAllowed": "Maximum discount allowed",
+  "mealMenu": "Meal Menu",
+  "mealPlans": "Meal plans",
+  "mealServices": "Meal services",
+  "menu": "Menu",
+  "merchant": "Merchant",
+  "merge": "Merge",
+  "min": "min",
+  "minimumItem": "Minimum {item}",
+  "@minimumItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumStayMonths": "Minimum stay (months)",
+  "minutes": "minutes",
+  "minutesLeftInChapter": "{minutes} min left in chapter",
+  "@minutesLeftInChapter": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "mirror": "Mirror",
+  "mobileNumber": "Mobile number",
+  "model": "Model",
+  "monday": "Monday",
+  "month": "Month",
+  "monthly": "Monthly",
+  "more": "More",
+  "move": "Move",
+  "moveDown": "Move Down",
+  "moveUp": "Move Up",
+  "moveYourPhoneSlowlyToScanTheArea": "Move your phone slowly to scan the area",
+  "multiplexedPayment": "Multiplexed payment",
+  "mute": "Mute",
+  "myLocation": "My location",
+  "myReservations": "My reservations",
+  "name": "Name",
+  "nameOnCard": "Name on card",
+  "nationalCode": "National Code",
+  "nationalId": "National id",
+  "nearbyPlaces": "Nearby places",
+  "nearbyUniversity": "Nearby university",
+  "networksAndContact": "Networks and contact",
+  "new_": "New",
+  "newcomer": "Newcomer",
+  "newcomerLevelDescription": "Just started, know the rules",
+  "newItem": "New {item}",
+  "@newItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "newMessage": "New message",
+  "newPassword": "New password",
+  "newPost": "New post",
+  "newRequest": "New Request",
+  "newStaffMember": "New staff member",
+  "next": "Next",
+  "nextItem": "Next {item}",
+  "@nextItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "night": "Night",
+  "nightRate": "Night rate",
+  "nights": "Nights",
+  "noActiveSubscription": "No active subscription",
+  "noAnnotationsYet": "No highlights or notes yet. Select some text to add one.",
+  "noBarcodeWasFoundInTheImage": "No barcode was found in the image",
+  "noBookmarksYet": "No bookmarks yet.",
+  "noCameraWasFound": "No camera was found",
+  "noCategoriesYet": "No categories yet",
+  "noData": "No data",
+  "noDownloads": "No downloads yet",
+  "noFill": "No fill",
+  "noGoldTransactionsYet": "No gold transactions yet",
+  "noInternet": "No internet connection",
+  "noItemsFound": "No {items} found",
+  "@noItemsFound": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "noLyricsFound": "No lyrics found",
+  "noMatchesYet": "The schedule hasn't been generated yet",
+  "none": "None",
+  "noNotesYet": "No notes yet. Add a note at the current time with the + button.",
+  "noNotifications": "No notifications",
+  "noPlacesNearby": "No places nearby",
+  "noProductsYet": "No products yet",
+  "noResponseFromTheServer": "No response from the server",
+  "noResults": "No results",
+  "noReviewsYet": "No reviews yet",
+  "normal": "Normal",
+  "normalText": "Normal Text",
+  "notApproved": "Not approved",
+  "note": "Note",
+  "notes": "Notes",
+  "notifBookingCancelled": "A booking at {subject} was cancelled",
+  "@notifBookingCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifBookingShare": "You share a booking at {subject} — pay your share",
+  "@notifBookingShare": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifBookingSoon": "Your booking at {subject} starts within an hour",
+  "@notifBookingSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifChallenge": "{subject} challenged you to a game",
+  "@notifChallenge": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifEntryApproved": "Your registration in {subject} was approved",
+  "@notifEntryApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifEntryRejected": "Your registration in {subject} was rejected",
+  "@notifEntryRejected": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameCancelled": "The game {subject} was cancelled",
+  "@notifGameCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameInvite": "{subject} invited you to a game",
+  "@notifGameInvite": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameSoon": "Your game {subject} starts within an hour",
+  "@notifGameSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifications": "Notifications",
+  "notifJoinApproved": "You're in: {subject}",
+  "@notifJoinApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifJoinRequest": "{subject} asked to join your game",
+  "@notifJoinRequest": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifMatchResult": "A result was recorded in {subject}",
+  "@notifMatchResult": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifMatchSoon": "Your match in {subject} starts within an hour",
+  "@notifMatchSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewBadge": "New badge: {subject}",
+  "@notifNewBadge": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewBooking": "New booking at {subject}",
+  "@notifNewBooking": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewEntry": "New registration in {subject}",
+  "@notifNewEntry": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewReaction": "{subject} liked your post",
+  "@notifNewReaction": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewReply": "{subject} replied to your post",
+  "@notifNewReply": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifPlayerJoined": "{subject} joined your game",
+  "@notifPlayerJoined": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifPlayerLeft": "{subject} left your game",
+  "@notifPlayerLeft": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentCancelled": "{subject} was cancelled",
+  "@notifTournamentCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentFinished": "{subject} is over — see the final standings",
+  "@notifTournamentFinished": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentStarted": "{subject} has started — your matches are out",
+  "@notifTournamentStarted": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueApproved": "{subject} was approved and is now listed",
+  "@notifVenueApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueRejected": "{subject} was not approved",
+  "@notifVenueRejected": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueSuspended": "{subject} was suspended",
+  "@notifVenueSuspended": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notNow": "Not Now",
+  "noTracksAvailable": "No tracks available",
+  "nowPlaying": "Now playing",
+  "number": "Number",
+  "numberedList": "Numbered List",
+  "numberOfGuests": "Number of Guests",
+  "numberOfNights": "Number of nights",
+  "nUp": "Pages per sheet",
+  "occupancy": "Occupancy",
+  "off": "Off",
+  "ok": "OK",
+  "onlinePayment": "Online payment",
+  "opacity": "Opacity",
+  "open": "Open",
+  "openBalance": "Open Balance",
+  "openGames": "Open game requests",
+  "openInBrowser": "Open in Browser",
+  "opensAt": "Opens At",
+  "openSettings": "Open settings",
+  "openThisPageInSafariThenAddItToYourHomeScreen": "Open this page in Safari, then add it to your Home Screen",
+  "openUntilTime": "Open until {time}",
+  "@openUntilTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "operations": "Operations",
+  "operator": "Operator",
+  "optimize": "Optimize",
+  "or": "or",
+  "orderId": "Order id",
+  "organizer": "Organizer",
+  "original": "Original",
+  "other": "Other",
+  "otpIsInvalid": "OTP is invalid",
+  "outline": "Outline",
+  "overdue": "Overdue",
+  "owner": "Owner",
+  "ownerMobile": "Owner Mobile",
+  "ownerNationalCode": "Owner National Code",
+  "padel": "Padel",
+  "page": "Page",
+  "paged": "Paged",
+  "pageDirection": "Page direction",
+  "pageNumbers": "Page numbers",
+  "pages": "Pages",
+  "pageTour": "Page tour",
+  "paid": "Paid",
+  "paidAmount": "Paid Amount",
+  "pairACardReaderFirst": "Pair a card reader first",
+  "pan": "Pan",
+  "paragraph": "Paragraph",
+  "paragraphSpacing": "Paragraph spacing",
+  "parking": "Parking",
+  "parkingReports": "Parking Reports",
+  "parkingSpot": "Parking spot",
+  "password": "Password",
+  "passwordIsRequired": "Password is required",
+  "passwordMustBeAtLeast8Characters": "Password must be at least 8 characters",
+  "passwordMustContainUppercaseLowercaseNumberAndSpecialCharacter": "Password must contain uppercase, lowercase, number, and special character",
+  "past": "Past",
+  "pause": "Pause",
+  "pauseAll": "Pause all",
+  "paused": "Paused",
+  "pay": "Pay",
+  "payable": "Payable",
+  "payFromWallet": "Pay from wallet",
+  "payInvoice": "Pay Invoice",
+  "payment": "Payment",
+  "paymentFailed": "Payment failed.",
+  "paymentMethod": "Payment method",
+  "paymentSuccessful": "Payment successful",
+  "paymentWasSuccessful": "Payment was successful.",
+  "payWithTheBankGateway": "Pay with the bank gateway",
+  "payWithWallet": "Pay with wallet",
+  "pen": "Pen",
+  "penalty": "Penalty",
+  "pending": "Pending",
+  "pendingApproval": "Pending Approval",
+  "period": "Period",
+  "perMinuteAfterTheFirstHour": "Per-minute after the first hour",
+  "permissions": "Permissions",
+  "persian": "Persian",
+  "phoneNumber": "Phone Number",
+  "photoCategory": "Photo category",
+  "pickTheLocationOnTheMap": "Tap the map to set the location",
+  "pictureInPicture": "Picture in picture",
+  "pin": "Pin",
+  "pinned": "Pinned",
+  "placeTheBarcodeInsideTheFrame": "Place the barcode inside the frame",
+  "plainText": "Plain text",
+  "plate": "Plate",
+  "play": "Play",
+  "playback": "Playback",
+  "playbackSpeed": "Playback speed",
+  "players": "Players",
+  "playVideo": "Play video",
+  "pleaseAddYourSignatureFirst": "Please add your signature first",
+  "pleaseCheckYourInput": "Please check your input",
+  "pleaseSelectAItem": "Please select a {item}",
+  "@pleaseSelectAItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "pointAtASurfaceWithMoreDetail": "Point at a surface with more detail",
+  "pointYourCameraAtAQrCode": "Point your camera at a QR code",
+  "pointYourCameraAtTheImage": "Point your camera at the image",
+  "policies": "Policies",
+  "postalCode": "Postal Code",
+  "posts": "Posts",
+  "precise": "Precise",
+  "preview": "Preview",
+  "previous": "Previous",
+  "previousItem": "Previous {item}",
+  "@previousItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "price": "Price",
+  "pricePerItem": "Price per {item}",
+  "@pricePerItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "print": "Print",
+  "prize": "Prize",
+  "processing": "Processing",
+  "profile": "Profile",
+  "programs": "Programs",
+  "propertyType": "Property type",
+  "province": "Province",
+  "publish": "Publish",
+  "published": "Published",
+  "purchase": "Purchase",
+  "qrScansToday": "QR scans today",
+  "quality": "Quality",
+  "quantity": "Quantity",
+  "quarterly": "Quarterly",
+  "question": "Question",
+  "queue": "Queue",
+  "quote": "Quote",
+  "read": "Read",
+  "readingMode": "Reading mode",
+  "readingTime": "Reading Time",
+  "reason": "Reason",
+  "recentTransactions": "Recent Transactions",
+  "record": "Record",
+  "recordAgain": "Record again",
+  "recording": "Recording",
+  "rectangle": "Rectangle",
+  "redact": "Redact",
+  "redo": "Redo",
+  "reference": "Reference",
+  "refresh": "Refresh",
+  "refundAmount": "Refund amount",
+  "region": "Region",
+  "register": "Register",
+  "registerANewSubscription": "Register a new subscription",
+  "registrationDate": "Registration Date",
+  "registrationNumber": "Registration Number",
+  "reject": "Reject",
+  "rejected": "Rejected",
+  "rejectionReason": "Rejection Reason",
+  "remaining": "Remaining",
+  "remove": "Remove",
+  "removeBlock": "Remove Block",
+  "removeBookmark": "Remove bookmark",
+  "removeColumn": "Remove Column",
+  "removeFromQueue": "Remove from queue",
+  "removeLastPoint": "Remove last point",
+  "removesTheHiddenTextPermanently": "Removes the hidden text permanently",
+  "renew": "Renew",
+  "renewContract": "Renew contract",
+  "renewSubscription": "Renew subscription",
+  "rent": "Rent",
+  "repeatAll": "Repeat all",
+  "repeatOff": "Repeat off",
+  "repeatOne": "Repeat one",
+  "replaceAll": "Replace All",
+  "replaced": "Replaced",
+  "replaceWith": "Replace With",
+  "report": "Report",
+  "reports": "Reports",
+  "request": "Request",
+  "required": "Required",
+  "requiredDocuments": "Required documents",
+  "resend": "Resend",
+  "resendCode": "Resend code",
+  "resendCodeIn": "Resend code in {time}",
+  "@resendCodeIn": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "reservation": "Reservation",
+  "reservations": "Reservations",
+  "reset": "Reset",
+  "resetFilters": "Reset filters",
+  "resetPassword": "Reset password",
+  "resident": "Resident",
+  "residents": "Residents",
+  "resolution": "Resolution",
+  "resume": "Resume",
+  "resumeAll": "Resume all",
+  "resumeFrom": "Resume from {position}",
+  "@resumeFrom": {
+    "placeholders": {
+      "position": {}
+    }
+  },
+  "retry": "Retry",
+  "returnDate": "Return Date",
+  "reviews": "Reviews",
+  "rial": "Rial",
+  "richTextEditor": "Rich Text Editor",
+  "rightToLeft": "Right to left",
+  "room": "Room",
+  "roomRevenue": "Room Revenue",
+  "rooms": "Rooms",
+  "roomView": "Room view",
+  "rotate": "Rotate",
+  "rotateLeft": "Rotate left",
+  "rotateRight": "Rotate right",
+  "roundedRectangle": "Rounded rectangle",
+  "roundNumber": "Round {number}",
+  "@roundNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "roundUpToAFullHour": "Round up to a full hour",
+  "rows": "Rows",
+  "rules": "Rules",
+  "saturation": "Saturation",
+  "saturday": "Saturday",
+  "save": "Save",
+  "saveAs": "Save as…",
+  "saveChanges": "Save changes",
+  "saved": "Saved",
+  "savedSuccessfully": "Saved successfully",
+  "saveItem": "Save {item}",
+  "@saveItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "saveSignature": "Save signature",
+  "saveTo": "Save to",
+  "scanBarcode": "Scan Barcode",
+  "scanFromGallery": "Scan from Gallery",
+  "screenshot": "Screenshot",
+  "screenshotSaved": "Screenshot saved",
+  "scrollDownAndTapAddToHomeScreen": "Scroll down and tap \"Add to Home Screen\"",
+  "search": "Search",
+  "searchAndSelect": "Search and Select",
+  "searchCountryCodeOrDialCode": "Search country, code, or dial code",
+  "secureConnectionToTheCardReaderFailed": "Secure connection to the card reader failed",
+  "secureConnectionToTheServerFailed": "Secure connection to the server failed",
+  "seekBackward": "Seek backward",
+  "seekForward": "Seek forward",
+  "select": "Select",
+  "selectAItem": "Select a {item}",
+  "@selectAItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "selectAll": "Select all",
+  "selectionAccuracy": "Highlight accuracy",
+  "selectItem": "Select {item}",
+  "@selectItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "sellGold": "Sell gold",
+  "sellingPrice": "Selling price",
+  "semiPro": "Semi-pro",
+  "semiProLevelDescription": "Competes in official tournaments",
+  "send": "Send",
+  "sendItem": "Send {item}",
+  "@sendItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "sentTo": "Sent to {mobile}",
+  "@sentTo": {
+    "placeholders": {
+      "mobile": {}
+    }
+  },
+  "sepia": "Sepia",
+  "serial": "Serial",
+  "serverAddressCouldNotBeFound": "Server address could not be found",
+  "serverError": "Server error",
+  "services": "Services",
+  "setAsCover": "Set as cover",
+  "setPointA": "Set point A",
+  "setPointB": "Set point B",
+  "settings": "Settings",
+  "settleContract": "Settle and check out",
+  "settled": "Settled",
+  "shapes": "Shapes",
+  "share": "Share",
+  "shift": "Shift",
+  "shiftRevenue": "Shift revenue",
+  "shifts": "Shifts",
+  "shiftStarted": "Shift started",
+  "shortIntroduction": "Short Introduction",
+  "show": "Show",
+  "showFor": "Show on video for",
+  "showInFolder": "Show in folder",
+  "showItem": "Show {item}",
+  "@showItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "shuffle": "Shuffle",
+  "signInOrSignUp": "Sign in or sign up",
+  "signInToContinue": "Sign in to continue",
+  "signInWithGoogle": "Continue with Google",
+  "signInWithMobileNumber": "Sign in with mobile number",
+  "signInWithYourPhoneNumberNoPasswordNeeded": "Sign in with your phone number no password needed",
+  "simCardNumber": "SIM Card Number",
+  "simCardSerial": "SIM Card Serial",
+  "simultaneousDownloads": "Simultaneous downloads",
+  "singlePage": "Single page",
+  "size": "Size",
+  "skip": "Skip",
+  "skipThisVersion": "Skip this version",
+  "sleepTimer": "Sleep timer",
+  "slotLength": "Slot length",
+  "slowDownYouAreMovingTooFast": "Slow down, you are moving too fast",
+  "snooker": "Snooker",
+  "solidFill": "Solid fill",
+  "somethingWentWrong": "Something went wrong",
+  "sortBy": "Sort by",
+  "specialPlates": "Special plates",
+  "specs": "Specs",
+  "speed": "Speed",
+  "speedLimit": "Speed limit",
+  "split": "Split",
+  "sport": "Sport",
+  "sports": "Sports",
+  "spotNumber": "Spot number",
+  "spread": "Page layout",
+  "square": "Square",
+  "squash": "Squash",
+  "squiggly": "Squiggly",
+  "staff": "Staff",
+  "stars": "Stars",
+  "startAr": "Start AR",
+  "startCapture": "Start capture",
+  "startDate": "Start Date",
+  "startOver": "Start over",
+  "state": "State",
+  "statistics": "Statistics",
+  "status": "Status",
+  "stock": "Stock",
+  "stop": "Stop",
+  "storageCache": "Cache",
+  "storageManager": "Storage Manager",
+  "storageSupport": "App data",
+  "storageTemp": "Temporary",
+  "storageVault": "Encrypted",
+  "store": "Store",
+  "storeAddress": "Store Address",
+  "storePhone": "Store Phone",
+  "stores": "Stores",
+  "storeType": "Store Type",
+  "stretch": "Stretch",
+  "strikethrough": "Strikethrough",
+  "strokeWidth": "Stroke width",
+  "submit": "Submit",
+  "submitted": "Submitted",
+  "subscript": "Subscript",
+  "subscription": "Subscription",
+  "subscriptionPlans": "Subscription plans",
+  "subscriptions": "Subscriptions",
+  "subscriptionsAndPlans": "Subscriptions and plans",
+  "subtitleDelay": "Subtitle delay",
+  "subtitles": "Subtitles",
+  "subtitleSize": "Subtitle size",
+  "subtitleTrack": "Subtitle track",
+  "successful": "Successful",
+  "sunday": "Sunday",
+  "superAdmin": "Super admin",
+  "superscript": "Superscript",
+  "surface": "Surface",
+  "switchCamera": "Switch Camera",
+  "switchToCalendar": "Switch to calendar",
+  "switchToTextInput": "Switch to text input",
+  "syncing": "Syncing",
+  "system": "System",
+  "table": "Table",
+  "takePhoto": "Take photo",
+  "tapAddInTheTopRightCorner": "Tap \"Add\" in the top-right corner",
+  "tapTheShareButtonInSafarisToolbar": "Tap the Share button in Safari's toolbar",
+  "tapToAddAPoint": "Tap to add a point",
+  "tapToBrowseYourFiles": "Tap to browse your files",
+  "tapToPlace": "Tap to place",
+  "tariff": "Tariff",
+  "tariffs": "Tariffs",
+  "task": "Task",
+  "taxpayerName": "Taxpayer Name",
+  "teamMember": "Team member",
+  "telegram": "Telegram",
+  "tennis": "Tennis",
+  "terminals": "Terminals",
+  "termsAndConditions": "Terms and conditions",
+  "text": "Text",
+  "textBox": "Text box",
+  "thanksForYourReview": "Thanks for your review",
+  "theCardReaderCodeIsNotValid": "The card reader code is not valid",
+  "theCardReaderDidNotRespond": "The card reader did not respond",
+  "theCardReaderDisconnected": "The card reader disconnected",
+  "theCardReaderRejectedThisPhonePairAgain": "The card reader rejected this phone; pair again",
+  "theEnteredNationalCodeIsIncorrect": "The entered national code is incorrect.",
+  "theEnteredVerificationCodeIsIncorrect": "The entered verification code is incorrect.",
+  "theme": "Theme",
+  "thePaymentHasNotBeenConfirmedYet": "The payment has not been confirmed yet",
+  "theShiftWasClosed": "The shift was closed",
+  "theVideoMustBeAtLeast4Seconds": "The video must be at least 4 seconds",
+  "thickness": "Thickness",
+  "thisFieldIsInvalid": "This field is invalid.",
+  "thisFieldIsRequired": "This field is required.",
+  "thisLinkIsBlocked": "This link is blocked",
+  "thisPageCouldNotBeRendered": "This page could not be rendered",
+  "thumbnails": "Thumbnails",
+  "thursday": "Thursday",
+  "time": "Time",
+  "title": "Title",
+  "to": "To",
+  "today": "Today",
+  "toman": "Toman",
+  "tools": "Tools",
+  "topUpWallet": "Top up wallet",
+  "total": "Total",
+  "totalItem": "Total {item}",
+  "@totalItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "totalItems": "Total items",
+  "tournaments": "Tournaments",
+  "trackingCode": "Tracking code",
+  "trackingNumber": "Tracking Number",
+  "transactionId": "Transaction ID",
+  "transactionReceipt": "Transaction receipt",
+  "transactions": "Transactions",
+  "transactionType": "Transaction type",
+  "tuesday": "Tuesday",
+  "twoPages": "Two pages",
+  "type": "Type",
+  "unassigned": "Unassigned",
+  "unblock": "Unblock",
+  "underline": "Underline",
+  "undo": "Undo",
+  "unexpectedErrorPleaseTryAgain": "Unexpected Error, Please try again",
+  "uniqueTaxCode": "Unique Tax Code",
+  "unit": "Unit",
+  "universityWalkMinutes": "Walk to university (min)",
+  "unknownArtist": "Unknown artist",
+  "unknownTitle": "Unknown title",
+  "unlimited": "Unlimited",
+  "unlockControls": "Unlock controls",
+  "unmute": "Unmute",
+  "unpaid": "Unpaid",
+  "unpin": "Unpin",
+  "unsavedChanges": "Unsaved changes",
+  "until": "until",
+  "upcoming": "Upcoming",
+  "updateAvailable": "Update available",
+  "updateAvailableDescription": "A new version of the app is available. Update to get the latest features and fixes.",
+  "updateRequired": "Update required",
+  "updateRequiredDescription": "This version of the app is no longer supported. Please update to continue.",
+  "url": "URL",
+  "user": "User",
+  "username": "Username",
+  "useThisLocation": "Use this location",
+  "validUntil": "Valid until",
+  "value": "Value",
+  "vehicleType": "Vehicle type",
+  "venue": "Venue",
+  "verificationCode": "Verification code",
+  "verified": "Verified",
+  "verifying": "Verifying",
+  "version": "Version",
+  "video": "Video",
+  "videoFilters": "Video filters",
+  "videoNotes": "Video notes",
+  "videos": "Videos",
+  "view": "View",
+  "viewInAr": "View in AR",
+  "viewInYourSpace": "View in your space",
+  "viewItem": "View {item}",
+  "@viewItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "virtualizer": "Virtualizer",
+  "visible": "Visible",
+  "visitingHours": "Visiting hours",
+  "visitorName": "Visitor Name",
+  "visitWebsite": "Visit website",
+  "waitingForLocation": "Waiting for location",
+  "waitingForNetwork": "Waiting for network",
+  "waitingForWifi": "Waiting for wifi",
+  "walkMinutes": "Time (min)",
+  "wallet": "Wallet",
+  "watermark": "Watermark",
+  "website": "Website",
+  "wednesday": "Wednesday",
+  "weekly": "Weekly",
+  "welcome": "Welcome",
+  "whatsapp": "WhatsApp",
+  "whatsNew": "What's new",
+  "when": "When",
+  "where": "Where",
+  "whiteFill": "White fill (cover)",
+  "wifiOnly": "Wi-Fi only",
+  "words": "Words",
+  "wordSpacing": "Word spacing",
+  "workingHours": "Working hours",
+  "writeAReview": "Write a review",
+  "writeSomething": "Write something...",
+  "writeYourNote": "Write your note…",
+  "year": "Year",
+  "yesterday": "Yesterday",
+  "youAreOffline": "You are offline",
+  "youHaveNoReservationsYet": "You have no reservations yet",
+  "youHaveNotRegisteredAnyItemsYet": "You have not registered any {items} yet",
+  "@youHaveNotRegisteredAnyItemsYet": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "youHaveNotSubmittedAnyTaxpayerRequestYet": "You have not submitted any taxpayer request yet.",
+  "yourItem": "Your {item}",
+  "@yourItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "yourLocation": "Your location",
+  "yourRating": "Your rating",
+  "yourSessionHasExpiredPleaseSignInAgain": "Your session has expired. Please sign in again.",
+  "yourSubscriptionEndsSoon": "Your subscription ends soon",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "@@x-section-admin": "u_admin_flutter (admin panel)",
+  "accountOwnerMatchesTheSeller": "The account owner matches the seller",
+  "action": "Action",
+  "activeStores": "Active stores",
+  "activeSubscriptions": "Active subscriptions",
+  "activeSystems": "Active systems",
+  "activityLog": "Activity Log",
+  "addMember": "Add member",
+  "admin": "Admin",
+  "adminOtp": "Admin OTP",
+  "admins": "Admins",
+  "allCurrencies": "All Currencies",
+  "allowedIps": "Allowed IPs",
+  "allowsNegativeBalance": "Allows Negative Balance",
+  "allSystemsWithoutSubscription": "This organization has no subscription and can use every system.",
+  "apiCallCosts": "API call costs",
+  "apiKey": "API Key",
+  "apiRequestLogs": "API Request Logs",
+  "appearance": "Appearance",
+  "applicationLogs": "Application Logs",
+  "approval": "Approval",
+  "appSettings": "App Settings",
+  "appVersion": "App Version",
+  "appVersions": "App versions",
+  "architecture": "Architecture",
+  "areYouSureToDeleteThisUser": "Are you sure to Delete this User?",
+  "areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem": "Are you sure you want to approve and register this taxpayer in the Namat system?",
+  "areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem": "Are you sure you want to approve and register this terminal in the Avreen system?",
+  "areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments": "Are you sure you want to approve this user with all of their documents?",
+  "areYouSureYouWantToClearAllLogs": "Are you sure you want to clear all logs?",
+  "areYouSureYouWantToDeleteThisModel": "Are you sure you want to delete this model?",
+  "assigned": "Assigned",
+  "assignee": "Assignee",
+  "attendance": "Attendance",
+  "autoRefresh": "Auto Refresh",
+  "available": "Available",
+  "availableCredit": "Available credit",
+  "averageDuration": "Average Duration",
+  "awaitingSettlement": "Awaiting settlement",
+  "background": "Background",
+  "balanceAfterTransaction": "Balance After Transaction",
+  "bankAccountId": "Bank Account ID",
+  "bankInfo": "Bank details",
+  "bankInfoMissing": "No bank details",
+  "barcodeQrGenerator": "Barcode / QR generator",
+  "baseCurrency": "Base Currency",
+  "basicSettings": "Basic settings",
+  "beds": "Beds",
+  "bindAnExistingTerminalToAMerchant": "Bind an existing terminal to a merchant.",
+  "birthCertificate": "Birth Certificate",
+  "birthDate": "Birth Date",
+  "blog": "Blog",
+  "blogs": "Blogs",
+  "brands": "Brands",
+  "brokers": "Brokers",
+  "bulkImportTerminals": "Bulk Import Terminals",
+  "businessTitle": "Business Title",
+  "buttonLink": "Button Link",
+  "buttonText": "Button Text",
+  "buyerUsers": "Buyer users",
+  "cacheCleared": "Cache Cleared",
+  "cacheHitRatio": "Cache hit ratio",
+  "callingCode": "Calling code",
+  "candlestickChart": "Candlestick Chart",
+  "chargeAndInternet": "Charge and internet",
+  "checkInChecklist": "Check-in Checklist",
+  "checklistDamageHint": "Damages create an invoice for the resident and go to their ledger.",
+  "checklistItem": "Checklist Item",
+  "checkOutChecklist": "Check-out Checklist",
+  "clearLogs": "Clear Logs",
+  "closeDayHint": "Unarrived reservations of this day are marked as no-show.",
+  "closingPrice": "Closing Price",
+  "comments": "Comments",
+  "commissionPercent": "Commission percent",
+  "configuration": "Configuration",
+  "connectionsByState": "Connections by state",
+  "connectionType": "Connection Type",
+  "content": "Content",
+  "contracts": "Contracts",
+  "contractsExpiringSoon": "Contracts Expiring Soon",
+  "converter": "Converter",
+  "copyJson": "Copy JSON",
+  "copyThisTokenNowItIsShownOnlyOnce": "Copy this token now, it is shown only once",
+  "cores": "cores",
+  "cornerRadius": "Corner radius",
+  "cost": "Cost",
+  "count": "Count",
+  "counterparty": "Counterparty",
+  "countPerPage": "{count} per page",
+  "@countPerPage": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countReports": "{count} reports",
+  "@countReports": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countRows": "{count} rows",
+  "@countRows": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countRowsAffected": "{count} rows affected",
+  "@countRowsAffected": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countTables": "{count} tables",
+  "@countTables": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "cpuUsage": "CPU Usage",
+  "createApiToken": "Create API token",
+  "createContract": "Create Contract",
+  "createItem": "Create {item}",
+  "@createItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "createOrUpdateAnEndUserByPhoneNumber": "Create or update an end user by phone number.",
+  "createSuggestedPlans": "Create suggested plans",
+  "createSuggestedPlansHint": "5 single-system plans and 4 bundles are created with suggested prices. You can edit or delete each of them afterwards.",
+  "creator": "Creator",
+  "creatorId": "Creator ID",
+  "creditFacilities": "Credit facilities",
+  "creditor": "Creditor",
+  "cryptoTester": "Crypto Tester",
+  "currentPlan": "Current plan",
+  "currentRate": "Current rate",
+  "custodyProgram": "Custody program",
+  "custodyPrograms": "Custody programs",
+  "dailyActivity": "Daily Activity",
+  "dailyInOut": "Daily In / Out",
+  "dailyPenalty": "Daily Penalty %",
+  "dailyPrice": "Daily Price",
+  "damage": "Damage",
+  "damaged": "Damaged",
+  "data": "Data",
+  "database": "Database",
+  "databaseConsole": "Database Console",
+  "databaseSize": "Database size",
+  "dayCount": "Days",
+  "daysOverdue": "Days Overdue",
+  "deadRowsVacuum": "Dead rows (vacuum)",
+  "debt": "Debt",
+  "debtAmount": "Debt Amount",
+  "declaredStock": "Declared stock",
+  "decode": "Decode",
+  "decrypt": "Decrypt",
+  "deductionReason": "Reason for deductions",
+  "deductions": "Deductions and damages",
+  "deleteThisRowCannotBeUndone": "Delete this row? This cannot be undone.",
+  "detail1": "Detail 1",
+  "detail2": "Detail 2",
+  "deviceType": "Device Type",
+  "diskUsage": "Disk Usage",
+  "dormApplication": "Residence Application",
+  "dormApplications": "Residence Applications",
+  "dormAvailable": "Dorm Available",
+  "dormBeds": "Dorm Beds",
+  "dormDashboard": "Dorm dashboard",
+  "dormOccupied": "Dorm Occupied",
+  "dormRecords": "Logs and Notices",
+  "dormRooms": "Dorm Rooms",
+  "dormsByCity": "Dorms by City",
+  "downloadData": "Download Data",
+  "draft": "Draft",
+  "due": "Due",
+  "editRow": "Edit row",
+  "electronicAgreement": "Electronic agreement",
+  "embassies": "Embassies",
+  "emergencyContact": "Emergency Contact",
+  "encode": "Encode",
+  "encrypt": "Encrypt",
+  "encryptDecryptEncodeAndHashTextLocallyNoServerCalls": "Encrypt, decrypt, encode and hash text locally — no server calls.",
+  "ends": "Ends",
+  "enter": "Enter",
+  "enterAMessageForTheSeller": "Enter a message for the seller.",
+  "enterAValidColor": "Enter a valid color like #1D4ED8.",
+  "entityOverview": "Entity Overview",
+  "errorCorrection": "Error correction",
+  "errors": "Errors",
+  "exactStatusCode": "Exact Status Code",
+  "exception": "Exception",
+  "exchangeRates": "Exchange Rates",
+  "expiringSoon": "Expiring Soon",
+  "extraCharge": "Extra Charge",
+  "fatherName": "Father Name",
+  "feePercent": "Fee percent",
+  "female": "Female",
+  "fileManager": "File Manager",
+  "fillRequiredFields": "Please fill the required fields.",
+  "filterItem": "Filter {item}",
+  "@filterItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "finalApproval": "Final Approval",
+  "finance": "Finance",
+  "financialOperations": "Financial & Operations",
+  "financialOverview": "Financial Overview",
+  "firstSignatory": "First Signatory",
+  "fixMismatch": "Fix Mismatch",
+  "folder": "Folder",
+  "foreground": "Foreground",
+  "foreignKeys": "Foreign Keys",
+  "framework": "Framework",
+  "freeMarket": "Free Market",
+  "gatewayPayments": "Gateway Payments",
+  "general": "General",
+  "generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind": "Generate and fully customize QR codes and barcodes of every kind.",
+  "generateOtp": "Generate OTP",
+  "generateTheSupportPasswordForABoundTerminal": "Generate the support password for a bound terminal.",
+  "gold": "Gold",
+  "goldApiTokens": "Gold API tokens",
+  "goldOrders": "Gold orders",
+  "gradient": "Gradient",
+  "grantSubscription": "Grant a subscription without payment",
+  "groupName": "Group Name",
+  "groupReservation": "Group Reservation",
+  "guestList": "Guest List",
+  "guestPhone": "Guest Phone",
+  "guestReport": "Guest Report",
+  "guestReportHint": "The list is copied for Excel, ready for the police registration system.",
+  "hash": "Hash",
+  "healthy": "OK",
+  "heldQuantity": "Held quantity",
+  "hexColor": "Hex Color",
+  "high": "High",
+  "highestAmount": "Highest Amount",
+  "highestBalance": "Highest Balance",
+  "hotelDashboard": "Hotel dashboard",
+  "hotelOccupied": "Occupied rooms",
+  "hotelRooms": "Hotel Rooms",
+  "hotelsByCity": "Hotels by City",
+  "hourlyPrice": "Hourly Price",
+  "icon": "Icon",
+  "id": "ID",
+  "imei": "IMEI",
+  "imported": "Imported",
+  "inactive": "Inactive",
+  "indexes": "Indexes",
+  "indexUsage": "Index usage",
+  "inHouse": "In House",
+  "inputText": "Input Text",
+  "inquiryCacheDurationsDays": "Inquiry cache durations (days)",
+  "insertRow": "Insert row",
+  "institutionId": "Institution ID",
+  "international": "International",
+  "internationalRatesAreUpdatedOnceADay": "International rates are updated once a day.",
+  "invoices": "Invoices",
+  "ipAddress": "IP Address",
+  "item": "Item",
+  "items": "Items",
+  "itemsByType": "{items} by type",
+  "@itemsByType": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "itemSize": "{item} size",
+  "@itemSize": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "ivEncoding": "IV Encoding",
+  "ivInitializationVector": "IV (Initialization Vector)",
+  "joinedDate": "Joined Date",
+  "keepPrice": "Keep the price",
+  "keyEncoding": "Key Encoding",
+  "keySize": "Key Size",
+  "label": "Label",
+  "languages": "Languages",
+  "last7Days": "Last 7 days",
+  "lastAudit": "Last Audit",
+  "lastUpdated": "Last updated",
+  "latestBuildNumber": "Latest build number",
+  "latestVersionName": "Latest version name",
+  "latitude": "Latitude",
+  "laundryMachine": "Laundry Machine",
+  "laundryMachines": "Laundry Machines (comma separated)",
+  "laundrySlotMinutes": "Laundry Slot (minutes)",
+  "ledger": "Ledger",
+  "ledgerIsBalanced": "Ledger Is Balanced",
+  "ledgerIsNotBalanced": "Ledger Is Not Balanced",
+  "lineChart": "Line Chart",
+  "loadAverage": "Load Average",
+  "logs": "Logs",
+  "longitude": "Longitude",
+  "longRunningQueries": "Long-running queries",
+  "low": "Low",
+  "lowestAmount": "Lowest Amount",
+  "lowestBalance": "Lowest Balance",
+  "machineName": "Machine Name",
+  "makingChargePercent": "Making charge percent",
+  "male": "Male",
+  "markAsPaid": "Mark as Paid",
+  "market": "Market",
+  "markThisInvoiceAsFullyPaid": "Mark this invoice as fully paid?",
+  "maxDurationMs": "Max Duration (ms)",
+  "maximumItem": "Maximum {item}",
+  "@maximumItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "maxPrice": "Max Price",
+  "maxPurchase": "Max purchase",
+  "maxStayDays": "Max stay days",
+  "mcc": "MCC",
+  "meal": "Meal",
+  "mealsAndLaundry": "Meals and Laundry",
+  "members": "Members",
+  "memoryUsage": "Memory Usage",
+  "merchants": "Merchants",
+  "messageToSeller": "Message To Seller",
+  "method": "Method",
+  "minBuildNumber": "Minimum build number",
+  "minDurationMs": "Min Duration (ms)",
+  "minNights": "Minimum Nights",
+  "minPrice": "Min Price",
+  "minPurchase": "Min purchase",
+  "minute": "Minute",
+  "mismatchedWallets": "Mismatched Wallets",
+  "mode": "Mode",
+  "modified": "Modified",
+  "moduleShape": "Module shape",
+  "moneyIn": "Money In",
+  "moneyOut": "Money Out",
+  "monthCount": "Months",
+  "monthlyRevenue": "Monthly Revenue",
+  "monthlyRevenueDebtPaidPenalty": "Monthly Revenue (Debt / Paid / Penalty)",
+  "mostFailingPaths": "Most Failing Paths",
+  "moveTo": "Move To",
+  "nationalCardBack": "National Card (Back)",
+  "nationalCardFront": "National Card (Front)",
+  "nationality": "Nationality",
+  "nationalityMustBeATwoLetterCountryCode": "Nationality must be a two-letter country code",
+  "needsChanges": "Needs Changes",
+  "needsReview": "Needs Review",
+  "negativeWallets": "Negative Wallets",
+  "net": "Net",
+  "newEntry": "New entry",
+  "newestFirst": "Newest First",
+  "newFolder": "New Folder",
+  "newName": "New Name",
+  "next30Days": "Next 30 Days",
+  "nightAudit": "Night Audit",
+  "no": "No",
+  "noApiTokensYet": "No API tokens yet",
+  "noGoldOrdersYet": "No gold orders yet",
+  "noMerchantSelected": "No Merchant Selected",
+  "noOpenReports": "No open reports",
+  "noPlacesWaitingForReview": "No places waiting for review",
+  "noRows": "No rows",
+  "noRowsMatchTheFilter": "No rows match the filter.",
+  "noShows": "No Shows",
+  "noStructure": "No structure",
+  "noTables": "No tables",
+  "noTableSelected": "No table selected",
+  "notUploaded": "Not Uploaded",
+  "occupied": "Occupied",
+  "oldestFirst": "Oldest First",
+  "onePerLine": "One per line",
+  "onlyErrors": "Only Errors",
+  "onlyExceptions": "Only Exceptions",
+  "openingPrice": "Opening Price",
+  "operatingSystem": "Operating System",
+  "order": "Order",
+  "organization": "Organization",
+  "organizationInfo": "Organization Info",
+  "organizations": "Organizations",
+  "osMetrics": "OS Metrics",
+  "otpCode": "OTP Code",
+  "otpIsValid": "OTP is valid",
+  "otpLength": "OTP Length",
+  "otpTools": "OTP Tools",
+  "output": "Output",
+  "overdueInvoices": "Overdue Invoices",
+  "ownerAllPermissions": "Owner — all permissions",
+  "ownerPhoneNumber": "Owner Phone Number",
+  "padding": "Padding",
+  "paidPaymentsByType": "Paid Payments By Type",
+  "parkingReport": "Parking Report",
+  "passport": "Passport",
+  "passportNumber": "Passport Number",
+  "passwordMinLength": "Password must be at least 6 characters.",
+  "path": "Path",
+  "pathContains": "Path Contains",
+  "payments": "Payments",
+  "paymentsAndSettlements": "Payments & settlements",
+  "paymentsByStatus": "Payments By Status",
+  "pendingVerification": "Pending Verification",
+  "phoneNumberOrNationalCode": "Phone number or national code",
+  "photos": "Photos",
+  "photosAreSuitable": "Photos are suitable",
+  "pickATableToBrowseOrOpenQuery": "Pick a table from the left to browse and edit its data, or open the Query tab.",
+  "pinAmounts": "PIN amounts",
+  "pinMatchesTheAddress": "The pin matches the address",
+  "place": "Place",
+  "placeApprovals": "Place approvals",
+  "placeCategories": "Place categories",
+  "planDorm": "Dorm and boarding house",
+  "planDormDescription": "For student dorms and boarding houses",
+  "planEverything": "Every system",
+  "planEverythingDescription": "Hotel, dorm and staff",
+  "planFeatures": "Features shown on the website (one per line)",
+  "planFullDorm": "Complete dorm",
+  "planFullDormDescription": "Dorm with staff",
+  "planFullHotel": "Complete hotel",
+  "planFullHotelDescription": "Hotel with staff",
+  "planHotelDescription": "For hotels, apartment hotels and guest houses",
+  "planLimits": "Limits (empty = unlimited, 0 = none)",
+  "planStaffDescription": "Shifts, tasks and maintenance requests",
+  "platformCommission": "Platform commission",
+  "platformOverview": "Platform overview",
+  "player": "Player",
+  "playerSportProfiles": "Player sport profiles",
+  "pleaseEnterSomeInputText": "Please enter some input text.",
+  "pnApiTester": "Pn API Tester",
+  "previewNotAvailableForThisFileType": "Preview not available for this file type",
+  "priceHistory": "Price History",
+  "priceNight": "Price / Night",
+  "pricePercent": "Price Change (%)",
+  "pricePerPeriod": "Price per period (empty = not sold)",
+  "primarySport": "Main sport",
+  "printedAgreement": "Printed agreement",
+  "priority": "Priority",
+  "processUptime": "Process Uptime",
+  "products": "Products",
+  "providerAccount": "Provider account",
+  "providerBalances": "Provider balances",
+  "providerTransactions": "Provider transactions",
+  "quarter": "Quarter",
+  "query": "Query",
+  "queryString": "Query String",
+  "quietZone": "Quiet zone",
+  "rate": "Rate",
+  "rates": "Rates",
+  "ratesAndCalendar": "Rates and Calendar",
+  "readAUsersVerificationStatusAndMerchants": "Read a user's verification status and merchants.",
+  "reasonForRejectingItem": "Reason for rejecting {item}",
+  "@reasonForRejectingItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "received": "Received",
+  "receiver": "Receiver",
+  "recentContracts": "Recent Contracts",
+  "recentlyJoined": "Recently Joined",
+  "recentlyOnboardedMerchants": "Recently Onboarded Merchants",
+  "recentRowsSelected": "Recent rows (selected)",
+  "recordSettlement": "Record settlement",
+  "refreshTables": "Refresh tables",
+  "refunds": "Refunds",
+  "registerAMerchantForAFullyVerifiedUser": "Register a merchant for a fully verified user.",
+  "rejectDocuments": "Reject Documents",
+  "relation": "Relation",
+  "reload": "Reload",
+  "rename": "Rename",
+  "representative": "Representative",
+  "requestBody": "Request Body",
+  "requester": "Requester",
+  "requestHeaders": "Request Headers",
+  "requestSettlement": "Request withdrawal",
+  "requestsResponseDurationTrend": "Requests & Response Duration Trend",
+  "reserved": "Reserved",
+  "resolveAFullAddressFromA10DigitPostalCode": "Resolve a full address from a 10-digit postal code.",
+  "response": "Response",
+  "responseBody": "Response Body",
+  "responseHeaders": "Response Headers",
+  "review": "Review",
+  "reviewNote": "Review Note",
+  "revokeApiToken": "Revoke API token",
+  "roles": "Roles",
+  "round": "Round",
+  "rowCountsPerTable": "Row counts per table",
+  "rowDetails": "Row details",
+  "rowsPerPage": "Rows per page",
+  "run": "Run",
+  "scopes": "Scopes",
+  "score": "Score",
+  "scoreFormatHint": "Each set as A-B, separated by spaces; empty clears the result.",
+  "searchTables": "Search tables",
+  "secondSignatory": "Second Signatory",
+  "secretKey": "Secret Key",
+  "selectATableToGetStarted": "Select a table to get started",
+  "sellerMobile": "Seller Mobile",
+  "sellers": "Sellers",
+  "sender": "Sender",
+  "senderOrReceiver": "Sender Or Receiver",
+  "settlements": "Settlements",
+  "signatoryName": "Signatory Name",
+  "signature": "Signature",
+  "skipped": "Skipped",
+  "skippedRows": "Skipped rows",
+  "slowestPaths": "Slowest Paths",
+  "slowestRequests": "Slowest Requests",
+  "slug": "Slug",
+  "smsPanel": "SMS panel",
+  "snippets": "Snippets",
+  "social": "Social",
+  "socialMedia": "Social Media",
+  "sourcesAreNotRespondingShowingPricesFetchedAt": "Sources are not responding. Showing prices fetched at {time}.",
+  "@sourcesAreNotRespondingShowingPricesFetchedAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "splitInvoice": "Split into installments",
+  "sqlEditor": "SQL Editor",
+  "sqlQuery": "SQL Query",
+  "stackTrace": "Stack Trace",
+  "storeTypes": "Store Types",
+  "structure": "Structure",
+  "subAdmin": "Sub Admin",
+  "subscriptionPlan": "Subscription Plan",
+  "subscriptionRevenue30Days": "Subscription revenue (30 days)",
+  "subtitle": "Subtitle",
+  "success": "Success",
+  "successErrorDistribution": "Success / Error Distribution",
+  "successfulPayments": "Successful Payments",
+  "supportPassword": "Support Password",
+  "swap": "Swap",
+  "systems": "Systems",
+  "systemUptime": "System Uptime",
+  "systemWallets": "System Wallets",
+  "tableSizes": "Table sizes",
+  "tags": "Tags",
+  "tapTheMenuToPickATable": "Tap the menu to pick a table, or open the Query tab.",
+  "tasksAndRequests": "Tasks and Requests",
+  "taxpayerRequests": "Taxpayer Requests",
+  "tenant": "Tenant",
+  "terminalId": "Terminal ID",
+  "textSpacing": "Text spacing",
+  "theBalanceIsCorrect": "The balance is correct",
+  "theBalanceIsSetToTheSumOfTheTransactions": "The balance is set to the sum of the transactions.",
+  "theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame": "The difference is recorded against the counterparty; this balance stays the same.",
+  "theSumOfAllWalletBalancesMustBeZero": "The sum of all wallet balances must be zero.",
+  "theTransactionsAreCorrect": "The transactions are correct",
+  "thisFolderIsEmpty": "This folder is empty",
+  "thisMonth": "This month",
+  "thisPlaceWillBeShownToEveryone": "This place will be shown to everyone",
+  "thisPlaceWillStayHidden": "This place will stay hidden",
+  "thisTableIsEmpty": "This table is empty.",
+  "timezone": "Timezone",
+  "timeZone": "Time zone",
+  "tips": "Tips",
+  "toBirthDate": "To Birth Date",
+  "toDate": "To Date",
+  "tokenPrefix": "Token prefix",
+  "topMerchantsByTerminalCount": "Top Merchants (by terminal count)",
+  "topUpAmounts": "Top-up amounts",
+  "totalBalance": "Total balance",
+  "totalDebt": "Total Debt",
+  "totalPaid": "Total Paid",
+  "totalPenalty": "Total Penalty",
+  "totalRemaining": "Total Remaining",
+  "totalRequests": "Total Requests",
+  "totalResults": "Total Results",
+  "tournament": "Tournament",
+  "traceId": "Trace Id",
+  "tradeLimits": "Trade limits",
+  "transactionDetails": "Transaction Details",
+  "transactionsByMethod": "Transactions by Method",
+  "transactionsByStatus": "Transactions by Status",
+  "transactionVolume": "Transaction Volume",
+  "transferBed": "Move to another bed",
+  "transferFunds": "Transfer Funds",
+  "trialDays": "Free trial days",
+  "truncated": "Truncated",
+  "unassignedTerminals": "Unassigned Terminals",
+  "unitPrice": "Unit price",
+  "unpublish": "Unpublish",
+  "unsupportedAlgorithm": "Unsupported algorithm",
+  "up": "Up",
+  "upgradeOrRenewOnWebsite": "Upgrade, renew or add systems on the website",
+  "upload": "Upload",
+  "useOutputAsInput": "Use output as input",
+  "userDocuments": "User Documents",
+  "userEmail": "User Email",
+  "userNameOrPhoneNumber": "Username or phone number",
+  "users": "Users",
+  "userWallets": "User Wallets",
+  "venues": "Venues",
+  "verificationStatus": "Verification Status",
+  "verifyOtp": "Verify OTP",
+  "videoAvailable": "Video available",
+  "viewTransactions": "View Transactions",
+  "violationReports": "Violation reports",
+  "visaRule": "Visa rule",
+  "visaRules": "Visa rules",
+  "walletCharges": "Wallet Charges",
+  "wallets": "Wallets",
+  "walletTransactions": "Wallet Transactions",
+  "weekdays": "Weekdays",
+  "whatsApp": "WhatsApp",
+  "withoutOrganization": "Without organization",
+  "yes": "Yes",
+  "youDoNotHaveAccessToThisPanel": "You do not have access to this panel",
+  "@@x-section-avahamrah": "AvaHamrah",
+  "aboutAvaHamrah": "About AvaHamrah",
+  "agreementDownloaded": "Agreement downloaded",
+  "allowedToDrive": "Allowed to drive",
+  "amazingCharge": "Amazing",
+  "amountInRial": "Amount in rial",
+  "areYouSureAboutTheEnteredPostalCode": "Are you sure about the entered postal code?",
+  "avaHamrahApplication": "Ava Hamrah application",
+  "avaHamrahOfficialWebsite": "AvaHamrah official website",
+  "avaHamrahSystem": "AvaHamrah system",
+  "betweenMinAndMaxRials": "Between {min} and {max} Rials",
+  "billIdCheckDigit": "Bill ID check digit",
+  "billInquiry": "Bill inquiry",
+  "buyAndSell18KGoldOnline": "Buy and sell 18K gold online",
+  "buyingGoldIsClosedRightNow": "Buying gold is not possible right now",
+  "buyItem": "Buy {item}",
+  "@buyItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "cached": "Cached",
+  "charity": "Charity",
+  "charityDonation": "Charity donation",
+  "checkManagement": "Check management",
+  "checkOrderStatus": "Check order status",
+  "civicPartnership": "Civic Partnership",
+  "companionPackages": "Companion packages",
+  "companyCode": "Company code",
+  "completeUserInformation": "Complete user information",
+  "confirmationDate": "Confirmation date",
+  "confirmPurchase": "Confirm purchase",
+  "confirmSale": "Confirm sale",
+  "controlDigits": "Control digits",
+  "creditValidation": "Credit validation",
+  "days": "days",
+  "deviceSerial": "Device serial",
+  "drivingLicense": "Driving license",
+  "electricityWaterGas": "Electricity, water, gas",
+  "enterAnAmount": "Enter an amount",
+  "entered": "Entered",
+  "enterTheBillIdAndPaymentIdOrScanItsBarcode": "Enter the bill ID and payment ID or scan its barcode",
+  "enterTheDrivingLicenseNumberToInquire": "Enter the driving license number to inquire",
+  "enterThePrepaidSimCardNumber": "Enter the prepaid SIM card number",
+  "enterYourPostalCodeCorrectlyAndInquire": "Enter your postal code correctly and inquire.",
+  "errorLoadingBalance": "Error loading balance",
+  "estimatedAmount": "Estimated amount",
+  "estimatedGold": "Estimated gold",
+  "excitingCharge": "Exciting (Shoorangiz)",
+  "expected": "Expected",
+  "expiresToday": "Expires today",
+  "finalConsumer": "Final Consumer",
+  "financialRecords": "Financial records",
+  "firstControlDigit": "First control digit",
+  "foreigners": "Foreigners",
+  "freeway": "Freeway",
+  "freewayTollsInquiry": "Freeway tolls inquiry",
+  "goldPriceUnavailable": "Price unavailable",
+  "goldPurchasedSuccessfully": "Gold purchased successfully",
+  "goldSoldSuccessfully": "Gold sold successfully",
+  "goldTrading": "Gold trading",
+  "goldTransactions": "Gold transactions",
+  "goodAfternoon": "Good afternoon",
+  "goodMorning": "Good morning",
+  "goodNight": "Good night",
+  "goodNoon": "Good noon",
+  "cardToCard": "Card to card",
+  "instantTransfer": "Instant transfer",
+  "allOperators": "All operators",
+  "buyInsurance": "Buy insurance",
+  "hasImage": "Has image",
+  "iAcceptTerms": "I accept the app's {terms}",
+  "@iAcceptTerms": {
+    "placeholders": {
+      "terms": {}
+    }
+  },
+  "iHaveReadAndAcceptTheAgreement": "I have read and accept the agreement",
+  "informationConfirmation": "Information confirmation",
+  "inquire": "Inquire",
+  "inquireAgain": "Inquire again",
+  "inquiry": "Inquiry",
+  "inquiryCost": "Inquiry cost",
+  "inquiryDate": "Inquiry date",
+  "installationDate": "Installation date",
+  "internet": "Internet",
+  "internetDataPackage": "Internet data package",
+  "invalid": "Invalid",
+  "invalidBarcodePleaseEnterTheIdsManually": "Invalid barcode, please enter the IDs manually",
+  "irancellHamrahEAvalRightel": "Irancell, Hamrah-e Aval, Rightel",
+  "landlinePhoneNumber": "Landline phone number",
+  "legalPerson": "Legal Person",
+  "licenseDetails": "License details",
+  "licenseHolder": "License holder",
+  "licenseNegativePointInquiry": "License negative point inquiry",
+  "licenseStatusInquiry": "License status inquiry",
+  "loanPreRequest": "Loan pre-request",
+  "loanRequest": "Loan request",
+  "loginSlide1Description": "Reports, online support and contract signing; all services in one app",
+  "loginSlide1Title": "Services for ATM owners",
+  "loginSlide2Description": "All financial and payment services; from top-ups and bills to insurance, travel and car services",
+  "loginSlide2Title": "Financial and payment services",
+  "loginSlide3Description": "Licensed by eNamad, the national gateway and payment companies",
+  "loginSlide3Title": "Secure, trusted",
+  "merchantTitleStoreOrBusinessName": "Merchant title (store or business name)",
+  "minimumPurchase": "Minimum purchase",
+  "months": "months",
+  "myGold": "My gold",
+  "myMerchants": "My merchants",
+  "myPos": "My POS",
+  "myTerminals": "My terminals",
+  "myVehicle": "My vehicle",
+  "myVehicles": "My vehicles",
+  "negativePointDetails": "Negative point details",
+  "negativePoints": "Negative points",
+  "newMerchantAgreement": "New Merchant Agreement",
+  "normalCharge": "Regular",
+  "noSavedData": "No saved data",
+  "noSimCardRegistered": "No SIM card registered",
+  "notAllowedToDrive": "Not allowed to drive",
+  "noTransactionsDone": "No transactions done.",
+  "onlineInquiryOfVehicleViolationsLicenseAndPlate": "Online inquiry of vehicle violations, license and plate",
+  "operatorServiceIsTemporarilyUnavailable": "This operator's service is temporarily unavailable, so the purchase may fail. Please try again in a few minutes.",
+  "package": "Package",
+  "payAndInquire": "Pay and inquire",
+  "plateHistoryInquiry": "Plate history inquiry",
+  "plateSpecifications": "Plate specifications",
+  "plateStatusInquiry": "Plate status inquiry",
+  "plateTrackingCode": "Plate tracking code",
+  "postpaid": "Postpaid",
+  "prepaid": "Prepaid",
+  "previousInquiryResult": "Previous inquiry result",
+  "printDate": "Print date",
+  "printTheAgreementSignItAndSendItByPost": "Print the agreement, sign it and send it by post.",
+  "registerMerchant": "Register merchant",
+  "registerNewMerchant": "Register new merchant",
+  "reInquiryWithFee": "Re-inquiry (with fee)",
+  "roaming": "Roaming",
+  "sayadCheck": "Sayad check",
+  "secondControlDigit": "Second control digit",
+  "selectTheVehicleForInquiry": "Select the vehicle for {inquiry}",
+  "@selectTheVehicleForInquiry": {
+    "placeholders": {
+      "inquiry": {}
+    }
+  },
+  "sellingGoldIsClosedRightNow": "Selling gold is not possible right now",
+  "simCard": "SIM CARD",
+  "simCardCharge": "SIM card charge",
+  "simType": "SIM type",
+  "startInvoiceNumber": "Start Invoice Number",
+  "submitRequest": "Submit request",
+  "tapToInquire": "Tap to inquire",
+  "taxAndFees": "Tax and fees",
+  "taxpayer": "Taxpayer",
+  "taxpayerInformation": "Taxpayer Information",
+  "tdLte": "TD-LTE",
+  "terminalNumber": "Terminal number",
+  "terminalTitle": "Terminal title",
+  "termsAndRules": "terms and conditions",
+  "theFinalPriceIsSetAtTheMomentTheOrderIsFilled": "The final price is set at the moment the order is filled",
+  "theGoldServiceIsNotAvailableRightNow": "The gold service is not available right now",
+  "thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee": "There is no saved data for this vehicle. To get fresh data you must pay the inquiry fee.",
+  "theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp": "The support password was sent via SMS to the number registered in the app.",
+  "thisServiceWillLaunchSoon": "This service will launch soon",
+  "tollItems": "Toll items",
+  "toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance": "To register a merchant, your wallet must have at least 100,000 Tomans balance.",
+  "totalFreewayTolls": "Total freeway tolls",
+  "totalViolationAmount": "Total violation amount",
+  "toUseAvaHamrahServicesCompleteYourIdentityInformation": "To use AvaHamrah services, complete your identity information.",
+  "transactionHistory": "Transaction history",
+  "valid": "Valid",
+  "validityAndStatusOfDrivingLicense": "Validity and status of driving license",
+  "validityYears": "Validity years",
+  "variousInsurances": "Various insurances",
+  "vehiclePlate": "Vehicle plate",
+  "vehiclePlateStatusAndHistory": "Vehicle plate status and history",
+  "vehicleServices": "Vehicle services",
+  "vehicleViolationInquiry": "Vehicle violation inquiry",
+  "verificationCodeSentTo": "Enter the code sent to {mobile}",
+  "@verificationCodeSentTo": {
+    "placeholders": {
+      "mobile": {}
+    }
+  },
+  "viewAll": "View all",
+  "violation": "Violation",
+  "violationItems": "Violation items",
+  "violationsPlateAndLicense": "Violations, plate and license",
+  "warnings": "Warnings",
+  "weeks": "weeks",
+  "womenCharge": "Women",
+  "wrongPostalCode": "Wrong Postal Code",
+  "youHaveToAcceptTheAgreementToContinue": "You have to accept the agreement to continue",
+  "yourGoldBalanceIsNotEnough": "Your gold balance is not enough",
+  "yourGoldOrderIsBeingProcessed": "Your gold order is being processed. Your balance will be updated shortly.",
+  "yourRegisteredVehicles": "Your registered vehicles",
+  "yourRequestHasBeenSubmittedAndIsAwaitingApproval": "Your request has been submitted and is awaiting approval.",
+  "yourWalletBalanceIsNotEnough": "Your wallet balance is not enough",
+  "youthCharge": "Youth",
+  "@@x-section-avapark": "AvaPark",
+  "about": "About",
+  "accessTemporarilyDisabled": "Access temporarily disabled",
+  "addAndCollectTheFee": "Add and collect the fee",
+  "addStaffMember": "Add staff member",
+  "addToReservations": "Add to reservations",
+  "addToTheBlacklist": "Add to the blacklist",
+  "afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice": "After changing your password you will be signed out of every other device.",
+  "appliedRate": "Applied rate",
+  "applyDiscount": "Apply discount",
+  "approximately": "Approximately",
+  "askYourParkingOwnerOrSupportToResetYourPassword": "Ask your parking owner or support to reset your password.",
+  "atLeast8Characters": "At least 8 characters",
+  "avaPark": "AvaPark",
+  "bankCardOnTheDevice": "Bank card on the device",
+  "blacklistCount": "Blacklist ({count})",
+  "@blacklistCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "builtInCardReaderFastestWay": "Built-in card reader · fastest way",
+  "calculationBreakdown": "Calculation breakdown",
+  "cancelTransaction": "Cancel transaction",
+  "cardRead": "Card read",
+  "cash": "Cash",
+  "checkPaymentStatus": "Check payment status",
+  "checkPlate": "Check plate",
+  "closeShift": "Close shift",
+  "closeShiftAndSettleCash": "Close shift and settle cash",
+  "codeValidFor": "Code valid for",
+  "confirmPayment": "Confirm payment",
+  "connectionLost": "Connection lost",
+  "correctTheEntryTime": "Correct the entry time",
+  "couldNotRenderTheReceipt": "Could not render the receipt",
+  "countM": "{count} m",
+  "@countM": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countParkingSpaces": "{count} parking spaces",
+  "@countParkingSpaces": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPeople": "{count} people",
+  "@countPeople": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPlates": "{count} plates",
+  "@countPlates": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countReceiptsAreQueuedForOfflineSending": "{count} receipts are queued for offline sending",
+  "@countReceiptsAreQueuedForOfflineSending": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countVehiclesAreInsideTheParking": "{count} vehicles are inside the parking",
+  "@countVehiclesAreInsideTheParking": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "currentPassword": "Current password",
+  "dailyCapApplied": "Daily cap applied",
+  "dailyEntryLimitForSubscriptions": "Daily entry limit for subscriptions",
+  "deviceId": "Device ID",
+  "durationAfterThatPerMinute": "{duration} after that (per minute)",
+  "@durationAfterThatPerMinute": {
+    "placeholders": {
+      "duration": {}
+    }
+  },
+  "eachHourAfter": "Each hour after",
+  "enterThePlateYouSeeInThePhoto": "Enter the plate you see in the photo",
+  "enterTheTrackingCodeShownByTheTerminalsPaymentApp": "Enter the tracking code shown by the terminal's payment app.",
+  "entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot": "Entries and exits keep working and are stored on the device. Card payment is available, the online gateway is not.",
+  "entryAndExitAreRecordedFreeOfCharge": "Entry and exit are recorded free of charge.",
+  "entryReceipt": "Entry receipt",
+  "entryRegistered": "Entry registered",
+  "entryTime": "Entry time",
+  "exitInvoice": "Exit invoice",
+  "exitReceipt": "Exit receipt",
+  "exitTime": "Exit time",
+  "expiringSoonCount": "Expiring soon ({count})",
+  "@expiringSoonCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "expiryReminderDaysDaysBefore": "Expiry reminder ({days} days before)",
+  "@expiryReminderDaysDaysBefore": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "firstHour": "First hour",
+  "firstMinutesMinutes": "First {minutes} minutes",
+  "@firstMinutesMinutes": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "freeExit": "Free exit",
+  "good": "Good",
+  "hasAnActiveSubscription": "Has an active subscription",
+  "haveAGoodTrip": "Have a good trip",
+  "holdTheCustomersReceiptUpToTheCamera": "Hold the customer's receipt up to the camera",
+  "holidaySurcharge": "Holiday surcharge",
+  "holidayTariffPercent": "Holiday tariff (+{percent}%)",
+  "@holidayTariffPercent": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "hourly": "Hourly",
+  "hoursHMinutesM": "{hours} h {minutes} m",
+  "@hoursHMinutesM": {
+    "placeholders": {
+      "hours": {},
+      "minutes": {}
+    }
+  },
+  "includesANumber": "Includes a number",
+  "includesASpecialCharacter": "Includes a special character",
+  "includesUpperAndLowerCase": "Includes upper and lower case",
+  "insideTheParking": "Inside the parking",
+  "isOnTheBlacklist": "Is on the blacklist",
+  "lastSync": "Last sync",
+  "logInToStartYourShift": "Log in to start your shift",
+  "management": "Management",
+  "medium": "Medium",
+  "moreThan24Hours": "More than 24 hours",
+  "networkConnected": "Network connected",
+  "nextEntry": "Next entry",
+  "noCardReaderIsAvailableOnThisDevice": "No card reader is available on this device",
+  "noChargeWillBeTaken": "No charge will be taken",
+  "nonIranianPlate": "Non-Iranian plate",
+  "noOpenEntryWasFoundForThisPlate": "No open entry was found for this plate",
+  "normalDayRate": "Normal day rate",
+  "noVehicleIsInsideTheParking": "No vehicle is inside the parking",
+  "offline": "Offline",
+  "offlineSubscriptions": "Offline subscriptions",
+  "onlinePaymentGateway": "Online payment gateway",
+  "openCamera": "Open camera",
+  "operatorDiscount": "Operator discount",
+  "parkingNamePrintedOnTheReceipt": "Parking name (printed on the receipt)",
+  "passwordStrength": "Password strength",
+  "payAmount": "Pay {amount}",
+  "@payAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "perHour": "Per hour",
+  "phoneNumberForTheSmsReceipt": "Phone number for the SMS receipt",
+  "plateAndPrintReceipt": "Plate and print receipt",
+  "pointTheCameraAtAReceiptQrCode": "Point the camera at a receipt QR code",
+  "pointTheCameraAtThePlate": "Point the camera at the plate",
+  "printingFailed": "Printing failed",
+  "printOnThePosDevice": "Print on the POS device",
+  "printReceipt": "Print receipt",
+  "printTheEntryReceiptAutomatically": "Print the entry receipt automatically",
+  "readPlateWithCamera": "Read plate with camera",
+  "receiptFooterText": "Receipt footer text",
+  "receiptLostSearchManually": "Receipt lost — search manually",
+  "receiptNumber": "Receipt number",
+  "receiptPrintedSuccessfully": "Receipt printed successfully",
+  "recentMovements": "Recent movements",
+  "recordedInTheShiftCashReport": "Recorded in the shift cash report",
+  "regenerate": "Regenerate",
+  "registerEntry": "Register entry",
+  "registerEntryAndPrintReceipt": "Register entry and print receipt",
+  "registerExit": "Register exit",
+  "registerExitAndPrint": "Register exit and print",
+  "repeatTheNewPassword": "Repeat the new password",
+  "reportsAndAccounts": "Reports and accounts",
+  "reservationsCount": "Reservations ({count})",
+  "@reservationsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "retakePhoto": "Retake photo",
+  "saveSubscriptionTariff": "Save subscription tariff",
+  "scanReceipt": "Scan receipt",
+  "scanReceiptOrPlate": "Scan receipt or plate",
+  "scanThisCodeToRegisterTheExit": "Scan this code to register the exit",
+  "searchPlate": "Search plate",
+  "searchVehicle": "Search vehicle",
+  "sendPaymentLink": "Send payment link",
+  "sendQueue": "Send queue",
+  "sendReminder": "Send reminder",
+  "settleAndCloseTheShift": "Settle and close the shift",
+  "shareImage": "Share image",
+  "shiftSummary": "Shift summary",
+  "showAQrCodeOrSendAnSmsLink": "Show a QR code or send an SMS link",
+  "showList": "Show list",
+  "smsToCustomer": "SMS to customer",
+  "spotSpotIsReservedForThisPlate": "Spot {spot} is reserved for this plate.",
+  "@spotSpotIsReservedForThisPlate": {
+    "placeholders": {
+      "spot": {}
+    }
+  },
+  "startShift": "Start shift",
+  "stayDuration": "Stay duration",
+  "strong": "Strong",
+  "subscribers": "Subscribers",
+  "subscriptionExit": "Subscription exit",
+  "swipeOrTapTheCard": "Swipe or tap the card",
+  "tariffStoredOnTheDevice": "Tariff stored on the device",
+  "temporaryPassword": "Temporary password",
+  "theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes": "The amount was sent to the device's card reader. Do not close this screen until the transaction finishes.",
+  "theCurrentPasswordIsWrong": "The current password is wrong",
+  "theCustomerShouldScanThisCodeWithTheirPhone": "The customer should scan this code with their phone",
+  "theFirstMinutesMinutesAreFree": "The first {minutes} minutes are free.",
+  "@theFirstMinutesMinutesAreFree": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "theNightRateAppliesBetweenFromAndTo": "The night rate applies between {from} and {to}.",
+  "@theNightRateAppliesBetweenFromAndTo": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "thePasswordsDoNotMatch": "The passwords do not match",
+  "theSubscriptionExpiresInDaysDays": "The subscription expires in {days} days.",
+  "@theSubscriptionExpiresInDaysDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "theTemporaryPasswordMustBeChangedAfterTheFirstSignIn": "The temporary password must be changed after the first sign-in.",
+  "thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued": "This plate has an active subscription. Only an exit receipt is issued.",
+  "thisVehicleHasAReservation": "This vehicle has a reservation",
+  "thisVehicleIsAlreadyInsideTheParking": "This vehicle is already inside the parking",
+  "transactionAmount": "Transaction amount",
+  "tryToSend": "Try to send",
+  "useThisPlate": "Use this plate",
+  "validOnlyDuringOfficeHours": "Valid only during office hours",
+  "vehiclesInsideTheParking": "Vehicles inside the parking",
+  "waitingForBankConfirmation": "Waiting for bank confirmation…",
+  "waitingForTheCard": "Waiting for the card…",
+  "warning": "Warning",
+  "weak": "Weak",
+  "you": "You",
+  "@@x-section-avreenbank": "Avreen Bank",
+  "accountClosed": "Account closed",
+  "accounts": "Accounts",
+  "accountStatement": "Account statement",
+  "activeProfile": "Active profile",
+  "atm": "ATM",
+  "billingStatement": "Billing statement",
+  "blockIfLostOrStolen": "Block if lost or stolen",
+  "byCount": "By count",
+  "byDate": "By date",
+  "cardInformationWasSentSuccessfully": "Card information was sent successfully",
+  "cardNumberAndIban": "Card number and IBAN",
+  "cards": "Cards",
+  "cardTransactions": "Card transactions",
+  "cashback": "Cashback",
+  "chargeReport": "Charge report",
+  "closedStatus": "Closed",
+  "countInstallments": "{count} installments",
+  "@countInstallments": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "creditCard": "Credit card",
+  "creditDebt": "Credit Debt",
+  "creditPurchases": "Credit Purchases",
+  "current": "Current",
+  "deactivate": "Deactivate",
+  "developedByAvreenKnowledgeBasedCompany": "Developed by Avreen knowledge-based company",
+  "discount": "Discount",
+  "documentNumber": "Document number",
+  "dynamicPin": "Dynamic PIN",
+  "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "Enter your national code and mobile number. A one-time password will be sent by SMS.",
+  "errorStartingNfcMessage": "Error starting NFC: {message}",
+  "@errorStartingNfcMessage": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "getANewPassword": "Get a new password",
+  "getPinViaSms": "Get PIN via SMS",
+  "giftCard": "Gift card",
+  "giftCardRegisteredSuccessfully": "Gift card registered successfully",
+  "headquartersReversal": "Headquarters reversal",
+  "holdTheBarcodeInFrontOfTheCardReaderCamera": "Hold the barcode in front of the card reader camera",
+  "holdThePhoneBehindTheCardReader": "Hold the phone behind the card reader",
+  "householdSize": "Household size",
+  "imamRezaAsKaramatPlan": "Imam Reza (AS) Karamat plan",
+  "installmentPurchase": "Installment purchase",
+  "installmentPurchases": "Installment Purchases",
+  "insufficientAmount": "Insufficient amount",
+  "inUse": "In use",
+  "kalabarg": "Kalabarg",
+  "kalabargBalanceInquiry": "Kalabarg balance inquiry",
+  "karamatPlan": "Karamat plan",
+  "karamatPlanTransactions": "Karamat plan transactions",
+  "kiosk": "Kiosk",
+  "last3Days": "Last 3 days",
+  "leasing": "Leasing",
+  "limit": "Limit",
+  "loanDebt": "Loan Debt",
+  "loanId": "Loan ID",
+  "loans": "Loans",
+  "logInToYourAccount": "Log in to your account",
+  "merchantSystem": "Merchant system",
+  "mobileApp": "Mobile app",
+  "mobileBank": "Mobile bank",
+  "mPos": "mPOS",
+  "newQuantity": "New quantity",
+  "nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp": "NFC payment is only available in the installed Android app",
+  "noAccountsInThisProfile": "No accounts in this profile",
+  "noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade": "No active installment has been registered for this profile yet. It will appear here once an installment purchase is made.",
+  "noCardIssuedForThisProfile": "No card issued for this profile",
+  "noKalabargIsRegisteredForYourNationalId": "No kalabarg is registered for your national ID.",
+  "numberOfFamilyMembersGovernmentSubsidy": "Number of family members (government subsidy)",
+  "numberOfHouseholdMembers": "Number of household members",
+  "numberOfTransactions": "Number of transactions",
+  "openStatus": "Open",
+  "organizationCode": "Organization code",
+  "outOfTotal": "of {total}",
+  "@outOfTotal": {
+    "placeholders": {
+      "total": {}
+    }
+  },
+  "paymentCapacity": "Payment capacity",
+  "payWithDigitalCard": "Pay with digital card",
+  "payWithNfc": "Pay with NFC",
+  "payWithQr": "Pay with QR",
+  "pc": "PC",
+  "periodCode": "Period code",
+  "personnelCode": "Personnel code",
+  "pleaseTurnOnYourPhonesNfcAndEnterAgain": "Please turn on your phone's NFC and enter again.",
+  "pleaseWaitAFewSecondsAndTryAgain": "Please wait a few seconds and try again",
+  "posDevice": "POS device",
+  "preparingNfc": "Preparing NFC...",
+  "previousQuantity": "Previous quantity",
+  "profileCode": "Profile code",
+  "profileDetails": "Profile details",
+  "purchaseReturn": "Purchase return",
+  "purchasesAndCardOperationsReport": "Purchases and card operations report",
+  "remainingCreditDebt": "Remaining credit debt",
+  "remainingLoanDebt": "Remaining loan debt",
+  "requestADuplicateCard": "Request a duplicate card",
+  "requestADuplicateIfLost": "Request a duplicate if lost",
+  "requestFailed": "Request failed",
+  "retrieve": "Retrieve",
+  "secondsUntilThePasswordExpires": "{seconds} seconds until the password expires",
+  "@secondsUntilThePasswordExpires": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "sectionCode": "Section code",
+  "selectProfile": "Select profile",
+  "setTopBox": "Set-top box",
+  "showTheStorePaymentBarcode": "Show the store payment barcode",
+  "splash": "Splash",
+  "statement": "Statement",
+  "systemReversal": "System reversal",
+  "terminalType": "Terminal type",
+  "termsOfUseOfApp": "Terms of use of {app}",
+  "@termsOfUseOfApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "theActivationCodeWasSentToTheNumberBelow": "The activation code was sent to the number below.",
+  "thereIsNoCurrentAccountStatementForThisProfile": "There is no current account statement for this profile",
+  "thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime": "This password is only valid for this card until the announced time.",
+  "thisPhoneDoesNotSupportNfcPayment": "This phone does not support NFC payment.",
+  "tooManyRequests": "Too many requests",
+  "totalInstallmentAmount": "Total installment amount",
+  "traceNumber": "Trace number",
+  "turnover": "Turnover",
+  "unpaidOverdue": "Unpaid, overdue",
+  "untilNowruzAtTodaysPrices": "Until Nowruz at today's prices",
+  "usableFromDate": "Usable from {date}",
+  "@usableFromDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "usableFromStartToEnd": "Usable from {start} to {end}",
+  "@usableFromStartToEnd": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "usedQuantity": "Used quantity",
+  "viewBalanceAndNumberOfHouseholdMembers": "View balance and number of household members",
+  "voucherCard": "Voucher card",
+  "@@x-section-khabroom": "Khabroom",
+  "aboutThisPlace": "About this place",
+  "aboutYourBusiness": "About your business",
+  "activity": "Activity",
+  "addressAndContact": "Address and contact",
+  "addRoomNumbersToYourRoomTypesFirst": "Add room numbers to your room types first",
+  "addToBill": "Add to bill",
+  "addYourBankAccountInSettings": "Add your bank account in settings",
+  "addYourFirstPlace": "Add your first place",
+  "addYourFirstPlaceFromThePlacesTab": "Add your first place from the places tab",
+  "addYourRoomsAndBedsFirst": "Add your rooms and beds first",
+  "addYourRoomTypesFirst": "Add your room types first",
+  "allRooms": "All rooms",
+  "applicant": "Applicant",
+  "applications": "Applications",
+  "applicationSent": "Your application is sent.",
+  "applyForABedOnline": "Apply for a bed online",
+  "applyForResidence": "Apply for Residence",
+  "arriving": "Arriving",
+  "arrivingToday": "Arriving today",
+  "askForAnEarlyPayout": "Ask for an early payout",
+  "askTheOwnerToRenewTheSubscription": "Ask the owner to renew the subscription.",
+  "atWork": "At work",
+  "backOn": "Back on",
+  "bankAccountForPayouts": "Bank account for payouts",
+  "bedAndDates": "Bed and dates",
+  "bills": "Bills",
+  "billsAreMadeAutomaticallyFromTheContract": "Bills are made automatically from the contract",
+  "board": "Board",
+  "bookingPolicies": "Terms & services",
+  "bookingsAndCheckIn": "Bookings and check in",
+  "bookThisRoom": "Book this room",
+  "businessDetails": "Business details",
+  "byCard": "By card",
+  "byContinuingYouAcceptTheTermsAndConditionsAndThePrivacyPolicy": "By continuing, you accept the terms and conditions and the privacy policy.",
+  "bySigningInYouAcceptTheTerms": "By signing in you accept the terms",
+  "callTheDorm": "Call the dorm",
+  "callTheHotel": "Call the hotel",
+  "cancelBeforeTheFreeWindowEndsAndTheFullAmountGoesBackToYourWallet": "Cancel before the free window ends and the full amount goes back to your wallet.",
+  "cancellationPolicy": "Cancellation policy",
+  "capacityIsFull": "Full",
+  "changed": "Changed",
+  "checkedSomeoneOut": "Checked someone out",
+  "checkOutExplanation": "Debts are taken from the deposit and the rest goes back to the resident's wallet. If the deposit is not enough, a bill is made for the rest.",
+  "chooseAPaymentMethod": "Choose a payment method",
+  "closedForBooking": "Closed for booking",
+  "closeTheDayExplanation": "Today's room revenue is posted to the books and guests who did not come are marked as no-show. Continue?",
+  "collected": "Collected",
+  "confirmedRightAway": "Confirmed right away",
+  "contractPeriod": "Contract period",
+  "contractsAndAllDormInvoices": "Contracts and all dorm invoices",
+  "contractsAndCheckOut": "Contracts and check out",
+  "contractsAndResidents": "Contracts and residents",
+  "costIfAny": "Cost if any",
+  "creditFromYourCurrentPlan": "Credit from your current plan",
+  "customersAndResidents": "Customers and residents",
+  "customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp": "Customers are found by their phone number; they need an account in the app.",
+  "customersCanOpenItInTheirMapApp": "Customers can open it in their map app",
+  "customersPayInTheAppKhabroomDepositsToThisAccountDaily": "Customers pay in the app Khabroom deposits to this account daily",
+  "dailyRent": "Daily rent",
+  "damagesToDeduct": "Damages to deduct",
+  "daysFree": "Days free",
+  "deleteBills": "Delete bills",
+  "deleteBookings": "Delete bookings",
+  "deleteContracts": "Delete contracts",
+  "deleted": "Deleted",
+  "deletingAPlaceRemovesItsRoomsBookingsAndPhotosThisCannotBeUndone": "Deleting a place removes its rooms, bookings and photos. This cannot be undone.",
+  "deposited": "Deposited",
+  "depositedToYourAccount": "Deposited to your account",
+  "depositPerBed": "Deposit per bed",
+  "depositReturned": "Deposit returned",
+  "didNotShowUp": "Did not show up",
+  "dormContracts": "Dorm contracts",
+  "dormOrHotelStartWithAFreeTrial": "Dorm or hotel, start with a free trial",
+  "dormServices": "Dorm Services",
+  "doYouRunAHotelOrADormManageItHereReservationsResidentsBillsAndPayouts": "Do you run a hotel or a dorm? Manage it here: reservations, residents, bills and payouts.",
+  "earlyPayoutExplanation": "Your request is sent to Khabroom and paid after review.",
+  "editRoomsAndDetails": "Edit rooms and details",
+  "endsOn": "Ends on",
+  "enterTheCode": "Enter the code",
+  "extra": "Extra",
+  "forExample101To104": "For example 101 to 104",
+  "forExample20OrMinus10": "For example 20 or -10",
+  "forExampleChickenAndRice": "For example chicken and rice",
+  "forExampleDoubleRoom": "For example double room",
+  "forExampleNowruz": "For example nowruz",
+  "forExampleRoom102": "For example room 102",
+  "forExampleRoom204Bathroom": "For example room 204 bathroom",
+  "forExampleRoomServiceOrMinibar": "For example room service or minibar",
+  "forExampleYasGroup": "For example yas group",
+  "forTheWholeBusiness": "For the whole business",
+  "freeBeds": "Free beds",
+  "getCode": "Get code",
+  "giveItTo": "Give it to",
+  "guardianOptional": "Guardian optional",
+  "guestDetails": "Guest details",
+  "hotelReservation": "Hotel reservation",
+  "howManyPortions": "How many portions",
+  "howManyRooms": "How many rooms",
+  "inProgress": "In progress",
+  "inReview": "In review",
+  "khabroomFee": "Khabroom fee",
+  "kilometerUnit": "km",
+  "lastClosedDay": "Last closed day",
+  "lateFeePercentPerDay": "Late fee percent per day",
+  "leaveAPlaceEmptyAndTheyWillNotSeeIt": "Leave a place empty and they will not see it",
+  "leavingDate": "Leaving date",
+  "leavingSoon": "Leaving soon",
+  "leavingToday": "Leaving today",
+  "livingHere": "Living here",
+  "locationIsSet": "Location is set",
+  "mainGuest": "Main guest",
+  "maintenanceRequest": "Maintenance Request",
+  "makeAndEditBills": "Make and edit bills",
+  "makeResident": "Make resident",
+  "markAsDone": "Mark as done",
+  "meals": "Meals",
+  "menuAndReservations": "Menu and reserVATions",
+  "messageToTheApplicant": "Message to the applicant",
+  "meterUnit": "m",
+  "money": "Money",
+  "moneyYourCustomersPaidThatIsNotInYourAccountYet": "Money your customers paid that is not in your account yet",
+  "monthlyInvoices": "Monthly invoices",
+  "monthlyRent": "Monthly rent",
+  "monthlyRentPerBed": "Monthly rent per bed",
+  "moveToAnotherBed": "Move to another bed",
+  "myBusinesses": "My businesses",
+  "myPayments": "My payments",
+  "myPersonalAccount": "My personal account",
+  "myPlaces": "My places",
+  "myShifts": "My shifts",
+  "myStaysPaymentsAndOrders": "My stays payments and orders",
+  "myTasks": "My tasks",
+  "nameBankAccountAndTax": "Name bank account and tax",
+  "nationalIdOptional": "National ID (optional)",
+  "newCheckOutDate": "New check out date",
+  "newMeal": "New meal",
+  "newPersonTheyCanSignInLaterWithThisNumber": "New person they can sign in later with this number",
+  "newPlace": "New place",
+  "newPlacesAreShownToCustomersAfterKhabroomApprovesThem": "New places are shown to customers after Khabroom approves them",
+  "newPriceRule": "New price rule",
+  "newRecord": "New record",
+  "newRentIfItChanges": "New rent if it changes",
+  "newResidentForThisBed": "New resident for this bed",
+  "newRoomType": "New room type",
+  "noAccountWithThisPhoneNumber": "No account with this phone number",
+  "noApplicationsHere": "No applications here",
+  "noBillsHere": "No bills here",
+  "noBillsYet": "No bills yet",
+  "nobodyYet": "Nobody yet",
+  "noBookingsHere": "No bookings here",
+  "noCustomersYetMarkGuestsFromTheirBookingOrContract": "No customers yet. Mark guests from their booking or contract.",
+  "noMealsPlanned": "No meals planned",
+  "noOneHere": "No one here",
+  "noOneWithThisNumberLivesHere": "No one with this number lives here",
+  "noPayoutsYet": "No payouts yet",
+  "noPlacesHaveBeenAddedYet": "No places have been added yet",
+  "noPlacesYet": "No places yet",
+  "noPriceRulesEveryNightUsesTheRoomPrice": "No price rules every night uses the room price",
+  "noRoomIsFreeForTheseDates": "No room is free for these dates",
+  "noRoomsAreAvailableForTheseDates": "No rooms are available for these dates",
+  "noShiftsThisWeek": "No shifts this week",
+  "noShow": "No Show",
+  "nothingDoneYet": "Nothing done yet",
+  "nothingHappenedYet": "Nothing happened yet",
+  "nothingNewSinceTheLastPayout": "Nothing new since the last payout",
+  "nothingRecordedYet": "Nothing recorded yet",
+  "nothingToDo": "Nothing to do",
+  "noticesAndRequests": "Notices and Requests",
+  "notPaid": "Not paid",
+  "noTransactions": "No transactions",
+  "notYet": "Not yet",
+  "numberOfBeds": "Number of beds",
+  "occupiedBeds": "Occupied beds",
+  "occupiedRooms": "Occupied rooms",
+  "onlyOnTheseDays": "Only on these days",
+  "openForBooking": "Open for booking",
+  "overdueBills": "Overdue bills",
+  "overTheRoomCapacity": "Over the room capacity",
+  "ownerEverything": "Owner · everything",
+  "paidFullyFromYourWallet": "Paid fully from your wallet",
+  "paidOut": "Paid out",
+  "paidOutDaily": "Paid out daily",
+  "payFromWalletFirst": "Pay from wallet first",
+  "payFromYourWalletBalance": "Pay from your wallet balance",
+  "payNow": "Pay now",
+  "payOnlineWithABankCard": "Pay online with a bank card",
+  "payouts": "Payouts",
+  "payoutsFromKhabroom": "Payouts from Khabroom",
+  "people": "People",
+  "peoplePerRoom": "People per room",
+  "peopleWhoWantToStay": "People who want to stay",
+  "perNight": "per night",
+  "personalInformation": "Personal information",
+  "pickAPlan": "Pick a plan",
+  "pickARoom": "Pick a room",
+  "pickTheCoverPhotoItIsShownFirst": "Pick the cover photo it is shown first",
+  "pickYourDatesToSeePrices": "Pick your dates to see prices",
+  "places": "Places",
+  "pleaseChooseTheCity": "Please choose the city",
+  "positionInLine": "Position in line",
+  "priceChangePercent": "Price change percent",
+  "pricesAndClosedDays": "Prices and closed days",
+  "privacyPolicy": "Privacy policy",
+  "propertyInformation": "Property information",
+  "receivedThisMonth": "Received this month",
+  "receivePayments": "Receive payments",
+  "reception": "Reception",
+  "recordedAPayment": "Recorded a payment",
+  "records": "Records",
+  "registerYourBusiness": "Register your business",
+  "removeFromTeam": "Remove from team",
+  "renewItToKeepUsingReservationsResidentsAndYourPlaces": "Renew it to keep using reservations, residents and your places.",
+  "renewOrAddASystem": "Renew or add a system",
+  "rentAndPayments": "Rent and payments",
+  "repairsCleaningAndToDos": "Repairs cleaning and to dos",
+  "reply": "Reply",
+  "residentsPhoneNumber": "Residents phone number",
+  "roomCapacity": "Room capacity",
+  "roomNumbers": "Room numbers",
+  "roomsAndBeds": "Rooms and beds",
+  "roomTypeName": "Room type name",
+  "rulesAndPolicies": "Rules and policies",
+  "saveBooking": "Save booking",
+  "saveContract": "Save contract",
+  "searchByName": "Search by name",
+  "seeTheNumbers": "See the numbers",
+  "selectDates": "Select dates",
+  "sendYourApplicationFromThisPageOnceTheManagerApprovesItAndSignsTheContractTheContractAndItsMonthlyInvoicesShowUpUnderDormContracts": "Send your application from this page. Once the manager approves it and signs the contract, the contract and its monthly invoices show up under Dorm contracts.",
+  "sentForReviewItIsShownToCustomersOnceItIsApproved": "Sent for review. It is shown to customers once it is approved.",
+  "shiftDone": "Shift done",
+  "shiftsAndTasks": "Shifts and tasks",
+  "shownAfterKhabroomApprovesIt": "Shown after Khabroom approves it",
+  "showToCustomers": "Show to customers",
+  "signInToSeeYourPayments": "Sign in to see your payments",
+  "signInToSeeYourProfile": "Sign in to see your profile",
+  "signInToSeeYourReservations": "Sign in to see your reserVATions",
+  "sizeInSquareMeters": "Size in square meters",
+  "startingFrom": "Starting from",
+  "startMyBusiness": "Start my business",
+  "startsOn": "Starts on",
+  "stay": "Stay",
+  "staying": "Staying",
+  "switchBetweenYourAccountAndYourBusinesses": "Switch between your account and your businesses",
+  "tasks": "Tasks",
+  "taxDetails": "Tax details",
+  "team": "Team",
+  "theDayWasClosed": "The day was closed",
+  "theOwnerHasNotGivenYouAccessToAnyPlaceYet": "The owner has not given you access to any place yet",
+  "thereIsNoFreeBed": "There is no free bed",
+  "theySignInWithThisNumberAndSeeThisBusinessInTheirList": "They sign in with this number and see this business in their list",
+  "theyWillNoLongerSeeThisBusiness": "They will no longer see this business",
+  "thisPersonHasAnAccount": "This person has an account",
+  "thisRoomIsFullForTheseDates": "This room is full for these dates",
+  "toClean": "To clean",
+  "toCollect": "To collect",
+  "toDo": "To do",
+  "topUpAmountRange": "Enter an amount between 1,000 and 50,000,000 tomans.",
+  "topUpAndTransactions": "Top up and transactions",
+  "totalToPay": "Total to pay",
+  "trial": "Trial",
+  "turnOffToHideItForAWhile": "Turn off to hide it for a while",
+  "unpaidBills": "Unpaid bills",
+  "vipAndBlacklist": "VIP and blacklist",
+  "visitorPhone": "Visitor phone",
+  "visitorsLeavesAndNotices": "Visitors leaves and notices",
+  "waitingForPayment": "Waiting for payment",
+  "waitingForPayout": "Waiting for payout",
+  "walletAndCard": "Wallet and card",
+  "wantsToComeFrom": "Wants to come from",
+  "weSentACodeTo": "We sent a code to",
+  "whatCustomersSee": "What customers see",
+  "whatIsItFor": "What is it for",
+  "whatIsOnTheMenu": "What is on the menu",
+  "whatNeedsDoing": "What needs doing",
+  "whatResidentsSay": "What residents say",
+  "whatsHappeningToday": "Whats happening today",
+  "whatWasDone": "What was done",
+  "whatYouHave": "What you have",
+  "whereAreYouStaying": "Where are you staying?",
+  "whereDoYouWantToWork": "Where do you want to work",
+  "whereShouldWePayYou": "Where should we pay you",
+  "who": "Who",
+  "whoDidWhat": "Who did what",
+  "whoIsComing": "Who is coming",
+  "whoIsIt": "Who is it",
+  "whoSleepsWhere": "Who sleeps where",
+  "whoWorksWhen": "Who works when",
+  "youAreOnTheFreeTrial": "You are on the free trial",
+  "youCanAddDormsAndHotelsToItLater": "You can add dorms and hotels to it later",
+  "youHaveNoContracts": "You have no contracts",
+  "youHaveNoInvoices": "You have no invoices",
+  "youHaveNothingToPay": "You have nothing to pay",
+  "yourPlanDoesNotIncludeAnyPlaceTypeAddTheHotelOrDormSystemToIt": "Your plan does not include any place type. Add the hotel or dorm system to it.",
+  "yourReservationIsRegistered": "Your reservation is registered",
+  "yourReviewHelpsOtherGuests": "Your review helps other guests",
+  "yourShiftToday": "Your shift today",
+  "yourSubscriptionHasEnded": "Your subscription has ended",
+  "yourSubscriptionHasEndedRenewItToAddPlaces": "Your subscription has ended. Renew it to add places.",
+  "yourWalletIsChargedOnlyAfterTheCardPaymentSucceeds": "Your wallet is charged only after the card payment succeeds",
+  "youStartWithTheFreeTrialAndPayWhenItEnds": "You start with the free trial and pay when it ends",
+  "@@x-section-sinapp": "SinApp",
+  "areYouSureYouWantToDeleteAllCachedFilesFromYourDevice": "Are you sure you want to delete all cached files from your device?",
+  "areYouSureYouWantToDeleteName": "Are you sure you want to delete \"{name}\"?",
+  "@areYouSureYouWantToDeleteName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "clearStorageUsedByApp": "Clear storage used by app",
+  "dataFetchedCount": "Data fetched ({count})",
+  "@dataFetchedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "downloaded": "Downloaded",
+  "downloadingPercentTapToCancel": "Downloading... {percent}% (tap to cancel)",
+  "@downloadingPercentTapToCancel": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "eBooks": "EBooks",
+  "enterYourPassword": "Enter your password",
+  "errorReadingItem": "Error reading {item}",
+  "@errorReadingItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "file": "File",
+  "invalidServerResponse": "Invalid server response",
+  "loginFailed": "Login failed",
+  "nameDeletedSuccessfully": "{name} deleted successfully",
+  "@nameDeletedSuccessfully": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "nameDownloadedSuccessfully": "{name} downloaded successfully",
+  "@nameDownloadedSuccessfully": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "noEBooksFound": "No eBooks found",
+  "noFilesToDelete": "No files to delete",
+  "noVideosFound": "No videos found",
+  "sizeCanBeFreed": "{size} can be freed",
+  "@sizeCanBeFreed": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "sizeDeletedFromYourDevice": "{size} deleted from your device.",
+  "@sizeDeletedFromYourDevice": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "someFilesCouldNotBeDeleted": "Some files could not be deleted",
+  "someItemsCouldNotBeLoadedTapRefreshToTryAgain": "Some items could not be loaded. Tap Refresh to try again.",
+  "thisItemIsNotAvailableRightNowTapRefreshAndTryAgain": "This item is not available right now. Tap Refresh and try again.",
+  "videosAndVoices": "Videos & Voices",
+  "zeroBytesAllocated": "Zero bytes allocated",
+  "@@x-section-sportopia": "Sportopia",
+  "addPhotosOfThePlace": "At least 3 photos of the courts and facilities",
+  "addressOnMap": "Address on the map",
+  "addSet": "+ Set",
+  "addSpecialPrice": "Add a special price",
+  "addYourFirstCourt": "Add your first court so players can book it",
+  "advancePerGroup": "Advance per group",
+  "allowPayingAtTheVenue": "Players may pay at the venue",
+  "alreadyHaveAnAccount": "Already have an account? Log in",
+  "amenityCafe": "Café",
+  "amenityIndoor": "Indoor",
+  "amenityLight": "Floodlights",
+  "amenityLocker": "Lockers",
+  "amenityRent": "Racket rental",
+  "amenityShower": "Showers",
+  "americanoDescription": "Partners rotate every round; individual points add up.",
+  "approveWhoJoins": "I approve who joins",
+  "badges": "Badges",
+  "beTheFirstToReply": "Be the first to reply",
+  "blockDescription": "They won't see your posts or message you, and you won't see theirs.",
+  "blocked": "Blocked",
+  "blockedUsers": "Blocked users",
+  "bookACourt": "Book a court",
+  "bookedSuccessfully": "Booked!",
+  "bookingsThisMonth": "Bookings this month",
+  "boxes": "Boxes",
+  "boxNumber": "Box {number}",
+  "@boxNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "boxSize": "Players per box",
+  "bracket": "Bracket",
+  "byLevel": "By level",
+  "byPoints": "By points",
+  "cancelBookingPolicy": "Free cancellation until {hours} hours before; after that a part of the price is kept.",
+  "@cancelBookingPolicy": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "challenge": "Challenge",
+  "chatWithHost": "Chat with host",
+  "checkOutVenue": "Check out {name} on Sportopia",
+  "@checkOutVenue": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "chooseAVenue": "Choose a venue",
+  "chooseYourSports": "Which sports do you play?",
+  "chooseYourSportsDescription": "Pick as many as you like. You can change this later.",
+  "closedOnThisDay": "No free times on this day",
+  "closures": "Closures",
+  "club": "Club",
+  "clubs": "Clubs",
+  "confirmAndPay": "Confirm & pay",
+  "costPerPerson": "Cost per person",
+  "courtNameExample": "e.g. Court 1",
+  "createAGameHere": "Create a game here",
+  "createAnAccountToFindPartnersAndJoinTournaments": "Create an account to find partners and join tournaments.",
+  "createTournament": "Create tournament",
+  "deleteConversation": "Delete conversation",
+  "dontHaveAnAccount": "Don't have an account? Sign up",
+  "doubleEliminationDescription": "Out after two losses; a losers bracket gives a second chance.",
+  "drawn": "D",
+  "edited": "edited",
+  "enterScore": "Enter score",
+  "enterYourEmailToReceiveAResetCode": "Enter your email to receive a reset code.",
+  "explore": "Explore",
+  "feed": "Feed",
+  "finalMatch": "Final",
+  "findPartner": "Find partner",
+  "findPartnersBookCourtsWinTitles": "Find partners, book courts, win titles.",
+  "findPlayers": "Find players",
+  "findPlayersForThisBooking": "Want to find players for this booking?",
+  "findPlayersForYourGame": "Find players for your game",
+  "followers": "Followers",
+  "following": "Following",
+  "followPlayersToSeeTheirPosts": "Follow players to see their posts here",
+  "followTournament": "Follow {name} live on Sportopia",
+  "@followTournament": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "forMyLevel": "For my level",
+  "freeCancellationUntilHoursBefore": "Free cancellation until {hours} hours before",
+  "@freeCancellationUntilHoursBefore": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "friendlyGamesDontChangeLevels": "The result won't change anyone's level",
+  "friendsJoinedCount": "{count} friends joined with your code",
+  "@friendsJoinedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "game": "Game",
+  "groupChat": "Group chat",
+  "groupCount": "Number of groups",
+  "groupsKnockoutDescription": "Round robin in groups, top two advance to knockout.",
+  "hiName": "Hi {name}",
+  "@hiName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "imIn": "I'm in",
+  "invitationCodeOptional": "Invitation code (optional)",
+  "invite": "Invite",
+  "inviteFriends": "Invite friends",
+  "inviteFriendsDescription": "Share your code; your friends enter it when they sign up.",
+  "inviteText": "Join me on Sportopia — find partners, book courts and win titles. My invitation code: {code}",
+  "@inviteText": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "joined": "Joined",
+  "joinMyGame": "Join my {sport} game — {time}",
+  "@joinMyGame": {
+    "placeholders": {
+      "sport": {},
+      "time": {}
+    }
+  },
+  "joinRequests": "Join requests",
+  "ladderDescription": "Challenge higher ranks; monthly promotion and relegation between boxes.",
+  "leaderboard": "Leaderboard",
+  "leaveTheGame": "Leave the game",
+  "levelAdjustsAutomatically": "Your level adjusts automatically after every recorded match",
+  "levelHistory": "Level history",
+  "levelRange": "Level range",
+  "listACourt": "List a court",
+  "listAShop": "List a shop",
+  "listYourCourtOrShop": "List your court or shop",
+  "lost": "L",
+  "manage": "Manage",
+  "markAllAsRead": "Mark all as read",
+  "message": "Message",
+  "messages": "Messages",
+  "mexicanoDescription": "Like Americano, but each round pairs by current ranking.",
+  "minutesCount": "{count} min",
+  "@minutesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "myGames": "My games",
+  "myTournaments": "Mine",
+  "myVenues": "My venues",
+  "nearYou": "Near you",
+  "newStory": "Story",
+  "nextSeason": "Start the next period",
+  "noBookingsOnThisDay": "No bookings on this day",
+  "noConversationsYet": "No conversations yet",
+  "noGamesYet": "No games yet",
+  "noOpenGamesBeTheFirst": "No open games — create the first one",
+  "onlyMyFollowers": "Only my followers",
+  "open24Hours": "Open 24 hours",
+  "openTheLinkedItem": "Open",
+  "orTypeThePlace": "or type the place",
+  "participantType": "Participant type",
+  "partnerEmail": "Partner's email",
+  "payAtTheVenue": "Pay at the venue",
+  "payMyShare": "Pay my share",
+  "payTheOrganizerAtTheVenue": "Pay the organizer at the venue",
+  "perPerson": "Per person",
+  "pickATime": "Pick a time",
+  "pickTheTeams": "Pick the teams",
+  "placeOf": "Place {rank} of {count}",
+  "@placeOf": {
+    "placeholders": {
+      "rank": {},
+      "count": {}
+    }
+  },
+  "playARecordedMatchToSeeYourLevelMove": "Play a recorded match to see your level move",
+  "played": "Played",
+  "playersNeeded": "Players needed",
+  "podium": "Podium",
+  "points": "Pts",
+  "pointsCount": "{count} pts",
+  "@pointsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "pointsPerMatch": "Points per match",
+  "post": "Post",
+  "quarterFinal": "Quarter-final",
+  "raceTo": "Race to",
+  "refundedIfYouWithdrawBeforeTheStart": "Refunded if you withdraw before the start",
+  "registered": "You're registered",
+  "replies": "Replies",
+  "requested": "Requested",
+  "result": "Result",
+  "revenueThisMonth": "Revenue this month",
+  "roundRobinDescription": "Everyone plays everyone; ranked by points and difference.",
+  "rounds": "Rounds",
+  "sameLevelPlayers": "Same-level players",
+  "sayHello": "Say hello 👋",
+  "searchCourtsAndShops": "Search courts and shops…",
+  "seeAll": "See all",
+  "semiFinal": "Semi-final",
+  "setsToWin": "Sets to win",
+  "setYourLevel": "What's your level?",
+  "setYourLevelDescription": "Used to match partners and tournaments. It calibrates itself after a few games.",
+  "shareInTheFeed": "Share in the feed",
+  "shareResult": "Share the result",
+  "shop": "Shop",
+  "shops": "Shops",
+  "shown": "Shown",
+  "singleEliminationDescription": "Loser is out, winner advances.",
+  "specialPrices": "Special prices",
+  "splitCostWithFriends": "Split the cost with friends",
+  "spotsLeft": "{count} spots left",
+  "@spotsLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "standings": "Standings",
+  "submitAndPublish": "Submit & publish",
+  "superTiebreak": "Deciding set as a super tiebreak (to 10)",
+  "swissDescription": "Each round you face someone on a similar score, no elimination.",
+  "teamName": "Team name (optional)",
+  "thanksForYourReport": "Thanks, we'll review your report",
+  "theLinkedItemIsSharedWithThePost": "It will be shared with the post",
+  "theReservationWasCancelled": "The reservation was cancelled",
+  "thirdPlaceMatch": "Play a third place match",
+  "thisMessageWasDeleted": "This message was deleted",
+  "thisSeason": "This season",
+  "thisVenueHasNoCourtsYet": "This venue has no courts yet",
+  "trophies": "Trophies",
+  "unrated": "Results don't change player levels",
+  "upcomingTournaments": "Upcoming tournaments",
+  "venuesAreListedAfterReview": "It is listed on the map after review.",
+  "viewProfile": "View profile",
+  "views": "views",
+  "viewVenue": "View venue",
+  "weeksInARow": "weeks in a row",
+  "whatArePlayingToday": "What are you playing today?",
+  "whatIsWrongWithIt": "What's wrong with it?",
+  "whatsOnYourMind": "What's on your mind?",
+  "whereIsTheGame": "Choose a venue or type the place",
+  "winRate": "Win rate",
+  "wins": "Wins",
+  "winStreak": "wins in a row",
+  "withdraw": "Withdraw",
+  "won": "W",
+  "writeAReply": "Write a reply…",
+  "writeSomethingOrAddAPhoto": "Write something or add a photo",
+  "youHaveNotBlockedAnyone": "You haven't blocked anyone",
+  "youJoinedTheGame": "You joined the game",
+  "yourExperience": "How was it?",
+  "yourLevelDoesNotFit": "Your level is outside this tournament's range",
+  "yourLevelFits": "Your level fits this tournament",
+  "yourRequestWasSent": "Your request was sent",
+  "yourShareIsPaidNow": "Your share is paid now from the wallet",
+  "yourShareIsUnpaid": "Your share is unpaid",
+  "yourVenueWasSentForReview": "Sent for review — it shows on the map once approved",
+  "@@x-section-superapp": "Super app family (super_app_flutter: shell, super app hub and the Vitrin, Rahnavard, Zarrin modules)",
+  "acceptTheClubRulesFirst": "Accept the club rules first",
+  "addressAndWorkingHours": "Address and working hours",
+  "addYourPassport": "Add your passport",
+  "aFewShortQuestionsSoSuggestionsFitYou": "A few short questions so suggestions fit you",
+  "afterSigningInItContinuesAndYouComeBackToThisPage": "After signing in, it continues by itself and you come back to this page.",
+  "afterSigningInWhatYouWantedToDoContinues": "After signing in, what you wanted to do continues.",
+  "allYourAppsInOnePlace": "All your apps in one place",
+  "appLanguage": "App language",
+  "apple": "Apple",
+  "apps": "Apps",
+  "autoTranslation": "Auto translation",
+  "beforeOrAfterYouArrive": "Before or after you arrive",
+  "beingPrepared": "Being prepared",
+  "bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore": "Book a time, show your pick-up code and get your gold from the same store.",
+  "buyByAmountOrWeight": "Buy by amount or weight",
+  "buyGoldEvenWithLittleMoney": "Buy gold, even with little money",
+  "buyRealGoldGramByGramWithAnyBudget": "Buy real gold, gram by gram, with any budget",
+  "calendar": "Calendar",
+  "capitalItem": "Capital: {item}",
+  "@capitalItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "chooseADestination": "Choose a destination",
+  "citiesAndPlaces": "{cities} cities · {places} places",
+  "@citiesAndPlaces": {
+    "placeholders": {
+      "cities": {},
+      "places": {}
+    }
+  },
+  "cityCountry": "{city}, {country}",
+  "@cityCountry": {
+    "placeholders": {
+      "city": {},
+      "country": {}
+    }
+  },
+  "clubRules": "Club rules",
+  "community": "Community",
+  "connectWithTravelersAndGuides": "Connect with travelers and guides",
+  "continueAsName": "Continue as {name}",
+  "@continueAsName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "continueWithoutSigningIn": "Continue without signing in",
+  "continueWithThisAccount": "Continue with this account",
+  "countryOfResidence": "Country of residence",
+  "coveredCountries": "Covered countries",
+  "createYourProfile": "Create your profile",
+  "distanceUnit": "Distance unit",
+  "doneOfTotalDone": "{done} of {total} done",
+  "@doneOfTotalDone": {
+    "placeholders": {
+      "done": {},
+      "total": {}
+    }
+  },
+  "embassyOfCountryInCity": "Embassy of {country} in {city}",
+  "@embassyOfCountryInCity": {
+    "placeholders": {
+      "country": {},
+      "city": {}
+    }
+  },
+  "everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry": "Every place you visit is recorded with a photo. Earn badges and complete the country.",
+  "everythingIsReadyWhereverYouGo": "Everything is ready wherever you go",
+  "exploreAndRaiseYourProgress": "Explore and raise your progress",
+  "findAGoldsmith": "Find a goldsmith",
+  "findATravelCompanion": "Find a travel companion",
+  "findATrustedGoldsmithNearYouAndAcceptTheirClubRules": "Find a trusted goldsmith near you and accept their club rules.",
+  "firstPurchase": "First purchase",
+  "getReadyBeforeYouArrive": "Get ready before you arrive",
+  "getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage": "Get your SIM card, internet, taxi and hotel before you arrive, with support in your language.",
+  "giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate": "Give any amount to your trusted goldsmith and it is set aside gram by gram at the daily rate.",
+  "gold18KDailyRateItem": "18K gold · daily market rate {item}",
+  "@gold18KDailyRateItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "gold18KPerGram": "18K gold · per gram",
+  "goldsmithNameMarketOrNeighbourhood": "Goldsmith name, market or neighbourhood",
+  "goldsmiths": "Goldsmiths",
+  "google": "Google",
+  "helloGuest": "Hello, guest",
+  "helloItem": "Hello, {item}",
+  "@helloItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "hoursAhead": "{hours} hours ahead",
+  "@hoursAhead": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "hoursBehind": "{hours} hours behind",
+  "@hoursBehind": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "howDoYouUseItem": "How do you use {item}?",
+  "@howDoYouUseItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "howItWorks": "How it works",
+  "howMuchGoldDoesThisAmountBuy": "How much gold does this amount buy?",
+  "howMuchOfCountryWillYouExplore": "How much of {country} will you explore?",
+  "@howMuchOfCountryWillYouExplore": {
+    "placeholders": {
+      "country": {}
+    }
+  },
+  "iAmATraveler": "I am a traveler",
+  "iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": "I have read and accept the club rules and custody terms of {item}.",
+  "@iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "iProvideServices": "I provide services",
+  "itemMillion": "{item} M",
+  "@itemMillion": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt": "It is converted to grams at the daily rate and recorded in your custody receipt.",
+  "join": "Join",
+  "joinAClub": "Join a club",
+  "joinTheClubForFree": "Join the club for free",
+  "joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem": "Join the club of a goldsmith near you. Your balance is physical gold held by them, not a number to trade.",
+  "justArrivedDoTheseFirstToGetAroundEasily": "Just arrived? Do these first to get around easily.",
+  "languageAndRegion": "Language and region",
+  "letsGoWithoutSigningUp": "Let's go, without signing up",
+  "letsStart": "Let's start",
+  "makingCharge": "Making charge",
+  "marketDailyRate": "Market daily rate",
+  "maximumQuantity": "Maximum quantity",
+  "membersItem": "{item} members",
+  "@membersItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumPurchaseItem": "Minimum purchase {item}",
+  "@minimumPurchaseItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumQuantity": "Minimum quantity",
+  "minutesAhead": "{minutes} minutes ahead",
+  "@minutesAhead": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "minutesBehind": "{minutes} minutes behind",
+  "@minutesBehind": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "nationalityPassport": "Nationality (passport)",
+  "noGoldsmithHasJoinedYet": "No goldsmith has joined yet.",
+  "noRuleForYourPassport": "No rule for your passport",
+  "noSeparateSignUpYourAccountIsCreatedOnFirstSignIn": "No separate sign-up; your account is created on first sign-in.",
+  "notVerifiedYet": "Not verified yet",
+  "notVisitedYet": "Not visited yet",
+  "oneAccountForAllApps": "One account for all apps",
+  "oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll": "One account for every app in the family. Sign in to one and you are signed in to all.",
+  "percentExplored": "{percent}% explored",
+  "@percentExplored": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "percentItem": "{item}%",
+  "@percentItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "percentOfCountryExplored": "{percent}% of {country} explored",
+  "@percentOfCountryExplored": {
+    "placeholders": {
+      "percent": {},
+      "country": {}
+    }
+  },
+  "perItem": "Per {item}",
+  "@perItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "pickADestinationToSeeItsVisaEntryKitAndPlaces": "Pick a destination to see its visa, entry kit and places.",
+  "pickUp": "Pick up",
+  "pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment": "Pick up any part of your balance in person from the same store by appointment.",
+  "pickUpInPerson": "Pick up in person",
+  "placesCount": "{count} places",
+  "@placesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "placesToSee": "Places to see",
+  "placesTravelServicesAndTheTravelerCommunity": "Places, travel services and the traveler community",
+  "rahnavard": "Rahnavard",
+  "realGoldWithARealGoldsmith": "Real gold with a real goldsmith",
+  "sameTime": "Same time",
+  "saveAndContinue": "Save and continue",
+  "searchCountry": "Search country",
+  "setCountryAsYourDestination": "Set {country} as your destination",
+  "@setCountryAsYourDestination": {
+    "placeholders": {
+      "country": {}
+    }
+  },
+  "sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService": "Share photos and videos, book local guides and translators, or offer your own service.",
+  "shareRidesStaysAndTripsWithOtherTravellers": "Share rides, stays and trips with other travellers",
+  "showPricesIn": "Show prices in",
+  "signedInAsItem": "Signed in as {item}",
+  "@signedInAsItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "signedInOnAppOnThisPhone": "Signed in on {app} on this phone",
+  "@signedInOnAppOnThisPhone": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "signInAndEveryPlaceYouVisitIsRecorded": "Sign in and every place you visit is recorded.",
+  "signingInHereSignsYouInToEveryApp": "Signing in here signs you in to every app.",
+  "signInOnceAndYouAreSignedInToEveryApp": "Sign in once and you are signed in to every app.",
+  "signInToBook": "Sign in to book",
+  "signInToBuyAndPay": "Sign in to buy and pay",
+  "signInToBuyJoinAClubAndPickUpBrowsingIsFree": "Sign in to buy, join a club and pick up; browsing is free.",
+  "signInToFollow": "Sign in to follow",
+  "signInToItem": "Sign in to {item}",
+  "@signInToItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "signInToJoin": "Sign in to join",
+  "signInToPickUp": "Sign in to pick up",
+  "signInToSave": "Sign in to save",
+  "signInToSaveYourRegionCalendarAndUnits": "Sign in to save your region, calendar and units.",
+  "signInToWriteAPost": "Sign in to write a post",
+  "signInWithAnotherAccount": "Sign in with another account",
+  "signInWithEmail": "Sign in with email",
+  "silverPerGram": "Silver · per gram",
+  "superApp": "Super App",
+  "takeItPhysicallyWheneverYouWant": "Take it physically whenever you want",
+  "tapAnAppToOpenIt": "Tap an app to open it",
+  "theDailyRateIsNotAvailableRightNow": "The daily rate is not available right now",
+  "theOriginalTextIsAlwaysOneTapAway": "The original text is always one tap away.",
+  "theRestOfItemIsOpenWithoutSigningIn": "The rest of {item} is open without signing in.",
+  "@theRestOfItemIsOpenWithoutSigningIn": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment": "The store sets its own rate. Each purchase is fixed at the rate of that moment.",
+  "thisAccountAlsoWorksInTheOtherAppsOfTheFamily": "This account also works in the other apps of the family.",
+  "thisAccountIsNoLongerAvailableHerePleaseSignIn": "This account is no longer available here, please sign in",
+  "thisClubIsNotTakingNewPurchasesRightNow": "This club is not taking new purchases right now",
+  "timeDifferenceWithYourTime": "Time difference with your time",
+  "todaysRate": "Today's rate",
+  "todaysRatePerItem": "Today's rate per {item}",
+  "@todaysRatePerItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "tourGuideTranslatorDriverPhotographerStayOrBusiness": "Tour guide, translator, driver, photographer, stay or business",
+  "translatePostsCommentsAndChats": "Translate posts, comments and chats",
+  "trustedGoldsmithsCustomerClub": "Trusted goldsmiths' customer club",
+  "updatedAtItem": "Updated {item}",
+  "@updatedAtItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "verifiedByItem": "Verified by {item}",
+  "@verifiedByItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "visa": "Visa",
+  "visaAndTravelTipsFollowYourPassport": "Visa and travel tips follow your passport.",
+  "visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent": "Visa, embassy and tips follow your passport; prices show in local currency with your equivalent.",
+  "visaWithYourPassportItem": "Visa with your passport ({item})",
+  "@visaWithYourPassportItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "visited": "Visited",
+  "visitedOfTotalPlacesCities": "{visited} of {total} places · {cities} cities",
+  "@visitedOfTotalPlacesCities": {
+    "placeholders": {
+      "visited": {},
+      "total": {},
+      "cities": {}
+    }
+  },
+  "vitrin": "Vitrin",
+  "weEmailYouASignInCode": "We email you a sign-in code",
+  "welcomeTo": "Welcome to",
+  "whatAreYouInterestedIn": "What are you interested in?",
+  "whereAreYouTravelling": "Where are you travelling?",
+  "youAreAMember": "You are a member",
+  "youAreAMemberOfTheClubOfItem": "You are a member of the club of {item}",
+  "@youAreAMemberOfTheClubOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "youAreBrowsingAsAGuest": "You are browsing as a guest",
+  "youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions": "You can browse without signing in; signing in is only for personal actions.",
+  "youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount": "You can pick both: one account, two modes. Change it later in your account.",
+  "youJoinedTheClubOfItem": "You joined the club of {item}",
+  "@youJoinedTheClubOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "yourAssetsAndReceiptsGatherHere": "Your assets and receipts gather here",
+  "yourCurrentDestination": "Your current destination",
+  "yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime": "Your money becomes grams at the daily rate and is held by your local goldsmith; pick it up in person anytime.",
+  "yourWalletProfileAndVerificationAreTheSameInEveryApp": "Your wallet, profile and verification are the same in every app.",
+  "zarrin": "Zarrin",
+  "@@x-section-vitrin": "Vitrin",
+  "a3dModelForEveryProduct": "A 3D model for every product",
+  "a3dModelShowsBuyersEverySideOfYourProduct": "A 3D model shows buyers every side of your product.",
+  "aboutStore": "About Store",
+  "activateSubscription": "Activate subscription",
+  "activeUntilDate": "Active until {date}.",
+  "@activeUntilDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "addAnotherLink": "Add another link",
+  "addCategory": "Add category",
+  "addedToSelections": "Added to selections",
+  "addMoreMembersWithAHigherPlan": "Add more members with a higher plan.",
+  "addPhoto": "Add photo",
+  "addressAndLocation": "Address And Location",
+  "addressAndMap": "Address And Map",
+  "addressStep": "Address",
+  "addSpec": "Add spec",
+  "addTeamMembersByMobileNumber": "Add team members by mobile number",
+  "addToSelections": "Add To Selections",
+  "aFewStepsLeftUntilCustomersSeeYouFully": "A few steps left until customers see you fully",
+  "aheadOnTheLeft": "Ahead on the left",
+  "aheadOnTheRight": "Ahead on the right",
+  "alertBelow": "Alert below",
+  "alertsForEachStore": "Alerts for each store",
+  "allMoves": "All moves",
+  "allShetabMemberCards": "All Shetab member cards",
+  "allStock": "All stock",
+  "amountToman": "Amount (Toman)",
+  "amountTomanForMonths": "{amount} toman for {months} months",
+  "@amountTomanForMonths": {
+    "placeholders": {
+      "amount": {},
+      "months": {}
+    }
+  },
+  "appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": "{app} receives no money; payment goes directly to the seller's account.",
+  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "approximateProfit": "Approximate profit",
+  "appWallet": "{app} wallet",
+  "@appWallet": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "aQrForEachTableShowsTheCustomerTheirTableNumber": "A QR for each table shows the customer their table number.",
+  "areYouSureYouWantToDeleteThisCategory": "Are you sure you want to delete this category?",
+  "areYouSureYouWantToDeleteThisProduct": "Are you sure you want to delete this product?",
+  "areYouSureYouWantToDeleteThisStore": "Are you sure you want to delete this store?",
+  "areYouSureYouWantToRemoveThisTeamMember": "Are you sure you want to remove this team member?",
+  "aroundYou": "Around you",
+  "asManyStoresAsYourSubscriptionAllows": "As many stores as your subscription allows",
+  "aVideoForEveryProduct": "A video for every product",
+  "backToGoods": "Back To Goods",
+  "backToHome": "Back To Home",
+  "backToShopping": "Back To Shopping",
+  "balanceAmountToman": "Balance {amount} Toman",
+  "@balanceAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "balanceInquiry": "Balance Inquiry",
+  "bankGatewayOrWallet": "Bank gateway or wallet",
+  "becomeASeller": "Become a seller",
+  "becomeASellerAfterSigningIn": "Become a seller after signing in",
+  "becomeASellerAndBuildYourStore": "Become a seller and build your store",
+  "becomeASellerOneProfileManyStores": "Become a seller; one profile, many stores",
+  "becomeASellerToBuyASubscription": "Become a seller to buy a subscription",
+  "behindYou": "Behind you",
+  "blockedByAdmin": "Blocked by admin",
+  "bookmark": "Bookmark",
+  "bookmarkAndGetNotified": "Bookmark and get notified",
+  "bookmarked": "Bookmarked",
+  "bookmarkedItems": "Bookmarked items",
+  "bookmarkStoresToHearAboutTheirNewItems": "Bookmark stores to hear about their new items",
+  "bookmarkYourFavouriteStoresAndItems": "Bookmark your favourite stores and items",
+  "browse": "Browse",
+  "buildYourOwnShowcase": "Build your own showcase",
+  "buyAndPay": "Buy And Pay",
+  "buyerMode": "Buyer mode",
+  "buyersRotateAndZoomItOnTheProductPage": "Buyers rotate and zoom it on the product page",
+  "cafeMenuIsInGrowthPlan": "Menu mode is not in your subscription",
+  "callStore": "Call Store",
+  "cardReader": "Card Reader",
+  "cardReaderPaired": "Card reader paired",
+  "cashRegister": "Cash Register",
+  "category": "Category",
+  "categoryName": "Category name",
+  "changeCover": "Change Cover",
+  "chargeAmountToman": "Charge {amount} Toman",
+  "@chargeAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "chooseASubscription": "Choose a subscription",
+  "chooseWhatEachMemberCanDo": "Choose what each member can do",
+  "closedNowOpensDayAtTime": "Closed now · opens {day} at {time}",
+  "@closedNowOpensDayAtTime": {
+    "placeholders": {
+      "day": {},
+      "time": {}
+    }
+  },
+  "closedNowOpensTodayAtTime": "Closed now · opens today at {time}",
+  "@closedNowOpensTodayAtTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "closedNowOpensTomorrowAtTime": "Closed now · opens tomorrow at {time}",
+  "@closedNowOpensTomorrowAtTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "componentGallery": "Component gallery",
+  "connect": "Connect",
+  "connected": "Connected",
+  "contactAndPayment": "Contact And Payment",
+  "continueOnTheCardReader": "Continue on the card reader",
+  "continueToPayment": "Continue to payment",
+  "copyCard": "Copy Card",
+  "copyTheCardOrIban": "Copy the card or IBAN",
+  "couldNotCopyPleaseCopyItManually": "Could not copy; please copy it manually.",
+  "couldNotCreateTheFile": "Could not create the file",
+  "countDaysLeft": "{count} days left",
+  "@countDaysLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countDaysPeriod": "{count} days",
+  "@countDaysPeriod": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "counterStand": "Counter stand",
+  "countInStock": "{count} in stock",
+  "@countInStock": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countItemsSelected": "{count} items selected",
+  "@countItemsSelected": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countLeft": "{count} left",
+  "@countLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMinutesWalk": "{count} min walk",
+  "@countMinutesWalk": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMonthsPeriod": "{count} months",
+  "@countMonthsPeriod": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPhotos": "{count} photos",
+  "@countPhotos": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPieces": "{count} Pieces",
+  "@countPieces": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countProducts": "{count} products",
+  "@countProducts": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStores": "{count} stores",
+  "@countStores": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStoresFound": "{count} stores found",
+  "@countStoresFound": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStoresWithinDistance": "{count} stores within {distance}",
+  "@countStoresWithinDistance": {
+    "placeholders": {
+      "count": {},
+      "distance": {}
+    }
+  },
+  "countTeamMembers": "{count} team members",
+  "@countTeamMembers": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countTimes": "{count} times",
+  "@countTimes": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countUnits": "{count} units",
+  "@countUnits": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "coverPhoto": "Cover Photo",
+  "createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows": "Create a store profile and as many stores as your subscription allows",
+  "createStore": "Create Store",
+  "createStoreProfile": "Create store profile",
+  "createYourFirstStore": "Create Your First Store",
+  "currentStore": "Current Store",
+  "customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": "Customer payments go straight to your account; {app} only charges the subscription",
+  "@customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "customerPaymentsNeverPassThroughApp": "Customer payments never pass through {app}; this is only the fee for the tools",
+  "@customerPaymentsNeverPassThroughApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "customPostersLetYouPickTheTemplateColorAndText": "Custom posters let you pick the template, color and text.",
+  "dayIsToday": "{day} (today)",
+  "@dayIsToday": {
+    "placeholders": {
+      "day": {}
+    }
+  },
+  "deleteCategory": "Delete category",
+  "dimensions": "Dimensions",
+  "disconnect": "Disconnect",
+  "discountForMonths": "Discount for {months} months",
+  "@discountForMonths": {
+    "placeholders": {
+      "months": {}
+    }
+  },
+  "displayMode": "Display Mode",
+  "distanceFromYou": "Distance from you",
+  "doorPoster": "Door poster",
+  "downloadAllTablesPdf": "Download all tables (PDF)",
+  "downloadPdf": "Download PDF",
+  "downloadPdfForPrinting": "Download PDF for printing",
+  "downloadPngImage": "Download PNG image",
+  "dragToRotate": "Drag to rotate",
+  "dragWithTheMouseToRotateScrollToZoom": "Drag with the mouse to rotate · Scroll to zoom",
+  "eachPriceToman": "Each {price} Toman",
+  "@eachPriceToman": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "earlier": "Earlier",
+  "eightByEightCm": "8 × 8 cm",
+  "enterANumberFrom1ToMax": "Enter a number from 1 to {max}",
+  "@enterANumberFrom1ToMax": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "enterAValidAmount": "Enter a valid amount",
+  "enterAValidNumber": "Enter a valid number",
+  "enterCode": "Enter code",
+  "enterPanel": "Enter Panel",
+  "fakeOrMisleading": "Fake or misleading",
+  "feature": "Feature",
+  "fileSaved": "File saved",
+  "filters": "Filters",
+  "findCafesRestaurantsShopsAndStreetVendorsAroundYou": "Find cafes, restaurants, shops and street vendors around you",
+  "firstProductsStep": "{count} of {total} first products",
+  "@firstProductsStep": {
+    "placeholders": {
+      "count": {},
+      "total": {}
+    }
+  },
+  "followed": "Followed",
+  "forAllYourStores": "For all your stores",
+  "forExampleBagsAndBackpacks": "For example, bags and backpacks",
+  "forExampleTheDistributorOrCustomerName": "For example, the distributor or customer name",
+  "forgetCardReader": "Forget Card Reader",
+  "forOwnerName": "In the name of {name}",
+  "@forOwnerName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "found": "Found",
+  "freePlanIsAlwaysActive": "The free plan is always active",
+  "fromDateToDate": "From {start} to {end}",
+  "@fromDateToDate": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "fromGallery": "From gallery",
+  "fromStoresYouFollow": "From stores you follow",
+  "fromTheStoresYouTube": "From the store's YouTube",
+  "fullComparison": "Full comparison",
+  "grandTotal": "Grand Total",
+  "haveAShop": "Have a shop?",
+  "hearAboutNewItemsFirst": "Hear about new items first",
+  "heightCm": "Height (cm)",
+  "heightCountCm": "Height {count} cm",
+  "@heightCountCm": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helloName": "Hello, {name}",
+  "@helloName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "hiddenFromBuyers": "Hidden from buyers",
+  "iHaveReadAndAcceptTheAppSellerRules": "I have read and accept the {app} seller rules",
+  "@iHaveReadAndAcceptTheAppSellerRules": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "inappropriateContent": "Inappropriate content",
+  "inPlan": "In {plan}",
+  "@inPlan": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "instagramAndYouTubeLinks": "Instagram and YouTube links",
+  "instagramPost": "Instagram post",
+  "inStock": "In stock",
+  "internetIsOff": "Internet is off",
+  "introduceYourStore": "Introduce Your Store",
+  "introVideo": "Intro video",
+  "inventory": "Inventory",
+  "inventoryAndReports": "Inventory and reports",
+  "inventoryAndSales": "Inventory and sales",
+  "inYourSubscription": "In your subscription",
+  "itemsAndPrices": "Items and prices",
+  "itemsSold": "Items sold",
+  "lastSaleTimeAmount": "Last sale: {time} · {amount} Toman",
+  "@lastSaleTimeAmount": {
+    "placeholders": {
+      "time": {},
+      "amount": {}
+    }
+  },
+  "latestStockMoves": "Latest stock moves",
+  "lengthByWidthByHeightCm": "{length} × {width} × {height} cm",
+  "@lengthByWidthByHeightCm": {
+    "placeholders": {
+      "length": {},
+      "width": {},
+      "height": {}
+    }
+  },
+  "lengthCm": "Length (cm)",
+  "linkAddress": "Link address",
+  "linkTitle": "Link title",
+  "location": "Location",
+  "mainInformation": "Main information",
+  "makeCover": "Make cover",
+  "makePosterAndDownload": "Make poster and download",
+  "manageCategories": "Manage categories",
+  "manageStores": "Manage Stores",
+  "manualPrice": "Manual price",
+  "markAllRead": "Mark all read",
+  "menuModeLetsCustomersOrderByTable": "With menu mode, customers see your menu with their table number.",
+  "menuWithTableNumbers": "Menu with table numbers",
+  "moreDetailsOptional": "More details (optional)",
+  "morePlansHaveHigherLimits": "Higher plans allow more stores",
+  "moveTheMapToPutThePinOnYourDoor": "Move the map to put the pin on your door",
+  "myCurrentSubscription": "My current subscription",
+  "mySelections": "My selections",
+  "myStore": "My store",
+  "myStorePage": "My store page",
+  "myStores": "My stores",
+  "mySubscription": "My subscription",
+  "nearbyPlacesOnTheMapAndAr": "Nearby places on the map and AR",
+  "newCategory": "New category",
+  "newNotifications": "New notifications",
+  "newProduct": "New product",
+  "newProductAlerts": "New product alerts",
+  "noAlertsDuringTheseHoursTheyStillShowInTheList": "No alerts during these hours; they still show in the list",
+  "noAppNeeded": "No app needed",
+  "noBookmarkedGoods": "No bookmarked goods",
+  "noBookmarkedStores": "No bookmarked stores",
+  "noBusinessTypeIsAvailable": "No business type is available.",
+  "noCategory": "No category",
+  "noDiscount": "No discount",
+  "noFreePlanIsAvailableRightNow": "No free plan is available right now",
+  "noNotificationsYet": "No notifications yet",
+  "noSalesYet": "No sales yet",
+  "noStockMovesYet": "No stock moves yet",
+  "notConnected": "Not Connected",
+  "noTeamMembersYet": "No team members yet",
+  "notEnoughStock": "Not enough stock",
+  "nothingBookmarkedYet": "Nothing bookmarked yet",
+  "nothingFound": "Nothing found",
+  "nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": "Nothing within {distance} of you. Widen the range or try another name.",
+  "@nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": {
+    "placeholders": {
+      "distance": {}
+    }
+  },
+  "notificationSettings": "Notification settings",
+  "notifyMeWhenItOpens": "Notify me when it opens",
+  "noTransactionsYet": "No transactions yet",
+  "numberOfProducts": "Number of products",
+  "numberOfStores": "Number of stores",
+  "numberOfStoresProductsAndFeatures": "Number of stores, products and features",
+  "numberOfTables": "Number of tables",
+  "oneSubscriptionForSellerAndAllStores": "One subscription for «{seller}» and all its stores",
+  "@oneSubscriptionForSellerAndAllStores": {
+    "placeholders": {
+      "seller": {}
+    }
+  },
+  "onlyProductsInStock": "Only products in stock",
+  "onlyProductsWithAr": "Only products with AR",
+  "onlyYou": "Only you",
+  "onYourLeft": "On your left",
+  "onYourRight": "On your right",
+  "openBluetoothSettingsOnTheCardReaderAndScanItsCode": "Open Bluetooth Settings on the card reader and scan its code",
+  "openNow": "Open now",
+  "ourPick": "Our pick",
+  "outOfStockForNow": "Out of stock for now",
+  "pageViewsToday": "Page views today",
+  "pairCardReader": "Pair Card Reader",
+  "pairOnceAfterThatThePhoneConnectsByItself": "Pair once; after that the phone connects by itself",
+  "payAmountToman": "Pay {amount} Toman",
+  "@payAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "payInPerson": "Pay In Person",
+  "payInYourBankingApp": "Pay in your banking app",
+  "paymentApproved": "Payment approved",
+  "paymentGateway": "Payment gateway",
+  "paymentHistory": "Payment history",
+  "paymentStep": "Payment details",
+  "payMonthByMonth": "Pay month by month",
+  "percentLess": "{percent}% less",
+  "@percentLess": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "photoSaved": "Photo saved",
+  "placedDragToMove": "Placed · drag to move",
+  "planHasCountProductsAndAllAreCreated": "The {plan} plan allows {count} products and you have created them all. Upgrade for more.",
+  "@planHasCountProductsAndAllAreCreated": {
+    "placeholders": {
+      "plan": {},
+      "count": {}
+    }
+  },
+  "planHasCountStoresAndAllAreCreated": "The {plan} plan allows {count} stores and you have created them all. Upgrade for more.",
+  "@planHasCountStoresAndAllAreCreated": {
+    "placeholders": {
+      "plan": {},
+      "count": {}
+    }
+  },
+  "planProductLimitIsFull": "The product limit of the {plan} plan is full",
+  "@planProductLimitIsFull": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planStoreLimitIsFull": "The store limit of the {plan} plan is full",
+  "@planStoreLimitIsFull": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planSubscriptionActivated": "{plan} subscription activated",
+  "@planSubscriptionActivated": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planSubscriptionDaysLeft": "{plan} subscription · {days} days left",
+  "@planSubscriptionDaysLeft": {
+    "placeholders": {
+      "plan": {},
+      "days": {}
+    }
+  },
+  "planSubscriptionDuration": "{plan} subscription · {duration}",
+  "@planSubscriptionDuration": {
+    "placeholders": {
+      "plan": {},
+      "duration": {}
+    }
+  },
+  "planSubscriptionFree": "{plan} subscription · free",
+  "@planSubscriptionFree": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "pleaseChooseABusinessType": "Please choose a business type.",
+  "pleaseChooseAtLeastOnePermission": "Please choose at least one permission.",
+  "pointYourPhoneCameraAtTheCode": "Point your phone camera at the code",
+  "previewForCustomer": "Preview For Customer",
+  "priceAndStock": "Price and stock",
+  "priceForMonths": "Price for {months} months",
+  "@priceForMonths": {
+    "placeholders": {
+      "months": {}
+    }
+  },
+  "priceOfEverythingWithOneScan": "Price of everything with one scan",
+  "priceRange": "Price range",
+  "priceRangeToman": "Price range (toman)",
+  "pricesAreInToman": "Prices Are In Toman",
+  "product": "Product",
+  "productCardsWithStock": "Product cards with stock",
+  "productNameForExampleMilkOrLatte": "Product name, for example milk or latte",
+  "productNotFound": "Product not found",
+  "productRunningLow": "Product running low",
+  "productsAndCategories": "Products and categories",
+  "productsInAllStores": "Products in all stores",
+  "productsInCategories": "{products} products in {categories} categories",
+  "@productsInCategories": {
+    "placeholders": {
+      "products": {},
+      "categories": {}
+    }
+  },
+  "profitByPeriod": "Profit by period",
+  "profitReportsShowWhatYouEarnFromEverySale": "Profit reports show what you earn from every sale.",
+  "profitThisWeek": "Profit this week",
+  "purchaseValueAmount": "Purchase value {amount}",
+  "@purchaseValueAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "putTheQrAtTheDoorOrOnTheTableInTheFrame": "Put the QR at the door or on the table in the frame",
+  "qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange": "Your QR always goes to this store page; no need to reprint when products change.",
+  "qrAndPoster": "QR and poster",
+  "qrCodeOnly": "QR code only",
+  "qrForEachTable": "QR for each table",
+  "qrPerTable": "A QR code for each table",
+  "quantitySold": "{count} sold",
+  "@quantitySold": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "quickSale": "Quick sale",
+  "quickSaleRecordsYourSalesAndUpdatesTheStock": "Quick sale records your sales and updates the stock.",
+  "quietHours": "Quiet hours",
+  "recentScans": "Recent scans",
+  "recentVisits": "Recent visits",
+  "recordEveryMoveSoTheStoreStockStaysRight": "Record every move so the store stock stays right.",
+  "recordInOrOut": "Record in or out",
+  "recordKind": "Record {kind}",
+  "@recordKind": {
+    "placeholders": {
+      "kind": {}
+    }
+  },
+  "recordSale": "Record sale",
+  "recordSaleShort": "New sale",
+  "recordStockMove": "Record stock move",
+  "remainingDaysAreDeductedFromThePrice": "The remaining days are deducted from the price",
+  "remainingDaysCredit": "Remaining days credit",
+  "replaceGlbOrUsdzFile": "Replace glb or usdz file",
+  "reportAProblem": "Report a problem",
+  "runningLow": "Running low",
+  "runningLowOrOut": "Running low or out",
+  "saleRecorded": "Sale recorded",
+  "salesAndProfitReport": "Sales and profit report",
+  "salesInvoice": "Sales invoice",
+  "salesMinusPurchasePrice": "Sales minus purchase price",
+  "salesOfPeriod": "Sales of the period",
+  "salesReport": "Sales report",
+  "salesThisMonth": "Sales this month",
+  "salesThisWeek": "Sales this week",
+  "salesThisYear": "Sales this year",
+  "salesToday": "Sales today",
+  "sameNameTheBankShows": "Same name the bank shows",
+  "scan": "Scan",
+  "scanAndChoosePayInPerson": "Scan and choose, pay in person",
+  "scanIt": "Scan it",
+  "scansInTheLast7Days": "Scans in the last 7 days",
+  "scanStoreQr": "Scan store QR",
+  "scanTheQrToSeeEveryItemAndPrice": "Scan the QR to see every item and price",
+  "searchByProductName": "Search by product name",
+  "searchStoresCafesOrProducts": "Search stores, cafés or products",
+  "searchStoresOrGoodsOnTheMap": "Search stores or goods on the map",
+  "seeGoods": "See goods",
+  "seeInYourRoom": "See in your room",
+  "seeItemsAddUpTheTotalBuyInPerson": "See items, add up the total, buy in person",
+  "seeMyStorePage": "See my store page",
+  "seePlans": "See Plans",
+  "seePricesBeforeYouBuy": "See prices before you buy",
+  "seeRecentVisits": "See recent visits",
+  "selectAProduct": "Select a product",
+  "selectedSubscription": "Selected subscription",
+  "selectGlbOrUsdzFile": "Select glb or usdz file",
+  "sellerPanel": "Seller panel",
+  "sellSeveralItemsInOneTap": "Sell several items in a few taps",
+  "settingsSaved": "Settings saved",
+  "showCountResults": "Show {count} results",
+  "@showCountResults": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "shownOnlyAfterBuyAndPay": "Shown only after the customer taps buy and pay.",
+  "showOnStorePage": "Show on store page",
+  "showResults": "Show results",
+  "showTheReceiptToTheSeller": "Show the receipt to the seller",
+  "signInToBookmarkStoresAndGoods": "Sign in to bookmark stores and goods",
+  "sinceDate": "Since {date}",
+  "@sinceDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "smallSticker": "Small sticker",
+  "soldOut": "Sold out",
+  "sortedBy": "Sorted by {sort}",
+  "@sortedBy": {
+    "placeholders": {
+      "sort": {}
+    }
+  },
+  "specTitle": "Spec title",
+  "startBrowsing": "Start browsing",
+  "stepOfTotal": "Step {step} of {total}",
+  "@stepOfTotal": {
+    "placeholders": {
+      "step": {},
+      "total": {}
+    }
+  },
+  "stickerAndCounterStandTemplates": "Sticker and counter stand templates",
+  "stickItAtTheDoorSoPassersBySeeThePrices": "Stick it at the door so passers-by see the prices.",
+  "stockAfterSaving": "Stock after saving",
+  "stockCount": "Stock {count}",
+  "@stockCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "stockGoesDownWithEverySale": "Stock goes down with every sale",
+  "stockIn": "Stock in",
+  "stockMoveRecorded": "Stock move recorded",
+  "stockMoves": "Stock moves",
+  "stockValueAtPurchasePrice": "Stock value at purchase price",
+  "storeCafeOrRestaurantName": "Store, cafe or restaurant name",
+  "storeIsHiddenUntilApproved": "Customers will not see this store until an admin approves it.",
+  "storeIsNotApprovedYet": "Store is not approved yet.",
+  "storeIsPercentReady": "Your store is {percent}% ready",
+  "@storeIsPercentReady": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "storeNameAndCity": "Store name and city",
+  "storeNotFound": "Store Not Found",
+  "storeOrProductName": "Store or product name",
+  "storePageAndQr": "Store page and QR",
+  "storeProfile": "Store profile",
+  "storesAroundYou": "Stores around you",
+  "straightAhead": "Straight ahead",
+  "subscriptionPayment": "Subscription payment",
+  "supportAndFaq": "Support and FAQ",
+  "switchStore": "Switch Store",
+  "tableNumber": "Table {number}",
+  "@tableNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "tableNumberBill": "Table {number} bill",
+  "@tableNumberBill": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "tapAnItemToAddOneStockGoesDownAutomatically": "Tap an item to add one; stock goes down automatically.",
+  "tapItemsAfterSavingStockUpdatesAutomatically": "Tap items; after saving, stock updates automatically.",
+  "tapTheBookmarkOnAStoreOrProduct": "Tap the bookmark on a store or product",
+  "teamLimitOfThePlanIsFull": "The team member limit of your plan is full",
+  "teamMembers": "Team members",
+  "teamMembersHelpYouRunTheStore": "Team members help you run the store.",
+  "teamMembersInPanel": "Team members in panel",
+  "teamMembersWorkWithTheirOwnAccountsAndSeeOnlyWhatYouAllow": "Team members work with their own accounts and see only what you allow.",
+  "template": "Template",
+  "temporarilyClosedToday": "Temporarily Closed Today",
+  "textAtTheTopOfThePoster": "Text at the top of the poster",
+  "theCardReaderIsBusy": "The card reader is busy",
+  "theIconOnTheMapComesFromThisChoice": "The icon on the map comes from this choice.",
+  "theLinkIsWrongOrTheStoreIsNotActive": "The link is wrong or the store is not active.",
+  "theOrderOfThisListIsTheOrderOfCategoriesOnTheStorePageDragTheHandleToMove": "The order of this list is the order of categories on the store page. Drag the handle to move.",
+  "thePaymentWasApprovedButTheSaleWasNotRecorded": "The payment was approved, but the sale was not recorded",
+  "theRightSubscriptionForYourBusiness": "The right subscription for your business",
+  "theServerDidNotAnswerTryAgainInAMoment": "The server did not answer. Try again in a moment.",
+  "theTableNumberIsWrittenOnTheCustomersBill": "The table number is written on the customer's bill.",
+  "thisAmountIsTheFeeForUsingApp": "This amount is the fee for using {app}. Your customers' payments still go straight to your own card.",
+  "@thisAmountIsTheFeeForUsingApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "thisCodeIsNotAStoreQr": "This code is not a store QR",
+  "thisFeatureIsNotInYourSubscription": "This feature is not in your subscription",
+  "thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson": "This is not an online purchase; pay by card transfer and collect your items in person.",
+  "thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster": "This list is only on your phone. You can show it to the seller to collect it faster.",
+  "thisModelIsLargerThanSizeMb": "This model is larger than {size} MB",
+  "@thisModelIsLargerThanSizeMb": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "thisStoreHasNotAddedPaymentDetailsYet": "This store has not added payment details yet.",
+  "thisStoreWasBlockedBySupport": "This store was blocked by support.",
+  "thisVideoIsLargerThanSizeMb": "This video is larger than {size} MB",
+  "@thisVideoIsLargerThanSizeMb": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "threeD": "3D",
+  "threeMonths": "3 months",
+  "timesUnit": "times",
+  "tomanPerMonth": "Toman per month",
+  "topSellers": "Top sellers",
+  "toStoreWithYourOwnBankingApp": "To {store}, with your own banking app",
+  "@toStoreWithYourOwnBankingApp": {
+    "placeholders": {
+      "store": {}
+    }
+  },
+  "transactionFailed": "Transaction failed",
+  "tryAnotherFilter": "Try another filter",
+  "turnOnAlertsToHearAboutNewProducts": "Turn on alerts to hear about new products",
+  "turnOnLocationToSeeWhatIsNearby": "Turn on location to see what is nearby",
+  "typeAPriceToChargeTheCardReader": "Type a price to charge the card reader",
+  "typeAStoreOrProductName": "Type a store or product name",
+  "unitPurchasePrice": "Unit purchase price",
+  "unlimitedProducts": "Unlimited products",
+  "unlimitedStores": "Unlimited stores",
+  "unlimitedTeamMembers": "Unlimited team members",
+  "untilDate": "Until {date}",
+  "@untilDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "upgrade": "Upgrade",
+  "upgradeAnyTimeRemainingDaysAreDeducted": "Upgrade any time; remaining days are deducted",
+  "upgradeDeductsRemainingDaysOfThisSubscription": "Upgrading deducts the remaining days of this subscription from the new price. When it ends, your store pages stay open but editing and quick sale are closed until you renew.",
+  "upgradeToPlan": "Upgrade to {plan}",
+  "@upgradeToPlan": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "uploadAVideoOrAddAYouTubeLink": "Upload a video or add a YouTube link.",
+  "uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad": "Upload the glb file first; usdz is only for iPhone and iPad.",
+  "upToCountProductsInPlan": "Up to {count} products in the {plan} plan",
+  "@upToCountProductsInPlan": {
+    "placeholders": {
+      "count": {},
+      "plan": {}
+    }
+  },
+  "upToCountStoresInPlan": "Up to {count} stores in the {plan} plan",
+  "@upToCountStoresInPlan": {
+    "placeholders": {
+      "count": {},
+      "plan": {}
+    }
+  },
+  "upToDistance": "Up to {distance}",
+  "@upToDistance": {
+    "placeholders": {
+      "distance": {}
+    }
+  },
+  "usedOfLimitStores": "{used} of {limit} stores",
+  "@usedOfLimitStores": {
+    "placeholders": {
+      "used": {},
+      "limit": {}
+    }
+  },
+  "videoAndLinksShowBuyersYourProductsBetter": "Video and links show buyers your products and store better.",
+  "videoOnYouTube": "Video on YouTube",
+  "week": "Week",
+  "weTextAVerificationCodeToYourMobile": "We text a verification code to your mobile",
+  "weWillLetYouKnowWhenItOpens": "We will let you know when it opens",
+  "whatIsWrong": "What is wrong?",
+  "whatIsYourBusiness": "What Is Your Business?",
+  "whenAProductRunsLowOrSellsOut": "When a product runs low or sells out",
+  "widenTheRange": "Widen the range",
+  "widthCm": "Width (cm)",
+  "withAr": "With AR",
+  "withoutA3dModelThe3dTabAndArButtonAreNotShownToBuyers": "Without a 3D model, the 3D tab and AR button are not shown to buyers.",
+  "wrongAddress": "Wrong address",
+  "wrongPrice": "Wrong price",
+  "yearly": "Yearly",
+  "youAreOfflinePricesMayBeOutOfDate": "You are offline; prices may be out of date.",
+  "youCanSeeTheMenuButPricesMayChangeBeforeItOpens": "You can see the menu, but prices may change before it opens.",
+  "youCanStillSeeTheLastStoresYouVisitedPricesMayBeOutOfDate": "You can still see the last stores you visited; prices may be out of date.",
+  "youHaveNotCreatedAStoreYet": "You have not created a store yet",
+  "youHaveNotSelectedAnythingYet": "You Have Not Selected Anything Yet",
+  "youHaveNotVisitedAnyStoreYet": "You have not visited any store yet",
+  "youMustAcceptTheRules": "You must accept the rules",
+  "yourBill": "Your bill",
+  "yourOwnColorAndTextOnThePoster": "Your own color and text on the poster",
+  "yourSelections": "Your Selections",
+  "yourStoreProfileWasCreated": "Your store profile was created",
+  "yourStoreQr": "Your store QR",
+  "yourUsage": "Your usage",
+  "youShopWithTheSameAccountTheStoreTabOpensAfterThisStep": "You shop with the same account; the store tab opens after this step",
+  "youTube": "YouTube",
+  "youWorkInThisStoreAsATeamMember": "You work in this store as a team member"
+}
