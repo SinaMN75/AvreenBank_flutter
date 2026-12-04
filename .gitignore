@@ -1,48 +1,234 @@
-# Miscellaneous
+# Common template for ASP.NET, Flutter, Android, and web projects.
+# Copy this file into each Git repository root. Keep project-specific rules below it.
+
+# Operating system and temporary files
+.DS_Store
+._*
+.AppleDouble/
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+/trash/
+
+# Personal editor and IDE files
+*.iml
+*.iws
+*.DotSettings.user
+*.suo
+*.csproj.user
+*.vbproj.user
+*.fsproj.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+**/.idea/workspace.xml
+**/.idea/shelf/
+**/.idea/caches/
+**/.idea/usage.statistics.xml
+**/.idea/dataSources.local.xml
+**/.idea/httpRequests/
+**/.idea/**/.idea/workspace.xml
+**/.idea/**/.idea/shelf/
+**/.idea/**/.idea/caches/
+**/.idea/**/.idea/dataSources.local.xml
+**/.idea/**/.idea/httpRequests/
+.vs/
+xcuserdata/
+*.xcuserstate
+
+# .NET build and test output. Keep source directories such as Dart's bin/.
+**/[Bb]in/[Dd]ebug*/
+**/[Bb]in/[Rr]elease*/
+**/[Oo]bj/[Dd]ebug*/
+**/[Oo]bj/[Rr]elease*/
+**/[Oo]bj/*.nuget.dgspec.json
+**/[Oo]bj/*.nuget.g.props
+**/[Oo]bj/*.nuget.g.targets
+**/[Oo]bj/project.assets.json
+**/[Oo]bj/project.nuget.cache
+**/[Oo]bj/project.packagespec.json
+**/[Oo]bj/rider.project.*.nuget.info
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
+_ReSharper.Caches/
+
+# Shared build output and Flutter/Dart tool state
+build/
+.build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+.widget_preview/
+coverage/
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# Android and Gradle
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+local.properties
+key.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+*.ap_
+*.hprof
+**/android/captures/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/**/GeneratedPluginRegistrant.java
+
+# Native platform output for Flutter and Xcode
+DerivedData/
+Pods/
+**/ios/.symlinks/
+**/macos/.symlinks/
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.framework/
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/flutter_assets/
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Node and Next.js output
+node_modules/
+.next/
+/.pnp
+/.pnp.*
+/.yarn/*
+!/.yarn/patches/
+!/.yarn/plugins/
+!/.yarn/releases/
+!/.yarn/versions/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local environment files. Keep example and template files for setup.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+
+# Keep project metadata, dependency lockfiles, Gradle wrapper files,
+# and shared configuration under version control when the project uses them.
+
+# Existing repository rules
 *.class
 *.log
 *.pyc
-*.swp
-.DS_Store
 .atom/
-.build/
 .buildlog/
 .history
 .svn/
 .swiftpm/
 migrate_working_dir/
-
-# IntelliJ related
-*.iml
 *.ipr
-*.iws
 .idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
 /build/
 /coverage/
-
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
 /android/app/debug
 /android/app/profile
 /android/app/release
 
-# Widget Preview related
-.widget_preview/
+# Rules for .idea/
+/.idea/shelf/
+/.idea/workspace.xml
+
+# Rules for android/
+/android/**/gradle-wrapper.jar
+/android/.gradle
+/android/captures/
+/android/gradlew
+/android/gradlew.bat
+/android/local.properties
+/android/**/GeneratedPluginRegistrant.java
+/android/**/.cxx/
+/android/**/key.properties
+/android/**/*.keystore
+/android/**/*.jks
+
+# Rules for ios/
+/ios/**/dgph
+/ios/**/*.mode1v3
+/ios/**/*.mode2v3
+/ios/**/*.moved-aside
+/ios/**/*.pbxuser
+/ios/**/*.perspectivev3
+/ios/**/*sync/
+/ios/**/.sconsign.dblite
+/ios/**/.tags*
+/ios/**/.vagrant/
+/ios/**/DerivedData/
+/ios/**/Icon?
+/ios/**/Pods/
+/ios/**/.symlinks/
+/ios/**/profile
+/ios/**/xcuserdata
+/ios/**/.generated/
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/ephemeral/
+/ios/Flutter/app.flx
+/ios/Flutter/app.zip
+/ios/Flutter/flutter_assets/
+/ios/Flutter/flutter_export_environment.sh
+/ios/**/ServiceDefinitions.json
+/ios/Runner/GeneratedPluginRegistrant.*
+!/ios/**/default.mode1v3
+!/ios/**/default.mode2v3
+!/ios/**/default.pbxuser
+!/ios/**/default.perspectivev3
+
+# Rules for linux/
+/linux/flutter/ephemeral
+
+# Rules for macos/
+/macos/**/Flutter/ephemeral/
+/macos/**/Pods/
+/macos/**/dgph
+/macos/**/xcuserdata/
+
+# Rules for windows/
+/windows/flutter/ephemeral/
+/windows/**/*.suo
+/windows/**/*.user
+/windows/**/*.userosscache
+/windows/**/*.sln.docstates
+/windows/**/x64/
+/windows/**/x86/
+/windows/**/*.[Cc]ache
+!/windows/**/*.[Cc]ache/
