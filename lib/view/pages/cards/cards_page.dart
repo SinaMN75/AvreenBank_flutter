@@ -75,6 +75,7 @@ class _CardsPageState extends UState<CardsPage> {
         selected: card.panId == c.selectedCard.value?.panId,
         colors: card.isGift ? AppColors.gradient : AppColors.card,
         label: card.isGift ? U.s.giftCard : U.s.creditCard,
+        onReceived: () => c.receiveCard(card),
       ).pSymmetric(vertical: 8),
     ),
   );

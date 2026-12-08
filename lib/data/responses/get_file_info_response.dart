@@ -202,6 +202,29 @@ class AccountInfo {
   };
 }
 
+enum PanStatus {
+  pendingDelivery(1),
+  delivered(2);
+
+  const PanStatus(this.value);
+
+  final int value;
+
+  static PanStatus? fromValue(dynamic value) {
+    final int? number = switch (value) {
+      int() => value,
+      num() => value.toInt(),
+      String() => int.tryParse(value),
+      _ => null,
+    };
+    return switch (number) {
+      1 => PanStatus.pendingDelivery,
+      2 => PanStatus.delivered,
+      _ => null,
+    };
+  }
+}
+
 class PanInfo {
   PanInfo({
     required this.panId,
@@ -211,6 +234,7 @@ class PanInfo {
     required this.expiredDate,
     required this.tokenizePanInfo,
     this.merchant,
+    this.status,
   });
 
   factory PanInfo.fromJson(String str) => PanInfo.fromMap(json.decode(str));
@@ -222,6 +246,7 @@ class PanInfo {
     cvv2: json["cvv2"],
     expiredDate: json["expiredDate"],
     merchant: json["merchant"],
+    status: PanStatus.fromValue(json["status"]),
     tokenizePanInfo: json["tokenizePanInfo"] == null ? null : TokenizePanInfo.fromMap(json["tokenizePanInfo"]),
   );
   final String panId;
@@ -230,6 +255,7 @@ class PanInfo {
   final String? cvv2;
   final String? expiredDate;
   final String? merchant;
+  final PanStatus? status;
   final TokenizePanInfo? tokenizePanInfo;
 
   String toJson() => json.encode(toMap());
@@ -240,7 +266,8 @@ class PanInfo {
     "panType": panType,
     "cvv2": cvv2,
     "expiredDate": expiredDate,
-    "isIssued": merchant,
+    "merchant": merchant,
+    "status": status?.value,
   };
 }
 

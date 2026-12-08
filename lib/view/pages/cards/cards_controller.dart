@@ -11,6 +11,7 @@ class CardsController extends UBaseController {
   final TextEditingController giftPanController = TextEditingController();
   final TextEditingController giftExpiryController = TextEditingController();
   final TextEditingController giftCvvController = TextEditingController();
+
   // final TextEditingController giftPinController = TextEditingController();
 
   List<PanInfo> get cards => Core.currentFile.value.panInfoList;
@@ -29,6 +30,39 @@ class CardsController extends UBaseController {
   }
 
   void selectCard(PanInfo card) => selectedCard(card);
+
+  void receiveCard(PanInfo card) {
+    ULoading.show();
+    Core.dataSource.receiveIssuedCard(
+      page: U.s.cards,
+      p: ReceiveCardParams(panId: card.panId, fileId: Core.currentFile.value.fileId),
+      onOk: (ReceiveCardResponse r) {
+        if (r.result == true) _refreshAfterReceive();
+      },
+      onError: (ErrorResponse response) {
+        ULoading.dismiss();
+        UToast.errorToast(message: response.errorMessage);
+      },
+      onException: (String response) => ULoading.dismiss(),
+    );
+  }
+
+  Future<void> _refreshAfterReceive() async {
+    await Core.dataSource.getFileInfo(
+      page: U.s.cards,
+      onOk: (GetFileInfoResponse response) {
+        final String fileId = Core.currentFile.value.fileId;
+        Core.fileInfo(response);
+        Core.currentFile(response.fileInfoList.where((FileInfo e) => e.fileId == fileId).firstOrNull ?? response.fileInfoList.first);
+        final String? selectedPanId = selectedCard.value?.panId;
+        selectedCard(cards.where((PanInfo e) => e.panId == selectedPanId).firstOrNull ?? cards.firstOrNull);
+      },
+      onError: (ErrorResponse response) => UToast.errorToast(message: response.errorMessage),
+      onException: null,
+    );
+    ULoading.dismiss();
+    UToast.success(message: U.s.cardReceivedSuccessfully);
+  }
 
   void toggleBalance() => balanceHidden.toggle();
 

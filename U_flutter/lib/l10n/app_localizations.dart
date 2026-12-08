@@ -11990,6 +11990,12 @@ abstract class AppLocalizations {
   /// **'Card number and IBAN'**
   String get cardNumberAndIban;
 
+  /// No description provided for @cardReceivedSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Card received successfully'**
+  String get cardReceivedSuccessfully;
+
   /// No description provided for @cards.
   ///
   /// In en, this message translates to:
@@ -12056,6 +12062,18 @@ abstract class AppLocalizations {
   /// **'Deactivate'**
   String get deactivate;
 
+  /// No description provided for @delivered.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivered'**
+  String get delivered;
+
+  /// No description provided for @deliveryFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery from {name}'**
+  String deliveryFrom(Object name);
+
   /// No description provided for @developedByAvreenKnowledgeBasedCompany.
   ///
   /// In en, this message translates to:
@@ -12073,6 +12091,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Document number'**
   String get documentNumber;
+
+  /// No description provided for @duplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'Duplicate'**
+  String get duplicate;
 
   /// No description provided for @dynamicPin.
   ///
@@ -12169,6 +12193,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'In use'**
   String get inUse;
+
+  /// No description provided for @iReceivedIt.
+  ///
+  /// In en, this message translates to:
+  /// **'I received it'**
+  String get iReceivedIt;
 
   /// No description provided for @kalabarg.
   ///

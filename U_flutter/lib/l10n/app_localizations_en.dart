@@ -4191,7 +4191,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get loadAverage => 'Load Average';
 
   @override
-  @override
   String get logs => 'Logs';
 
   @override
@@ -6195,6 +6194,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cardNumberAndIban => 'Card number and IBAN';
 
   @override
+  String get cardReceivedSuccessfully => 'Card received successfully';
+
+  @override
   String get cards => 'Cards';
 
   @override
@@ -6230,6 +6232,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get deactivate => 'Deactivate';
 
   @override
+  String get delivered => 'Delivered';
+
+  @override
+  String deliveryFrom(Object name) {
+    return 'Delivery from $name';
+  }
+
+  @override
   String get developedByAvreenKnowledgeBasedCompany => 'Developed by Avreen knowledge-based company';
 
   @override
@@ -6237,6 +6247,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get documentNumber => 'Document number';
+
+  @override
+  String get duplicate => 'Duplicate';
 
   @override
   String get dynamicPin => 'Dynamic PIN';
@@ -6287,6 +6300,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get inUse => 'In use';
+
+  @override
+  String get iReceivedIt => 'I received it';
 
   @override
   String get kalabarg => 'Kalabarg';

@@ -659,4 +659,36 @@ class RemoteDataSource {
     );
     return result;
   }
+
+  Future<(ReceiveCardResponse?, ErrorResponse?, String?)> receiveIssuedCard({
+    required ReceiveCardParams p,
+    required Function(ReceiveCardResponse r)? onOk,
+    required Function(ErrorResponse e)? onError,
+    required Function(String e)? onException,
+    required String page,
+  }) async {
+    (ReceiveCardResponse?, ErrorResponse?, String?) result = (null, null, null);
+    await _send(
+      page: page,
+      method: "POST",
+      body: p.toMap(),
+      headers: <String, String>{"clientType": "1", "X-Person": ULocalStorage.getString(AppConstants.personId) ?? "", "Authorization": ?ULocalStorage.getToken()},
+      endpoint: "${AppConstants.baseUrl}/receiveIssuedCard",
+      onSuccess: (Response r) {
+        final ReceiveCardResponse ok = ReceiveCardResponse.fromJson(r.body);
+        result = (ok, null, null);
+        onOk?.call(ok);
+      },
+      onError: (Response r) {
+        final ErrorResponse err = ErrorResponse.fromJson(r.body);
+        result = (null, err, null);
+        onError?.call(err);
+      },
+      onException: (String e) {
+        result = (null, null, e);
+        onException?.call(e);
+      },
+    );
+    return result;
+  }
 }

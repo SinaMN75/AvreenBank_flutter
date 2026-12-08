@@ -4191,7 +4191,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get loadAverage => 'میانگین بار';
 
   @override
-  @override
   String get logs => 'لاگ‌ها';
 
   @override
@@ -6194,6 +6193,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get cardNumberAndIban => 'شماره کارت و شبا';
 
   @override
+  String get cardReceivedSuccessfully => 'کارت با موفقیت تحویل گرفته شد';
+
+  @override
   String get cards => 'کارت‌ها';
 
   @override
@@ -6229,6 +6231,14 @@ class AppLocalizationsFa extends AppLocalizations {
   String get deactivate => 'غیر فعال سازی';
 
   @override
+  String get delivered => 'تحویل شده';
+
+  @override
+  String deliveryFrom(Object name) {
+    return 'تحویل از $name';
+  }
+
+  @override
   String get developedByAvreenKnowledgeBasedCompany => 'توسعه یافته توسط شرکت دانش بنیان آورین';
 
   @override
@@ -6236,6 +6246,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get documentNumber => 'شماره سند';
+
+  @override
+  String get duplicate => 'المثنی';
 
   @override
   String get dynamicPin => 'رمز دوم پویا';
@@ -6286,6 +6299,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get inUse => 'در حال استفاده';
+
+  @override
+  String get iReceivedIt => 'تحویل گرفتم';
 
   @override
   String get kalabarg => 'کالابرگ';

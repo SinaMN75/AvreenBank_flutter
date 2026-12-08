@@ -2572,6 +2572,7 @@
   "byDate": "By date",
   "cardInformationWasSentSuccessfully": "Card information was sent successfully",
   "cardNumberAndIban": "Card number and IBAN",
+  "cardReceivedSuccessfully": "Card received successfully",
   "cards": "Cards",
   "cardTransactions": "Card transactions",
   "cashback": "Cashback",
@@ -2588,9 +2589,17 @@
   "creditPurchases": "Credit Purchases",
   "current": "Current",
   "deactivate": "Deactivate",
+  "delivered": "Delivered",
+  "deliveryFrom": "Delivery from {name}",
+  "@deliveryFrom": {
+    "placeholders": {
+      "name": {}
+    }
+  },
   "developedByAvreenKnowledgeBasedCompany": "Developed by Avreen knowledge-based company",
   "discount": "Discount",
   "documentNumber": "Document number",
+  "duplicate": "Duplicate",
   "dynamicPin": "Dynamic PIN",
   "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "Enter your national code and mobile number. A one-time password will be sent by SMS.",
   "errorStartingNfcMessage": "Error starting NFC: {message}",
@@ -2612,6 +2621,7 @@
   "installmentPurchases": "Installment Purchases",
   "insufficientAmount": "Insufficient amount",
   "inUse": "In use",
+  "iReceivedIt": "I received it",
   "kalabarg": "Kalabarg",
   "kalabargBalanceInquiry": "Kalabarg balance inquiry",
   "karamatPlan": "Karamat plan",

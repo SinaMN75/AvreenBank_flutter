@@ -2376,6 +2376,7 @@
   "byDate": "براساس تاریخ",
   "cardInformationWasSentSuccessfully": "اطلاعات کارت با موفقیت ارسال شد",
   "cardNumberAndIban": "شماره کارت و شبا",
+  "cardReceivedSuccessfully": "کارت با موفقیت تحویل گرفته شد",
   "cards": "کارت‌ها",
   "cardTransactions": "تراکنش‌های این کارت",
   "cashback": "وجه‌بازگشتی",
@@ -2392,9 +2393,17 @@
   "creditPurchases": "خریدهای اعتباری",
   "current": "جاری",
   "deactivate": "غیر فعال سازی",
+  "delivered": "تحویل شده",
+  "deliveryFrom": "تحویل از {name}",
+  "@deliveryFrom": {
+    "placeholders": {
+      "name": {}
+    }
+  },
   "developedByAvreenKnowledgeBasedCompany": "توسعه یافته توسط شرکت دانش بنیان آورین",
   "discount": "تخفیف",
   "documentNumber": "شماره سند",
+  "duplicate": "المثنی",
   "dynamicPin": "رمز دوم پویا",
   "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "کد ملی و شماره موبایل خود را وارد کنید. رمز یک‌بارمصرف با پیامک ارسال می‌شود.",
   "errorStartingNfcMessage": "خطا در راه‌اندازی NFC: {message}",
@@ -2416,6 +2425,7 @@
   "installmentPurchases": "خریدهای اقساطی",
   "insufficientAmount": "مبلغ ناکافی",
   "inUse": "در حال استفاده",
+  "iReceivedIt": "تحویل گرفتم",
   "kalabarg": "کالابرگ",
   "kalabargBalanceInquiry": "استعلام موجودی کالابرگ",
   "karamatPlan": "طرح کرامت",
