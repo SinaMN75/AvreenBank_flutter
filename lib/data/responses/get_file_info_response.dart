@@ -210,7 +210,7 @@ class PanInfo {
     required this.cvv2,
     required this.expiredDate,
     required this.tokenizePanInfo,
-    this.isIssued,
+    this.merchant,
   });
 
   factory PanInfo.fromJson(String str) => PanInfo.fromMap(json.decode(str));
@@ -221,7 +221,7 @@ class PanInfo {
     panType: json["panType"],
     cvv2: json["cvv2"],
     expiredDate: json["expiredDate"],
-    isIssued: json["isIssued"],
+    merchant: json["merchant"],
     tokenizePanInfo: json["tokenizePanInfo"] == null ? null : TokenizePanInfo.fromMap(json["tokenizePanInfo"]),
   );
   final String panId;
@@ -229,7 +229,7 @@ class PanInfo {
   final String panType;
   final String? cvv2;
   final String? expiredDate;
-  final bool? isIssued;
+  final String? merchant;
   final TokenizePanInfo? tokenizePanInfo;
 
   String toJson() => json.encode(toMap());
@@ -240,7 +240,7 @@ class PanInfo {
     "panType": panType,
     "cvv2": cvv2,
     "expiredDate": expiredDate,
-    "isIssued": isIssued,
+    "isIssued": merchant,
   };
 }
 
