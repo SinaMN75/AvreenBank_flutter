@@ -14,36 +14,8 @@ dependencies:
   u:
     path: U_flutter
 
-  flutter_native_splash: ^2.4.8
-
 dev_dependencies:
-  flutter_launcher_icons: ^0.14.4
   flutter_lints: ^6.0.0
-
-flutter_launcher_icons:
-  image_path: lib/assets/images/logo_launcher.jpg
-  android: true
-  ios: true
-  web:
-    generate: true
-  windows:
-    generate: true
-  macos:
-    generate: true
-
-flutter_native_splash:
-  color: "#ffffff"
-  image: lib/assets/images/branding_logo.png
-  branding: lib/assets/images/branding_text.png
-  color_dark: "#ffffff"
-  image_dark: lib/assets/images/branding_logo.png
-  branding_dark: lib/assets/images/branding_text.png
-
-#  android_gravity: center
-#  ios_content_mode: center
-#  web_image_mode: center
-
-#  fullscreen: true
 
 flutter:
   config:
